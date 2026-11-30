@@ -1,7 +1,7 @@
 {
- "comps_used": 3110,
- "generated": "2026-11-26",
- "guide_updated": "2026-11-26",
+ "comps_used": 3111,
+ "generated": "2026-11-29",
+ "guide_updated": "2026-11-29",
  "negatives": [
   {
    "brand": "Life-Like",
@@ -6236,7 +6236,9 @@
   },
   {
    "brand": "Atlas",
-   "catalog_numbers": [],
+   "catalog_numbers": [
+    "40000007"
+   ],
    "comps": 4,
    "controls": [
     "DC",
@@ -6258,10 +6260,12 @@
    "road_numbers": [
     "2074",
     "2578",
+    "50",
     "506",
     "976"
    ],
    "roads": [
+    "Arkansas and Missouri",
     "Conrail",
     "Delaware & Hudson",
     "Monon",
@@ -11030,7 +11034,12 @@
   },
   {
    "brand": "Atlas (Classic)",
-   "catalog_numbers": [],
+   "catalog_numbers": [
+    "10005116",
+    "10005117",
+    "10005134",
+    "10005135"
+   ],
    "comps": 8,
    "controls": [
     "DC",
@@ -11044,7 +11053,9 @@
     "198720194496",
     "336869648474"
    ],
-   "flags": [],
+   "flags": [
+    "uncertain"
+   ],
    "model": "RS-1",
    "price_max": 89.0,
    "price_median": 69.5,
@@ -11053,6 +11064,8 @@
     "1123",
     "117",
     "184",
+    "20",
+    "22",
     "2398",
     "5633",
     "565",
@@ -11060,6 +11073,7 @@
     "845"
    ],
    "roads": [
+    "Arkansas and Missouri",
     "Chicago & Eastern Illinois",
     "Great Northern",
     "Gulf, Mobile & Ohio",
@@ -11070,6 +11084,37 @@
     "Santa Fe"
    ],
    "scale": "HO"
+  },
+  {
+   "brand": "Atlas (Classic)",
+   "catalog_numbers": [
+    "40006403",
+    "40006404",
+    "40006421",
+    "40006422"
+   ],
+   "comps": 0,
+   "controls": [
+    "DC",
+    "DCC+Sound"
+   ],
+   "evidence": "existence",
+   "examples": [],
+   "flags": [
+    "uncertain"
+   ],
+   "model": "RS-1",
+   "price_max": null,
+   "price_median": null,
+   "price_min": null,
+   "road_numbers": [
+    "20",
+    "22"
+   ],
+   "roads": [
+    "Arkansas and Missouri"
+   ],
+   "scale": "N"
   },
   {
    "brand": "Atlas (Classic)",
@@ -12779,6 +12824,36 @@
     "Minnesota Commercial"
    ],
    "scale": "N"
+  },
+  {
+   "brand": "Atlas Master Gold",
+   "catalog_numbers": [
+    "10000107",
+    "10000108",
+    "10000109"
+   ],
+   "comps": 1,
+   "controls": [
+    "DCC+Sound"
+   ],
+   "evidence": "guide",
+   "examples": [
+    "800917020029"
+   ],
+   "flags": [],
+   "model": "C420",
+   "price_max": 325.0,
+   "price_median": 325.0,
+   "price_min": 325.0,
+   "road_numbers": [
+    "50",
+    "60",
+    "68"
+   ],
+   "roads": [
+    "Arkansas and Missouri"
+   ],
+   "scale": "HO"
   },
   {
    "brand": "Atlas Master Gold",
