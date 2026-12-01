@@ -1,0 +1,133 @@
+{
+ "searches": [
+  {
+   "query": "ho scale U25B locomotive",
+   "page": 1,
+   "rows": 239,
+   "resumed": false
+  },
+  {
+   "query": "ho scale AC4400CW locomotive",
+   "page": 1,
+   "rows": 235,
+   "resumed": false
+  },
+  {
+   "query": "ho scale VO-1000 locomotive",
+   "page": 1,
+   "rows": 240,
+   "resumed": false
+  },
+  {
+   "query": "ho scale E8A locomotive",
+   "page": 1,
+   "rows": 239,
+   "resumed": false
+  },
+  {
+   "query": "n scale U28C locomotive",
+   "page": 1,
+   "rows": 158,
+   "resumed": false
+  },
+  {
+   "query": "Proto 2000 n scale locomotive",
+   "page": 1,
+   "rows": 239,
+   "resumed": false
+  },
+  {
+   "query": "Proto 2000 n scale diesel locomotive",
+   "page": 1,
+   "rows": 239,
+   "resumed": false
+  },
+  {
+   "query": "ho scale Life-Like locomotive",
+   "page": 1,
+   "rows": 239,
+   "resumed": false
+  },
+  {
+   "query": "ho scale InterMountain locomotive",
+   "page": 1,
+   "rows": 238,
+   "resumed": false
+  },
+  {
+   "query": "ho scale Con-Cor locomotive",
+   "page": 1,
+   "rows": 240,
+   "resumed": false
+  },
+  {
+   "query": "n scale locomotive",
+   "page": 2,
+   "rows": 236,
+   "resumed": false
+  },
+  {
+   "query": "n scale locomotive",
+   "page": 3,
+   "rows": 231,
+   "resumed": false
+  },
+  {
+   "query": "ho scale locomotive",
+   "page": 2,
+   "rows": 236,
+   "resumed": false
+  },
+  {
+   "query": "ho scale locomotive",
+   "page": 3,
+   "rows": 234,
+   "resumed": false
+  },
+  {
+   "query": "n scale diesel locomotive",
+   "page": 2,
+   "rows": 236,
+   "resumed": false
+  },
+  {
+   "query": "ho scale diesel locomotive",
+   "page": 2,
+   "rows": 238,
+   "resumed": false
+  },
+  {
+   "query": "ho scale steam locomotive",
+   "page": 1,
+   "rows": 239,
+   "resumed": false
+  },
+  {
+   "query": "n scale steam locomotive",
+   "page": 1,
+   "rows": 238,
+   "resumed": false
+  },
+  {
+   "query": "n scale Burlington locomotive",
+   "page": 1,
+   "rows": 238,
+   "resumed": false
+  },
+  {
+   "query": "ho scale Burlington locomotive",
+   "page": 1,
+   "rows": 238,
+   "resumed": false
+  },
+  {
+   "query": "n scale Southern Pacific locomotive",
+   "page": 1,
+   "rows": 238,
+   "resumed": false
+  }
+ ],
+ "burned": 21,
+ "rows_total": 4908,
+ "resumed": 0
+}
