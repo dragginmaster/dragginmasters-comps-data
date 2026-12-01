@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "source": "eBay sold listings, harvested by hand",
- "count": 3111,
+ "count": 3113,
  "comps": [
   {
    "model": "U25B",
@@ -40445,6 +40445,32 @@
    "ebayId": "800917020029",
    "note": "Road #60",
    "url": "https://www.ebay.com/itm/800917020029"
+  },
+  {
+   "model": "C-628",
+   "brand": "AHM",
+   "scale": "HO",
+   "road": "Burlington Northern",
+   "control": "DC",
+   "condition": "Used",
+   "price": 10.5,
+   "date": "2026-11-07",
+   "ebayId": "820300777126",
+   "note": "Road #4355; track tested and runs; needs cleaning/lube; front/rear handrails have some damage; 7 bids, auction",
+   "url": "https://www.ebay.com/itm/820300777126"
+  },
+  {
+   "model": "2-8-2 Mikado",
+   "brand": "Bachmann",
+   "scale": "HO",
+   "road": "Union Pacific",
+   "control": "DC",
+   "condition": "Used",
+   "price": 49.0,
+   "date": "2026-11-29",
+   "ebayId": "960227906225",
+   "note": "Road #2526; track tested forward/reverse, light worked; seller description also contains generic 'BRAND NEW / Never Used!' boilerplate conflicting with Used condition field; 3 bids, auction",
+   "url": "https://www.ebay.com/itm/960227906225"
   }
  ]
 }
