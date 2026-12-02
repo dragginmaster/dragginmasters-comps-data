@@ -1,9 +1,8 @@
 # N locomotive quality tiers
 
 **What question this answers:** what's the best-built locomotive — build quality
-(mechanism, detail, running). It does NOT answer what's best to flip. Flipping
-is about margin and turn (buy low, little work, proven to sell) and is answered
-by the guide's sold data, not by this scale.
+(mechanism, detail, running). It answers build quality only — not value,
+cost, or resale, which are answered by the guide's sold data, not by this scale.
 
 Built Dec 1, 2026, extending the Nov 26, 2026 N tiers. Grounded in the live
 guide's N sold medians (23 brands, n>=5, 1,624 N comps) — price is a signal,
