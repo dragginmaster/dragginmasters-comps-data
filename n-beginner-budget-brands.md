@@ -2,9 +2,8 @@
 
 **What question this answers:** what's the best brand to buy FIRST if you're new
 to model railroading and don't have a huge budget. Not "what's the best-built
-loco" (that's the quality tiers chart) and not "what's best to flip" (that's
-the guide's sold data). This one is: cheap to buy, runs well out of the box,
-easy to find, and won't fight you while you're learning.
+loco" (that's the quality tiers chart). This one is: cheap to buy, runs well
+out of the box, easy to find, and won't fight you while you're learning.
 
 Built Dec 1, 2026. Prices are the live guide's N sold medians.
 
