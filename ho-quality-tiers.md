@@ -27,15 +27,15 @@ n>=5) — price is a signal, not the ranking.
 - Stewart / Bowser
 - InterMountain
 
-## B — solid, and this is the floor
+## B — solid workhorses
 
-- Athearn blue box (the floor itself — nothing lesser goes in the heritage collection)
+- Athearn blue box
 - Atlas Trainman
 - Walthers Mainline
 - Proto 1000
 - ScaleTrains Operator
 
-## C — below the floor, dated but functional
+## C — dated but functional
 
 - Bachmann standard
 - Bachmann Plus
