@@ -756,6 +756,32 @@
   {
    "brand": "Arnold",
    "catalog_numbers": [
+    "N-2322"
+   ],
+   "comps": 0,
+   "controls": [
+    "DC"
+   ],
+   "evidence": "existence",
+   "examples": [
+    "128203378277"
+   ],
+   "flags": [],
+   "model": "FA-1",
+   "price_max": null,
+   "price_median": null,
+   "price_min": null,
+   "road_numbers": [
+    "1600"
+   ],
+   "roads": [
+    "Union Pacific"
+   ],
+   "scale": "N"
+  },
+  {
+   "brand": "Arnold",
+   "catalog_numbers": [
     "0275",
     "alog"
    ],
@@ -805,22 +831,55 @@
   },
   {
    "brand": "Arnold",
-   "catalog_numbers": [],
+   "catalog_numbers": [
+    "2306"
+   ],
    "comps": 0,
    "controls": [
     "DC"
    ],
    "evidence": "existence",
    "examples": [
-    "318914118383"
+    "318914118383",
+    "407356849704"
    ],
    "flags": [],
    "model": "GP30",
    "price_max": null,
    "price_median": null,
    "price_min": null,
-   "road_numbers": [],
-   "roads": [],
+   "road_numbers": [
+    "2306"
+   ],
+   "roads": [
+    "Union Pacific"
+   ],
+   "scale": "N"
+  },
+  {
+   "brand": "Arnold",
+   "catalog_numbers": [
+    "2710"
+   ],
+   "comps": 0,
+   "controls": [
+    "DC"
+   ],
+   "evidence": "existence",
+   "examples": [
+    "407356844988"
+   ],
+   "flags": [],
+   "model": "GP7",
+   "price_max": null,
+   "price_median": null,
+   "price_min": null,
+   "road_numbers": [
+    "2710"
+   ],
+   "roads": [
+    "Southern Pacific"
+   ],
    "scale": "N"
   },
   {
@@ -832,10 +891,7 @@
    ],
    "evidence": "existence",
    "examples": [
-    "820370975189",
-    "407356849704",
-    "407356844988",
-    "128203378277"
+    "820370975189"
    ],
    "flags": [],
    "model": "PA",
@@ -846,8 +902,7 @@
     "6017"
    ],
    "roads": [
-    "Southern Pacific",
-    "Union Pacific"
+    "Southern Pacific"
    ],
    "scale": "N"
   },
