@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-03",
  "source": "eBay sold listings, harvested by hand",
- "count": 3676,
+ "count": 3670,
  "comps": [
   {
    "model": "U25B",
@@ -6099,19 +6099,6 @@
    "ebayId": "127784098127",
    "note": "Road #2002; custom paint job (fantasy road name as painted); control not stated, filed DC; seller states works good; straight BIN",
    "url": "https://www.ebay.com/itm/127784098127"
-  },
-  {
-   "model": "Thomas the Tank Engine 0-6-0",
-   "brand": "Bachmann",
-   "scale": "HO",
-   "road": "Thomas the Tank Engine",
-   "control": "DC",
-   "condition": "Used",
-   "price": 69.99,
-   "date": "2026-10-14",
-   "ebayId": "128124951845",
-   "note": "Road #1; MPN 58741; moving eyes; tested runs forward and backward; straight BIN",
-   "url": "https://www.ebay.com/itm/128124951845"
   },
   {
    "model": "AC4400CW",
@@ -14629,19 +14616,6 @@
    "url": "https://www.ebay.com/itm/278437490722"
   },
   {
-   "model": "0-6-0",
-   "brand": "Bachmann",
-   "scale": "HO",
-   "road": "Thomas & Friends",
-   "control": "DC",
-   "condition": "New",
-   "price": 60.0,
-   "date": "2026-10-11",
-   "ebayId": "287626815274",
-   "note": "Road #1",
-   "url": "https://www.ebay.com/itm/287626815274"
-  },
-  {
    "model": "GP40-2",
    "brand": "Athearn Genesis",
    "scale": "HO",
@@ -15030,19 +15004,6 @@
    "ebayId": "407244667306",
    "note": "Road number not stated",
    "url": "https://www.ebay.com/itm/407244667306"
-  },
-  {
-   "model": "Oliver",
-   "brand": "Bachmann",
-   "scale": "HO",
-   "road": "Thomas & Friends",
-   "control": "DC",
-   "condition": "Used",
-   "price": 90.0,
-   "date": "2026-10-11",
-   "ebayId": "407251208973",
-   "note": "Road #11",
-   "url": "https://www.ebay.com/itm/407251208973"
   },
   {
    "model": "I-1 2-10-0",
@@ -46986,19 +46947,6 @@
    "url": "https://www.ebay.com/itm/117172550421"
   },
   {
-   "model": "James",
-   "brand": "Bachmann",
-   "scale": "HO",
-   "road": "Thomas & Friends",
-   "control": "DC",
-   "condition": "Used",
-   "price": 89.0,
-   "date": "2026-11-30",
-   "ebayId": "168880370724",
-   "note": "Thomas & Friends James the Red Engine, Bachmann 58743. Filed Used because the packaging was opened; test run, electrically operated with moving eyes, still in brand new condition per the seller.",
-   "url": "https://www.ebay.com/itm/168880370724"
-  },
-  {
    "model": "ES44C4",
    "brand": "ScaleTrains",
    "scale": "HO",
@@ -47389,19 +47337,6 @@
    "url": "https://www.ebay.com/itm/960250882116"
   },
   {
-   "model": "Thomas",
-   "brand": "Bachmann",
-   "scale": "HO",
-   "road": "Sodor",
-   "control": "DCC",
-   "condition": "Used",
-   "price": 99.99,
-   "date": "2026-11-28",
-   "ebayId": "198813680362",
-   "note": "Bachmann HO Thomas (moving eyes) fitted with an aftermarket dual-mode Digitrax decoder, so filed DCC as sold; seller states it is not the DCC/sound model. Tested and functions as it should.",
-   "url": "https://www.ebay.com/itm/198813680362"
-  },
-  {
    "model": "U25B",
    "brand": "Atlas (Classic)",
    "scale": "N",
@@ -47465,19 +47400,6 @@
    "ebayId": "235003868679",
    "note": "Kato N ES44AC, BNSF #5953 (stock 176-8953, the DC / DCC-ready version).",
    "url": "https://www.ebay.com/itm/235003868679"
-  },
-  {
-   "model": "Toby",
-   "brand": "Bachmann",
-   "scale": "HO",
-   "road": "Thomas & Friends",
-   "control": "DC",
-   "condition": "Used",
-   "price": 69.99,
-   "date": "2026-11-28",
-   "ebayId": "407337743431",
-   "note": "Bachmann HO Toby the Tram (Thomas & Friends, moving eyes). Tested and runs well; back coupler hook missing, minor wear.",
-   "url": "https://www.ebay.com/itm/407337743431"
   },
   {
    "model": "4-8-4",
