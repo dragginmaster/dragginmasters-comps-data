@@ -19,25 +19,26 @@ n>=5) — price is a signal, not the ranking.
 ## A — very good, a step below S
 
 - Atlas Classic
+- Atlas (original) — A-
 - Athearn RTR (Ready-to-Roll)
 - WalthersProto
 - Bachmann Spectrum
 - Proto 2000
-- Stewart / Bowser
+- Stewart / Bowser — A+
 - InterMountain
 
 ## B — solid workhorses
 
 - Athearn blue box
-- Atlas Trainman
+- Atlas Trainman — B+
 - Walthers Mainline
 - Proto 1000
-- ScaleTrains Operator
+- ScaleTrains Operator — B+
 
 ## C — dated but functional
 
 - Bachmann standard
-- Bachmann Plus
+- Bachmann Plus — C+
 - AHM
 - Rivarossi (older)
 - IHC
@@ -55,6 +56,11 @@ n>=5) — price is a signal, not the ranking.
 
 - Lines matter in HO: the same brand can sit in two tiers (Atlas Master at S,
   Trainman at B; Genesis at S, blue box at B).
+- A plus or minus marks a line that runs above or below its tier-mates on the
+  mechanism while its detail holds it in the tier: Trainman and Operator share
+  their big brothers' drivetrains (B+), Stewart's Kato drives are the smoothest
+  in A (A+), Bachmann Plus runs a can motor where standard ran a pancake (C+),
+  and the original Atlas is Classic's tooling with cast-on detail (A-).
 - Brass (Overland, Key Imports, Tenshodo, etc.) is its own thing: detail is S,
   running varies, prices live in their own world.
 - Price isn't the ranking. Guide HO medians roughly track the order (Genesis
