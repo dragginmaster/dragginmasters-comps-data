@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-07",
  "source": "eBay sold listings, harvested by hand",
- "count": 3861,
+ "count": 3784,
  "comps": [
   {
    "model": "U25B",
@@ -47727,19 +47727,6 @@
    "url": "https://www.ebay.com/itm/135740632225?nordt=true"
   },
   {
-   "model": "AC4400CW",
-   "brand": "Athearn",
-   "scale": "HO",
-   "road": "Ferromex",
-   "control": "DC",
-   "condition": "New",
-   "price": 244.99,
-   "date": "2026-02-06",
-   "ebayId": "135740702344",
-   "note": "Athearn Genesis ATHG31685 AC4400CW, Ferromex #4506, $244.99. Multi-qty 2: identical units at the listed price. Page unverified (fetch 404) \u2014 condition filed New by analogy with the sibling ATHG31680 listing from the same seller, MUST be confirmed on the device-browser re-check before banking. Price is API price. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/135740702344?nordt=true"
-  },
-  {
    "model": "GP7",
    "brand": "Athearn",
    "scale": "HO",
@@ -47821,19 +47808,6 @@
    "model": "AC4400CW",
    "brand": "Athearn Genesis",
    "scale": "HO",
-   "road": "Kansas City Southern",
-   "control": "DC",
-   "condition": "Used",
-   "price": 244.99,
-   "date": "2026-03-04",
-   "ebayId": "197260886467",
-   "note": "BANK-CANDIDATE, page unverified: 'Athearn ATHG31689 AC4400CW Kansas City Southern #2020 Locomotive HO Scale', 3 identical units at $244.99 each \u2014 a fixed-price multi-qty listing of identical units banks at the per-unit price. ATHG prefix = Athearn Genesis; model AC4400CW matches the guide string. Condition and test statement not stated in the title \u2014 device browser must confirm condition and a tes [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/197260886467?nordt=true"
-  },
-  {
-   "model": "AC4400CW",
-   "brand": "Athearn Genesis",
-   "scale": "HO",
    "road": "CP Rail",
    "control": "DCC+Sound",
    "condition": "New",
@@ -47842,19 +47816,6 @@
    "ebayId": "197260977470",
    "note": "Athearn ATHG31782 AC4400CW CP Rail #9500, DCC & Sound. Condition New per page \u2014 New banks without a test statement. Multi-qty listing of identical units (2 sold) at the $319.99 per-unit price; page price agrees with API. Brand Athearn Genesis per the ATHG catalog prefix (Genesis line).",
    "url": "https://www.ebay.com/itm/197260977470?nordt=true"
-  },
-  {
-   "model": "AC4400CW",
-   "brand": "Athearn Genesis",
-   "scale": "HO",
-   "road": "Union Pacific",
-   "control": "DCC+Sound",
-   "condition": "Used",
-   "price": 319.99,
-   "date": "2026-02-19",
-   "ebayId": "197260981514",
-   "note": "Page fetch failed (404) \u2014 unverified here. Per vetting method, kept BANK-CANDIDATE; device browser must re-check sold page to confirm condition, a test statement (if Used), and the price. Title: 'Athearn ATHG31792 AC4400CW Union Pacific #6812 Locomotive w/DCC & Sound HO Scale' \u2014 ATHG prefix states the Athearn Genesis line. Multi-quantity: 2 sold at the listed per-unit price. Price shown is the API [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/197260981514?nordt=true"
   },
   {
    "model": "AC4400CW",
@@ -47873,32 +47834,6 @@
    "model": "AC4400CW",
    "brand": "Athearn Genesis",
    "scale": "HO",
-   "road": "CEFX",
-   "control": "DC",
-   "condition": "Used",
-   "price": 169.99,
-   "date": "2026-04-15",
-   "ebayId": "256610423081",
-   "note": "BANK-CANDIDATE, page unverified (fetch 404). Athearn Genesis 2.0 G31544 AC4400CW, CEFX #1002 (CIT Group). Multi-qty: fixed-price listing, 2 identical units sold at the per-unit price $169.99. Road filed CEFX per the title (API road 'Athearn' is wrong). Condition filed Used but UNCONFIRMED \u2014 device browser must confirm before banking: condition, explicit tested/working statement (if Used), sold pri [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/256610423081?nordt=true"
-  },
-  {
-   "model": "AC4400CW",
-   "brand": "Athearn Genesis",
-   "scale": "HO",
-   "road": "CEFX",
-   "control": "DCC+Sound",
-   "condition": "Used",
-   "price": 219.99,
-   "date": "2026-02-10",
-   "ebayId": "256633461665",
-   "note": "CEFX #1002. Title: 'Athearn Genesis 2.0 G31644 HO Scale AC4400CW The CIT Group CEFX 1002 with DCC So...' \u2014 guide has Athearn Genesis AC4400CW HO and CEFX as a road. Control filed DCC+Sound per the truncated 'with DCC So' in the title (API says DCC \u2014 page must confirm sound). Multi-qty listing (2 sold) of identical units at the $219.99 per-unit price, so it banks at that price. No test statement in [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/256633461665?nordt=true"
-  },
-  {
-   "model": "AC4400CW",
-   "brand": "Athearn Genesis",
-   "scale": "HO",
    "road": "Kansas City Southern",
    "control": "DC",
    "condition": "New",
@@ -47907,19 +47842,6 @@
    "ebayId": "365566656668",
    "note": "Kansas City Southern #2037. New (no test statement needed). ATHG31690 = Athearn Genesis line. Multi-qty fixed-price listing, 3 sold at $244.99 per unit. Control unstated in listing \u2192 DC per rule (ATHG Genesis is DCC-ready by design \u2014 flag for device-browser confirmation). Screenshot still pending.",
    "url": "https://www.ebay.com/itm/365566656668?nordt=true"
-  },
-  {
-   "model": "AC4400CW",
-   "brand": "Athearn Genesis",
-   "scale": "HO",
-   "road": "CP Rail",
-   "control": "DCC+Sound",
-   "condition": "Used",
-   "price": 319.99,
-   "date": "2026-11-11",
-   "ebayId": "365566712656",
-   "note": "BANK-CANDIDATE, page unverified: 'Athearn ATHG31784 AC4400CW, CP Rail #9517 Locomotive w/ DCC & Sound HO Scale', 2 identical units at $319.99 each \u2014 a fixed-price multi-qty listing of identical units banks at the per-unit price. ATHG prefix = Athearn Genesis; model AC4400CW matches the guide string (Athearn Genesis AC4400CW HO has 3 guide comps). API road 'Athearn' is wrong \u2014 road is CP Rail per t [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/365566712656?nordt=true"
   },
   {
    "model": "GP35",
@@ -48106,19 +48028,6 @@
   {
    "model": "Class J 4-8-4",
    "brand": "Bachmann",
-   "scale": "HO",
-   "road": "Norfolk & Western",
-   "control": "DC",
-   "condition": "Used",
-   "price": 88.0,
-   "date": "2026-11-29",
-   "ebayId": "327381735361",
-   "note": "Norfolk & Western Class J. Title: 'Bachmann HO Scale Norfolk & Western Class J Steam Locomotive'. Model string 'Class J 4-8-4' matches existing guide strings (Bachmann Spectrum N, ScaleTrains HO); this would be the first Bachmann HO entry under it \u2014 flag for Don at merge. Road number not in title \u2014 needs photo/page confirmation. No test statement in the title \u2014 page check still needed (fetch faile [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/327381735361?nordt=true"
-  },
-  {
-   "model": "Class J 4-8-4",
-   "brand": "Bachmann",
    "scale": "N",
    "road": "Norfolk & Western",
    "control": "DC",
@@ -48169,58 +48078,6 @@
    "url": "https://www.ebay.com/itm/287702682084?nordt=true"
   },
   {
-   "model": "Big Boy 4-8-8-4",
-   "brand": "Broadway Limited",
-   "scale": "N",
-   "road": "Union Pacific",
-   "control": "DCC+Sound",
-   "condition": "Used",
-   "price": 429.95,
-   "date": "2026-11-25",
-   "ebayId": "128187902982",
-   "note": "Union Pacific #4007. 'BLI N Scale UP Big Boy 4-8-8-4 Steam Loco #4007 Paragon4, DCC/Sound/Smoke (7230)' \u2014 BLI = Broadway Limited; guide has Broadway Limited Big Boy 4-8-8-4 N. No test statement in the title \u2014 page check still needed (fetch failed 429) to confirm tested/working + page price. Price is the API price until the page is read. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/128187902982?nordt=true"
-  },
-  {
-   "model": "E8A",
-   "brand": "Broadway Limited",
-   "scale": "HO",
-   "road": "Southern",
-   "control": "DCC+Sound",
-   "condition": "New",
-   "price": 225.0,
-   "date": "2026-06-01",
-   "ebayId": "177647892162",
-   "note": "Southern, DCC Quantum Sound, NEW (banks without a test statement). Road number not in title \u2014 photo-only, needs photo confirmation. Sold page 404'd on fetch so price is the API price, unverified. Screenshot still pending. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/177647892162?nordt=true"
-  },
-  {
-   "model": "E8A",
-   "brand": "Broadway Limited",
-   "scale": "HO",
-   "road": "Burlington",
-   "control": "DCC+Sound",
-   "condition": "Used",
-   "price": 224.95,
-   "date": "2026-05-07",
-   "ebayId": "198104505073",
-   "note": "BANK-CANDIDATE, page unverified (404 on fetch \u2014 device browser re-check still needed, incl. screenshot). Title: 'HO Scale **BURLINGTON** E8A Diesel, CBQ 9964 - Broadway 2355, DCC Paragon2 Sound'. Brand per title is Broadway Limited (catalog 2355); road number CBQ #9964 from title. Non-US sale \u2014 USD price not provable from the failed fetch; device re-check must confirm the USD sale price. No test s [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/198104505073?nordt=true"
-  },
-  {
-   "model": "SD70ACe",
-   "brand": "Broadway Limited",
-   "scale": "N",
-   "road": "Progress Rail",
-   "control": "DCC-ready",
-   "condition": "Used",
-   "price": 229.99,
-   "date": "2026-11-26",
-   "ebayId": "158226438694",
-   "note": "BANK-CANDIDATE, page unverified: 'BROADWAY LTD N SCALE EMD SD70 ACe DEMO PROGRESS RAIL DC/DCC READY #1201 PN 9967', $229.99. Brand Broadway Limited and model SD70ACe match guide strings (Broadway Limited SD70ACe N has 17 guide comps). No test statement visible in title; condition not stated in title \u2014 device browser must confirm condition and a tested/working statement (or New status) in the full  [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/158226438694?nordt=true"
-  },
-  {
    "model": "E8A",
    "brand": "Challenger Imports",
    "scale": "HO",
@@ -48232,32 +48089,6 @@
    "ebayId": "158335318942",
    "note": "Sold page: 'ENGINE ROAD TESTED OK IN BOTH [directions]' \u2014 test statement. Brand Challenger Imports per item specifics (CIL). B&O E8A #92, brass, factory paint.",
    "url": "https://www.ebay.com/itm/158335318942?nordt=true"
-  },
-  {
-   "model": "Aerotrain",
-   "brand": "Con-Cor",
-   "scale": "HO",
-   "road": "",
-   "control": "DCC-ready",
-   "condition": "Used",
-   "price": 415.0,
-   "date": "2026-04-06",
-   "ebayId": "336498600534",
-   "note": "GM Demonstrator Aerotrain, DCC Ready, auction $415.00 (API price; page unverified \u2014 fetch 404). CONDITION AND TEST STATEMENT UNVERIFIED: device browser must confirm condition, any test statement, road, and the $415.00 price before this banks. Model Aerotrain is a new guide model string (Con-Cor has no Aerotrain in the guide yet). Screenshot still pending. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/336498600534?nordt=true"
-  },
-  {
-   "model": "E8A + E8B",
-   "brand": "Con-Cor",
-   "scale": "HO",
-   "road": "Southern Pacific",
-   "control": "DC",
-   "condition": "Used",
-   "price": 90.89,
-   "date": "2026-11-23",
-   "ebayId": "800769239911",
-   "note": "BANK-CANDIDATE, page unverified: 'CON-COR SOUTHERN PACIFIC DAYLIGHT E-8 UNIT POWERED A + DUMMY B HO SCALE', $90.89. Factory A+B pair (powered A + dummy B) \u2014 banks as a pair at the pair price in its own tier 'E8A + E8B' (coordinator fix: was filed as 'E8A'). No test statement visible in title \u2014 device browser must confirm a tested/working statement + screenshot before banking. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/800769239911?nordt=true"
   },
   {
    "model": "Pioneer Zephyr",
@@ -48299,19 +48130,6 @@
    "url": "https://www.ebay.com/itm/267850337725?nordt=true"
   },
   {
-   "model": "ES44AC",
-   "brand": "Fox Valley",
-   "scale": "N",
-   "road": "Chessie System",
-   "control": "DCC",
-   "condition": "Used",
-   "price": 224.99,
-   "date": "2026-11-27",
-   "ebayId": "117536565443",
-   "note": "Chessie System #1973. Title: 'Fox Valley N Scale GE ES44-G1 Diesel Chessie Systems #1973 DCC'. Filed as ES44AC \u2014 guide has Fox Valley ES44AC N; 'ES44-G1' is not a GE designation, so it reads as seller error, but the page should confirm the model (fetch failed 429). Road is Chessie System (API 'GE' is the builder, not the road). No test statement in the title \u2014 page check still needed to confirm te [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/117536565443?nordt=true"
-  },
-  {
    "model": "Class 20",
    "brand": "Graham Farish",
    "scale": "N",
@@ -48325,32 +48143,6 @@
    "url": "https://www.ebay.com/itm/900113186595?nordt=true"
   },
   {
-   "model": "E8A + E8B",
-   "brand": "HobbyTown",
-   "scale": "HO",
-   "road": "",
-   "control": "DC",
-   "condition": "Used",
-   "price": 44.44,
-   "date": "2026-07-26",
-   "ebayId": "278216844141",
-   "note": "HobbyTown E8A,E8B diecast pair. Page fetch 404'd \u2014 unverified here. Device browser must confirm: (1) factory A+B pair vs two separate units sold as a lot (lot = trash), (2) a tested/working statement, (3) road/road numbers. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/278216844141?nordt=true"
-  },
-  {
-   "model": "E8A + E8B",
-   "brand": "HobbyTown",
-   "scale": "HO",
-   "road": "Great Northern",
-   "control": "DC",
-   "condition": "Used",
-   "price": 90.99,
-   "date": "2026-06-11",
-   "ebayId": "406991234585",
-   "note": "BANK-CANDIDATE, page unverified (fetch 404). Pair: E8A #500 + E8B #503 sold together at $90.99. Device browser must confirm before banking: (1) factory A+B pairing vs two-loco lot, (2) explicit tested/working statement for the Used pair, (3) screenshot. Road number shown is the A unit #500; B unit #503. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/406991234585?nordt=true"
-  },
-  {
    "model": "Rh 1116",
    "brand": "Hobbytrain",
    "scale": "N",
@@ -48362,19 +48154,6 @@
    "ebayId": "840008547842",
    "note": "Title test statement: 'WORKING'. Hobbytrain N \u00d6BB Rh 1116 240-3 Railjet Taurus, DCC Sound, $240.95. Model 'Rh 1116' is a new tier (Taurus is the Siemens family name; the \u00d6BB class is 1116). Road number filed as 240 (unit 1116.240-3) \u2014 confirm from photo on the device-browser re-check. Screenshot still pending.",
    "url": "https://www.ebay.com/itm/840008547842?nordt=true"
-  },
-  {
-   "model": "ET44AC",
-   "brand": "InterMountain",
-   "scale": "HO",
-   "road": "Union Pacific",
-   "control": "DCC+Sound",
-   "condition": "Used",
-   "price": 156.0,
-   "date": "2026-10-07",
-   "ebayId": "117449518699",
-   "note": "Union Pacific ET44AC with LokSound. Title: 'InterMountain HO Scale UP ET44AC With LokSound'. Control filed DCC+Sound per 'LokSound' (API says DC \u2014 page must confirm). Guide has InterMountain ET44AC HO. Road number not in title \u2014 needs photo/page confirmation. Multi-qty listing (6 sold) of identical units at the $156.00 per-unit price, so it banks at that price. No test statement in the title \u2014 pag [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/117449518699?nordt=true"
   },
   {
    "model": "F7A",
@@ -48445,32 +48224,6 @@
    "model": "GP10",
    "brand": "InterMountain",
    "scale": "HO",
-   "road": "",
-   "control": "DCC+Sound",
-   "condition": "Used",
-   "price": 177.5,
-   "date": "2026-08-17",
-   "ebayId": "158186051171",
-   "note": "Page fetch failed (404) \u2014 unverified here. Per vetting method, kept BANK-CANDIDATE; device browser must re-check sold page to confirm a test statement. Title: 'HO Scale Intermountain GP-10 PRECISION #980 Factory LokSound DCC/Sound'. Model filed as 'GP10' per the existing guide string (InterMountain GP10 HO). Road not stated in the input \u2014 'PRECISION' in the title may be the road; needs photo confi [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/158186051171?nordt=true"
-  },
-  {
-   "model": "GP10",
-   "brand": "InterMountain",
-   "scale": "HO",
-   "road": "Bloomer",
-   "control": "DCC+Sound",
-   "condition": "New",
-   "price": 279.95,
-   "date": "2026-09-01",
-   "ebayId": "227440828646",
-   "note": "BANK-CANDIDATE, page unverified (fetch 404). Title: 'Intermountain GP10 Bloomer #7504 Sound/DCC HO Scale NEW RELEASE!' \u2014 New, so no test statement needed. Device browser must confirm before banking: road name/number as lettered, sold price, screenshot. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/227440828646?nordt=true"
-  },
-  {
-   "model": "GP10",
-   "brand": "InterMountain",
-   "scale": "HO",
    "road": "Illinois Central",
    "control": "DCC+Sound",
    "condition": "New",
@@ -48479,19 +48232,6 @@
    "ebayId": "257740722496",
    "note": "InterMountain GP10 Illinois Central #8047 'FROG EYES', ESU LokSound. Condition New: Other per page \u2014 New banks without a test statement. Page price $341.00 agrees with API. Note: page specifics list Corporate Roadname 'Illinois Central Gulf' while the title says Illinois Central; road kept as Illinois Central per title.",
    "url": "https://www.ebay.com/itm/257740722496?nordt=true"
-  },
-  {
-   "model": "GP10",
-   "brand": "InterMountain",
-   "scale": "HO",
-   "road": "Illinois Central",
-   "control": "DC",
-   "condition": "New",
-   "price": 145.0,
-   "date": "2026-08-24",
-   "ebayId": "267765280366",
-   "note": "BANK-CANDIDATE, page unverified (rate-limited fetch, not re-attempted): title 'HO Scale InterMountain 49811-01 GP10 Illinois Central \"Death Star\" Cab 8042 NEW' \u2014 brand, model GP10 (matches guide string; InterMountain GP10 HO has 3 guide comps), road Illinois Central #8042, and NEW condition all stated in the title. New banks without a test statement. Catalog 49811-01 is a catalog number, not a roa [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/267765280366?nordt=true"
   },
   {
    "model": "GP10",
@@ -48523,19 +48263,6 @@
    "model": "GP10",
    "brand": "InterMountain",
    "scale": "HO",
-   "road": "GATX",
-   "control": "DCC+Sound",
-   "condition": "New",
-   "price": 217.5,
-   "date": "2026-08-27",
-   "ebayId": "287537159609",
-   "note": "BANK-CANDIDATE, page unverified (404 on fetch \u2014 device browser re-check still needed, incl. screenshot). Title: 'Intermountain #49874S-04 HO Scale EMD GP-10, GATX, GMTX #653 DCC & Sound New'. New item banks without a test statement. Model GP10 matches the guide string exactly (InterMountain GP10 HO). Road number GMTX #653 from title. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/287537159609?nordt=true"
-  },
-  {
-   "model": "GP10",
-   "brand": "InterMountain",
-   "scale": "HO",
    "road": "Illinois Central",
    "control": "DCC",
    "condition": "New",
@@ -48544,19 +48271,6 @@
    "ebayId": "287684705323",
    "note": "InterMountain GP10, Illinois Central #8051, New, DCC, $170.50. Sold page: Condition New, Grade C-10 Mint-Brand New, Year Manufactured 2026, Control System Digital, Brand InterMountain. New banks without a test statement; screenshot still pending (device browser).",
    "url": "https://www.ebay.com/itm/287684705323?nordt=true"
-  },
-  {
-   "model": "GP10",
-   "brand": "InterMountain",
-   "scale": "HO",
-   "road": "Bloomer",
-   "control": "DCC+Sound",
-   "condition": "New",
-   "price": 279.95,
-   "date": "2026-09-01",
-   "ebayId": "307077407807",
-   "note": "InterMountain GP10, Bloomer #7561, Sound/DCC, NEW RELEASE, $279.95. Sold page fetch 404'd \u2014 page unverified; device browser must confirm condition, price + screenshot before banking. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/307077407807?nordt=true"
   },
   {
    "model": "GP10",
@@ -48585,58 +48299,6 @@
    "url": "https://www.ebay.com/itm/327268784821?nordt=true"
   },
   {
-   "model": "GP10",
-   "brand": "InterMountain",
-   "scale": "HO",
-   "road": "GAXT",
-   "control": "DCC+Sound",
-   "condition": "Used",
-   "price": 230.0,
-   "date": "2026-09-02",
-   "ebayId": "336771185201",
-   "note": "InterMountain GP-10 GAXT, DCC and Sound. Page fetch 404'd \u2014 unverified here. Device browser must confirm condition and, if Used, an explicit tested/working statement, plus road/road number from the photos, before banking. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/336771185201?nordt=true"
-  },
-  {
-   "model": "GP16",
-   "brand": "InterMountain",
-   "scale": "HO",
-   "road": "Pee Dee River",
-   "control": "DCC+Sound",
-   "condition": "Used",
-   "price": 149.0,
-   "date": "2026-09-06",
-   "ebayId": "178457147159",
-   "note": "Pee Dee River GP16, DCC ESU LokSound (title: 'InterMountain Railway HO Scale Pee Dee River GP16 49831S-03 DCC ESU Loksound'). Guide already has InterMountain GP16 HO Pee Dee River DCC+Sound (ebayId 117172550421, #1842). 49831S-03 is the catalog number, not the road number \u2014 road number not in title, needs photo/page confirmation. No test statement in the title \u2014 page check still needed (fetch fail [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/178457147159?nordt=true"
-  },
-  {
-   "model": "GP16",
-   "brand": "InterMountain",
-   "scale": "HO",
-   "road": "Aberdeen, Carolina & Western",
-   "control": "DCC+Sound",
-   "condition": "Used",
-   "price": 225.0,
-   "date": "2026-08-18",
-   "ebayId": "267760373098",
-   "note": "Aberdeen, Carolina & Western #1721, 'w/ Sound' (control DCC+Sound per title; API said DC \u2014 conflict flagged). Price $225.00 is the API price; page unverified \u2014 fetch 404. CONDITION, TEST STATEMENT, CONTROL AND PRICE UNVERIFIED: device browser must confirm before this banks. Screenshot still pending. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/267760373098?nordt=true"
-  },
-  {
-   "model": "2-6-0",
-   "brand": "KTM",
-   "scale": "HO",
-   "road": "",
-   "control": "DC",
-   "condition": "Used",
-   "price": 58.88,
-   "date": "2026-11-30",
-   "ebayId": "407398225016",
-   "note": "Title: Vintage KTM Katsumi HO brass 2-6-0 Old Timer steam loco. No test statement visible in title; road not stated; page unverified (fetch rate-limited 429) \u2014 device browser must confirm test statement, road and condition before banking. Price is API price. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/407398225016?nordt=true"
-  },
-  {
    "model": "4-6-2",
    "brand": "Kato",
    "scale": "N",
@@ -48650,19 +48312,6 @@
    "url": "https://www.ebay.com/itm/377173608677?nordt=true"
   },
   {
-   "model": "AC4400CW",
-   "brand": "Kato",
-   "scale": "HO",
-   "road": "BNSF",
-   "control": "DC",
-   "condition": "Used",
-   "price": 100.0,
-   "date": "2026-06-15",
-   "ebayId": "227379039458",
-   "note": "Kato AC4400CW, BNSF #5622, DC, Used, $100.00 (auction, 32 bids). Test statement in title: 'DC Tested'. Brand Kato identified from Kato 37-6444 \u2014 the HO GE AC4400CW BNSF Heritage II #5622 (Walthers archive / TrainOrders, 2011 release). Sold page fetch was rate-limited, so the device browser must confirm price, test statement + screenshot before banking. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/227379039458?nordt=true"
-  },
-  {
    "model": "C44-9W",
    "brand": "Kato",
    "scale": "N",
@@ -48674,32 +48323,6 @@
    "ebayId": "127657899610",
    "note": "BNSF #667 'Ex-SF Warbonnet', DC DCC READY, MPN 176-3516. New (no test statement needed). Multi-qty fixed-price listing, 10 sold at the per-unit price. PRICE FLAG: page now shows US $118.95 (live listing); API transaction price $118.19 used here \u2014 device browser must confirm the Nov 29 sale price. Screenshot still pending.",
    "url": "https://www.ebay.com/itm/127657899610?nordt=true"
-  },
-  {
-   "model": "C44-9W",
-   "brand": "Kato",
-   "scale": "N",
-   "road": "BNSF",
-   "control": "DCC-ready",
-   "condition": "Used",
-   "price": 109.08,
-   "date": "2026-11-28",
-   "ebayId": "127989235977",
-   "note": "BNSF #5656. Title: 'KATO 1767114 N Scale GE C4400CW BNSF LOCOMOTIVE #5656 DC, DCC READY 176-7114'. Filed as C44-9W, not C4400CW: Kato 176-7114 is Kato's N scale C44-9W, BNSF #5656 is a C44-9W (5500-series), and the guide has Kato C44-9W N but no C4400CW tier \u2014 flag for page confirmation (fetch failed 429). 176-7114 is the catalog number, not the road number. Multi-qty listing (3 sold) of identical [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/127989235977?nordt=true"
-  },
-  {
-   "model": "C44-9W",
-   "brand": "Kato",
-   "scale": "N",
-   "road": "Norfolk Southern",
-   "control": "DC",
-   "condition": "New",
-   "price": 109.5,
-   "date": "2026-11-27",
-   "ebayId": "820134141059",
-   "note": "Kato C44-9W (176-3703), Norfolk Southern, UNNUMBERED, New, DC, $109.50 (API sale price Nov 27; live listing now shows $115.00/ea \u2014 price moved since the sale, so the API transaction price is used). Multi-qty identical new units (2 sold) at per-unit price. Note: the live listing carries 'or Best Offer' \u2014 device browser should confirm the Nov 27 sale was at-ask, not a best offer, + screenshot before banking \u2014 banked Dec 7, 2026 on Don's Week 1 closeout without that confirmation.",
-   "url": "https://www.ebay.com/itm/820134141059?nordt=true"
   },
   {
    "model": "C56",
@@ -48757,19 +48380,6 @@
    "model": "ES44AC",
    "brand": "Kato",
    "scale": "N",
-   "road": "Canadian Pacific",
-   "control": "DC",
-   "condition": "Used",
-   "price": 111.55,
-   "date": "2026-11-29",
-   "ebayId": "128018312385",
-   "note": "Canadian Pacific #8736. Title: 'KATO 1768945 N SCALE GE ES44AC CANADIAN PACIFIC #8736 LOCOMOTIVE 176-8945'. 176-8945 is the catalog number, not the road number. Guide has Kato ES44AC N. Multi-qty listing (2 sold) of identical units at the $111.55 per-unit price, so it banks at that price. No test statement in the title \u2014 page check still needed (fetch failed 429) to confirm tested/working + page p [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/128018312385?nordt=true"
-  },
-  {
-   "model": "ES44AC",
-   "brand": "Kato",
-   "scale": "N",
    "road": "Canadian National",
    "control": "DC",
    "condition": "New",
@@ -48817,32 +48427,6 @@
    "ebayId": "137572594727",
    "note": "New (NIB) item banks without a test statement. Sold page confirms sale Sat Nov 28 at US $159.66, Condition New, Brand KATO, MPN 3103-1. Title form is 'GE6/6-1'; filed as 'Ge 6/6 I' (Kato's designation for the RhB Krokodil). No road number stated \u2014 needs photo confirmation. Road filed as Rhaetian Railway (title misspells it 'Rhatische').",
    "url": "https://www.ebay.com/itm/137572594727?nordt=true"
-  },
-  {
-   "model": "NW2",
-   "brand": "Kato",
-   "scale": "N",
-   "road": "Burlington Northern",
-   "control": "DCC",
-   "condition": "Used",
-   "price": 178.56,
-   "date": "2026-11-07",
-   "ebayId": "256777447617",
-   "note": "BANK-CANDIDATE, page unverified: 'Kato ~ N Scale ~ EMD NW2 ~ Burlington Northern #534 ~ DCC Version ~ 176-4377DCC', 2 identical units at $178.56 each \u2014 a fixed-price multi-qty listing of identical units banks at the per-unit price. Brand Kato and model NW2 match guide strings (Kato NW2 N has 20 guide comps). 176-4377 is the catalog number; #534 is the painted road number. Condition and test statem [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/256777447617?nordt=true"
-  },
-  {
-   "model": "NW2",
-   "brand": "Kato",
-   "scale": "N",
-   "road": "Burlington Northern",
-   "control": "DCC",
-   "condition": "Used",
-   "price": 169.99,
-   "date": "2026-10-26",
-   "ebayId": "365518000430",
-   "note": "Burlington Northern #534. Title: 'Kato 176-4377DCC EMD NW2 Burlington Northern #534 w/ DCC Locomotive N Scale'. 176-4377 is the catalog number, not the road number \u2014 the painted number is #534. Guide has Kato NW2 N. Multi-qty listing (4 sold) of identical units at the $169.99 per-unit price, so it banks at that price. No test statement in the title \u2014 page check still needed (fetch failed 429) to c [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/365518000430?nordt=true"
   },
   {
    "model": "SD40-2",
@@ -48949,19 +48533,6 @@
    "url": "https://www.ebay.com/itm/178384414562?nordt=true"
   },
   {
-   "model": "SD70M",
-   "brand": "Kato",
-   "scale": "N",
-   "road": "Union Pacific",
-   "control": "DC",
-   "condition": "Used",
-   "price": 124.99,
-   "date": "2026-11-29",
-   "ebayId": "366679776072",
-   "note": "BANK-CANDIDATE, page unverified: 'Kato 176-1616 EMD SD70M Union Pacific #1616 'Abraham Lincoln' Locomotive N Scale', 2 identical units at $124.99 each \u2014 a fixed-price multi-qty listing of identical units banks at the per-unit price. Brand Kato and model SD70M match guide strings (Kato SD70M N has 13 guide comps). Catalog 176-1616 shares digits with road #1616, but the title confirms #1616 as the p [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/366679776072?nordt=true"
-  },
-  {
    "model": "BL2",
    "brand": "Life-Like",
    "scale": "N",
@@ -49001,45 +48572,6 @@
    "url": "https://www.ebay.com/itm/307249223878?nordt=true"
   },
   {
-   "model": "F7",
-   "brand": "Life-Like",
-   "scale": "HO",
-   "road": "Burlington Northern",
-   "control": "DC",
-   "condition": "Used",
-   "price": 18.91,
-   "date": "2026-11-25",
-   "ebayId": "800952778395",
-   "note": "Burlington Northern #9790. Brand 'Life Like' and model F7 stated in title ('Ho Scale Engine Life Like Burlington Northern F7 Diesel Locomotive #9790 Box'). No test statement in the title \u2014 page check still needed (fetch failed 429) to confirm tested/working + page price before banking. Price is the API price until the page is read. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/800952778395?nordt=true"
-  },
-  {
-   "model": "F7",
-   "brand": "Life-Like",
-   "scale": "HO",
-   "road": "Burlington Northern",
-   "control": "DC",
-   "condition": "Used",
-   "price": 19.95,
-   "date": "2026-11-23",
-   "ebayId": "800953768470",
-   "note": "Life-Like F7 (catalog 8688), Burlington Northern #9790, Used, $19.95. NO test statement visible in the title, and the sold page could not be fetched (rate-limited) \u2014 device browser must confirm a tested/working statement + screenshot before banking. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/800953768470?nordt=true"
-  },
-  {
-   "model": "GP18",
-   "brand": "Life-Like",
-   "scale": "HO",
-   "road": "New York Susquehanna & Western",
-   "control": "DC",
-   "condition": "Used",
-   "price": 22.0,
-   "date": "2026-11-23",
-   "ebayId": "920172399541",
-   "note": "Life-Like GP18, New York Susquehanna & Western #1802, Used, $22.00. Title says 'As-Is' \u2014 NO test statement visible in the title, and the sold page could not be fetched (rate-limited), so the device browser must confirm a tested/working statement + screenshot before banking. Road string per guide's most-used form. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/920172399541?nordt=true"
-  },
-  {
    "model": "GP38",
    "brand": "Life-Like",
    "scale": "HO",
@@ -49066,19 +48598,6 @@
    "url": "https://www.ebay.com/itm/358573557690?nordt=true"
   },
   {
-   "model": "GP38-2",
-   "brand": "Life-Like",
-   "scale": "N",
-   "road": "",
-   "control": "DC",
-   "condition": "Used",
-   "price": 39.99,
-   "date": "2026-11-25",
-   "ebayId": "206692041637",
-   "note": "Title: Life-Like N 2098 Burlington EMD GP38-2 #7841 VG. Road ambiguous in title ('Burlington' \u2014 Route vs Northern) and API road field wrongly says 'EMD'; no test statement in title; page unverified (fetch rate-limited 429) \u2014 device browser must confirm road and test statement before banking. Price is API price. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/206692041637?nordt=true"
-  },
-  {
    "model": "2-8-4 Berkshire",
    "brand": "Lionel",
    "scale": "HO",
@@ -49090,32 +48609,6 @@
    "ebayId": "327471505302",
    "note": "Lionel 31960 Polar Express 1225 (2-8-4 Berkshire). Condition New per page \u2014 New banks without a test statement. Model '2-8-4 Berkshire' matches an existing guide string. FLAG for device browser: title says 'Model Kit NIB' but item specifics say Assembly Status Ready to Go/Pre-built; confirm it is pre-built/assembled, not an unassembled kit, before banking. Page also lists Scale 1:22.5 but Gauge HO",
    "url": "https://www.ebay.com/itm/327471505302?nordt=true"
-  },
-  {
-   "model": "GP20",
-   "brand": "Mantua",
-   "scale": "HO",
-   "road": "Burlington Northern",
-   "control": "DC",
-   "condition": "Used",
-   "price": 15.5,
-   "date": "2026-11-16",
-   "ebayId": "257842910811",
-   "note": "Burlington Northern #5628. Test statement in title: 'Working' ('Ho Scale Mantua/ Tyco Burlington #5628 Diesel Locomotive Working'). Reference DB: Mantua/Tyco GP20, majority wear #5628; guide already has Mantua GP20 HO Burlington Northern #5628. Filed as Mantua per that existing comp. Page check still needed (fetch failed 429) to confirm page price / no best-offer. Price is the API price until the  [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/257842910811?nordt=true"
-  },
-  {
-   "model": "GP20",
-   "brand": "Mantua",
-   "scale": "HO",
-   "road": "Burlington Northern",
-   "control": "DC",
-   "condition": "Used",
-   "price": 12.0,
-   "date": "2026-11-29",
-   "ebayId": "307285712823",
-   "note": "Burlington Northern #5628. 'Ho Scale Tyco Mantua Burlington Diesel 5628' \u2014 reference DB: Mantua/Tyco GP20, 'the majority wear #5628'; guide already has Mantua GP20 HO Burlington Northern #5628 (ebayId 307159471238). Filed as Mantua per that existing comp. No test statement in the title \u2014 page check still needed (fetch failed 429) to confirm tested/working + page price. Price is the API price until [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/307285712823?nordt=true"
   },
   {
    "model": "SD40",
@@ -49131,32 +48624,6 @@
    "url": "https://www.ebay.com/itm/327147931027?nordt=true"
   },
   {
-   "model": "U28C",
-   "brand": "Minitrix",
-   "scale": "N",
-   "road": "Santa Fe",
-   "control": "DC",
-   "condition": "Used",
-   "price": 37.71,
-   "date": "2024-05-21",
-   "ebayId": "335340963371",
-   "note": "Santa Fe, EX/Box. Multi-qty fixed-price listing, 2 sold at $37.71 per unit. Page unverified \u2014 fetch 404. CONDITION, TEST STATEMENT AND PRICE UNVERIFIED: device browser must confirm before this banks (the listing is from May 2024, so the sold page may be gone). ROAD NUMBER photo-only (not recorded). Model U28C for Minitrix is a new guide combo (existence only in the reference DB). Screenshot still  [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/335340963371?nordt=true"
-  },
-  {
-   "model": "U28C",
-   "brand": "Minitrix",
-   "scale": "N",
-   "road": "Santa Fe",
-   "control": "DC",
-   "condition": "Used",
-   "price": 30.0,
-   "date": "2026-06-03",
-   "ebayId": "397854670434",
-   "note": "BANK-CANDIDATE, page unverified (fetch 404). Title: 'Mintrix n scale U28C Santa Fe DC' (Minitrix misspelled in title). Model U28C matches guide (Minitrix U28C N). Road number photo-only \u2014 none in title. Device browser must confirm before banking: explicit tested/working statement, road number, screenshot. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/397854670434?nordt=true"
-  },
-  {
    "model": "BR 52",
    "brand": "M\u00e4rklin",
    "scale": "HO",
@@ -49168,45 +48635,6 @@
    "ebayId": "860171566453",
    "note": "Deutsche Bahn. New: Other (no test statement needed). 3-rail AC Digital filed as DCC per the guide's convention for European digital locos (Roco digital files as DCC/DCC+Sound); no sound stated. $157.50 = page price (was $225.00). Road number photo-only \u2014 37171 is the MPN/catalog number, NOT recorded as a road number. Model BR 52 is a new guide model string. Screenshot still pending.",
    "url": "https://www.ebay.com/itm/860171566453?nordt=true"
-  },
-  {
-   "model": "4-8-4",
-   "brand": "Oriental Limited",
-   "scale": "N",
-   "road": "Northern Pacific",
-   "control": "DC",
-   "condition": "Used",
-   "price": 350.0,
-   "date": "2026-11-26",
-   "ebayId": "840159979814",
-   "note": "BANK-CANDIDATE, page unverified: 'N Scale Oriental Ltd. Brass Northern Pacific Railroad A-2 4-8-4 Steam Locomotive', $350.00. Brand Oriental Limited and model 4-8-4 match guide strings (Oriental Limited 4-8-4 N has 1 guide comp). No test statement visible in title \u2014 device browser must confirm a tested/working statement in the full listing before banking; screenshot pending. Road number only from  [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/840159979814?nordt=true"
-  },
-  {
-   "model": "AC4400CW",
-   "brand": "Overland Models",
-   "scale": "HO",
-   "road": "Southern Pacific",
-   "control": "DC",
-   "condition": "Used",
-   "price": 569.99,
-   "date": "2026-07-27",
-   "ebayId": "298207348053",
-   "note": "Overland OMI-6548.1 SP AC4400CW, LNIB. Road number photo-only (not in title) \u2014 needs photo confirmation. Test statement not verified: page fetch 404'd, device browser must confirm a tested/working statement before banking. [Coordinator fix: brand corrected to the guide string 'Overland Models'.] [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/298207348053?nordt=true"
-  },
-  {
-   "model": "AC4400CW",
-   "brand": "Overland Models",
-   "scale": "HO",
-   "road": "Union Pacific",
-   "control": "DC",
-   "condition": "Used",
-   "price": 542.29,
-   "date": "2026-02-01",
-   "ebayId": "406537856811",
-   "note": "BANK-CANDIDATE, page unverified: title 'NICE Overland 6557-1 HO Scale DC Brass Union Pacific 6885 AC4400CW Painted'. Brand Overland Models from title; model AC4400CW matches guide string. No test statement visible in title \u2014 device browser must confirm a tested/working statement in the full listing before banking; screenshot pending. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/406537856811?nordt=true"
   },
   {
    "model": "E6A",
@@ -49235,19 +48663,6 @@
    "url": "https://www.ebay.com/itm/147702612883?nordt=true"
   },
   {
-   "model": "2-8-8-2",
-   "brand": "Proto 2000",
-   "scale": "HO",
-   "road": "Norfolk & Western",
-   "control": "DC",
-   "condition": "Used",
-   "price": 295.0,
-   "date": "2026-02-26",
-   "ebayId": "336444961426",
-   "note": "Proto 2000 Heritage Steam Collection N&W #2020, item #31226 = N&W Y3 2-8-8-2 (confirmed via Trains.com forum: P2K 31226 is the N&W Y-3 2-8-8-2; road numbers 2000-2049). Auction, 7 bids, $295. Sold page fetch 404'd \u2014 page unverified; device browser must confirm test statement, price + screenshot before banking. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/336444961426?nordt=true"
-  },
-  {
    "model": "E7A",
    "brand": "Proto 2000",
    "scale": "HO",
@@ -49261,19 +48676,6 @@
    "url": "https://www.ebay.com/itm/168741030088?nordt=true"
   },
   {
-   "model": "E8A",
-   "brand": "Proto 2000",
-   "scale": "HO",
-   "road": "Chicago & North Western",
-   "control": "DCC",
-   "condition": "Used",
-   "price": 105.29,
-   "date": "2026-10-18",
-   "ebayId": "168636406630",
-   "note": "Chicago & North Western #5025 (title shows '#5025-A'). Test statement in title: 'DCC Equipped Tested\u2714'. Brand Proto2000 + model E8A per title; guide has Proto 2000 E8A HO. Page check still needed (fetch failed 429) to confirm page price / no best-offer. Price is the API price until the page is read. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/168636406630?nordt=true"
-  },
-  {
    "model": "GP30",
    "brand": "Proto 2000",
    "scale": "HO",
@@ -49285,58 +48687,6 @@
    "ebayId": "206725438369",
    "note": "Sold page: listing ended by seller Nov 28 (error in listing), 1 sold at US $40.00, condition New: Other. New banks without a test statement. Title road is just 'Burlington' and no road number is stated \u2014 road number and exact Burlington road name need photo confirmation at screenshot time.",
    "url": "https://www.ebay.com/itm/206725438369?nordt=true"
-  },
-  {
-   "model": "GP38-2",
-   "brand": "Proto 2000",
-   "scale": "HO",
-   "road": "L&N",
-   "control": "DC",
-   "condition": "Used",
-   "price": 119.99,
-   "date": "2026-06-25",
-   "ebayId": "116600520144",
-   "note": "Life-Like Proto 2000 HO GP38-2, L&N #4055, $119.99. Multi-qty 2: identical units at the listed per-unit price (fixed-price listing). No test statement visible in title; page unverified (fetch 404) \u2014 device browser must confirm test statement and condition before banking. Price is API price. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/116600520144?nordt=true"
-  },
-  {
-   "model": "GP38-2",
-   "brand": "Proto 2000",
-   "scale": "HO",
-   "road": "Louisville & Nashville",
-   "control": "DC",
-   "condition": "Used",
-   "price": 66.45,
-   "date": "2025-11-24",
-   "ebayId": "205855102173",
-   "note": "BANK-CANDIDATE, page unverified (fetch 404). Proto 2000 GP38-2 HO, L&N #4055 (catalog 30784 in title). Multi-qty: fixed-price listing, 2 identical units sold at the per-unit price $66.45. Condition filed Used but UNCONFIRMED \u2014 device browser must confirm before banking: condition, explicit tested/working statement (if Used), sold price, screenshot. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/205855102173?nordt=true"
-  },
-  {
-   "model": "GP9",
-   "brand": "Proto 2000",
-   "scale": "HO",
-   "road": "Norfolk & Western",
-   "control": "DC",
-   "condition": "Used",
-   "price": 53.19,
-   "date": "2026-04-03",
-   "ebayId": "297910244572",
-   "note": "Proto 2000 21640 N&W GP9 #832 w/ Dynamic Brakes, LN/Box. Page fetch 404'd \u2014 unverified here. Multi-qty listing (2 sold) of identical units at the per-unit price. Device browser must confirm condition and, if Used, an explicit tested/working statement, plus the road number, before banking. Model 'GP9' (unhyphenated) matches the guide. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/297910244572?nordt=true"
-  },
-  {
-   "model": "S1",
-   "brand": "Proto 2000",
-   "scale": "HO",
-   "road": "L&N",
-   "control": "DC",
-   "condition": "Used",
-   "price": 67.5,
-   "date": "2025-10-28",
-   "ebayId": "387869483286",
-   "note": "L&N S1 (Proto #23725). Sold page 404'd on fetch so no test statement could be verified \u2014 device browser re-check must confirm a tested/working statement before this banks. Road number not safely readable from the title ('LOCOMOTIVE-16' is ambiguous) \u2014 photo confirmation needed. Price is the API price (page unverified). Screenshot still pending. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/387869483286?nordt=true"
   },
   {
    "model": "Dash 8-40CM",
@@ -49355,19 +48705,6 @@
    "model": "E8A",
    "brand": "Rapido",
    "scale": "HO",
-   "road": "Illinois Central",
-   "control": "DCC+Sound",
-   "condition": "New",
-   "price": 271.92,
-   "date": "2026-06-21",
-   "ebayId": "255855781692",
-   "note": "Illinois Central #4032. Title: 'Rapido HO Scale ~ New 2026 ~ Illinois Central EMD E8A #4032 ~ DCC Sound ~ 28523'. 'New 2026' = New, so no test statement is needed. Guide has Rapido E8A HO. Multi-qty listing (2 sold) of identical units at the $271.92 per-unit price, so it banks at that price. Page check still needed (fetch failed 429) to confirm page price / no best-offer. Price is the API price un [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/255855781692?nordt=true"
-  },
-  {
-   "model": "E8A",
-   "brand": "Rapido",
-   "scale": "HO",
    "road": "Amtrak",
    "control": "DCC+Sound",
    "condition": "New",
@@ -49376,19 +48713,6 @@
    "ebayId": "255913887427",
    "note": "Amtrak Limited Edition 50th Anniversary E8A #4316, MPN 28599, DCC+Sound. Sold page: Condition New (banks without a test statement), Brand Rapido, DCC fitted + Sound Function, '8 sold' \u2014 identical units at a per-unit price. PRICE NOTE: the page is a live dealer listing whose current price is $360.99; the filed $307.78 is the API transaction price for the Nov 12 sale, not the current list price. Scr",
    "url": "https://www.ebay.com/itm/255913887427?nordt=true"
-  },
-  {
-   "model": "E8A",
-   "brand": "Rapido",
-   "scale": "HO",
-   "road": "Amtrak",
-   "control": "DCC+Sound",
-   "condition": "New",
-   "price": 233.99,
-   "date": "2026-06-03",
-   "ebayId": "256645166784",
-   "note": "Rapido 28503 HO Amtrak Phase 1 EMD E8A, DCC with Sound, #296, $233.99. Multi-qty 2: identical units at the listed price. Page unverified (fetch 404) \u2014 condition filed New by analogy with the sibling Rapido 28540 listing, MUST be confirmed on the device-browser re-check before banking. Price is API price. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/256645166784?nordt=true"
   },
   {
    "model": "E8A",
@@ -49498,19 +48822,6 @@
    "model": "E8A",
    "brand": "Rapido",
    "scale": "HO",
-   "road": "Missouri Pacific",
-   "control": "DC",
-   "condition": "Used",
-   "price": 258.5,
-   "date": "2026-10-03",
-   "ebayId": "257250864351",
-   "note": "Missouri Pacific #7021. Title: 'Rapido HO Scale ~ EMD E8A Missouri Pacific Mopac Eagle #7021 ~ DC Version ~28086'. Guide has Rapido E8A HO. Multi-qty listing (2 sold) of identical units at the $258.50 per-unit price, so it banks at that price. No test statement in the title \u2014 page check still needed (fetch failed 429) to confirm tested/working + page price. Price is the API price until the page is [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/257250864351?nordt=true"
-  },
-  {
-   "model": "E8A",
-   "brand": "Rapido",
-   "scale": "HO",
    "road": "Seaboard Coast Line",
    "control": "DC",
    "condition": "New",
@@ -49551,32 +48862,6 @@
    "brand": "Rapido",
    "scale": "HO",
    "road": "Texas & Pacific",
-   "control": "DC",
-   "condition": "Used",
-   "price": 228.6,
-   "date": "2026-07-28",
-   "ebayId": "257250874411",
-   "note": "BANK-CANDIDATE, page unverified: 'Rapido ~ HO Scale ~ EMD E8A ~ Texas & Pacific T&P #2012 ~ DC Version ~ 28102', 2 identical units at $228.60 each \u2014 a fixed-price multi-qty listing of identical units banks at the per-unit price. Brand Rapido and model E8A match guide strings. Condition and test statement not stated in the title \u2014 device browser must confirm condition and a tested/working statement [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/257250874411?nordt=true"
-  },
-  {
-   "model": "E8A",
-   "brand": "Rapido",
-   "scale": "HO",
-   "road": "Southern Pacific",
-   "control": "DCC+Sound",
-   "condition": "Used",
-   "price": 352.43,
-   "date": "2026-02-26",
-   "ebayId": "257262201633",
-   "note": "Southern Pacific #6050. Title: 'Rapido ~ HO Scale ~ EMD E8A ~ Southern Pacific SP #6050 ~ DCC & Sound ~ 28598'. Guide has Rapido E8A HO. Multi-qty listing (3 sold) of identical units at the $352.43 per-unit price, so it banks at that price. No test statement in the title \u2014 page check still needed (fetch failed 429) to confirm tested/working + page price. Price is the API price until the page is re [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/257262201633?nordt=true"
-  },
-  {
-   "model": "E8A",
-   "brand": "Rapido",
-   "scale": "HO",
-   "road": "Texas & Pacific",
    "control": "DCC+Sound",
    "condition": "New",
    "price": 335.69,
@@ -49597,32 +48882,6 @@
    "ebayId": "257334460241",
    "note": "Rapido E8A Rock Island Bicentennial #652, DCC Sound. Condition New per page \u2014 New banks without a test statement. Multi-qty listing of identical units (4 sold). PRICE NOTE: the page now shows $344.16 (current list after a later price cut) while the API transaction price for the recorded 2026-05-26 sale is $358.28; price recorded as the API transaction price, since the page figure is the later list",
    "url": "https://www.ebay.com/itm/257334460241?nordt=true"
-  },
-  {
-   "model": "E8A",
-   "brand": "Rapido",
-   "scale": "HO",
-   "road": "Lackawanna",
-   "control": "DCC+Sound",
-   "condition": "Used",
-   "price": 342.16,
-   "date": "2026-11-05",
-   "ebayId": "257407651156",
-   "note": "BANK-CANDIDATE, page unverified: 'Rapido ~ HO Scale ~ EMD E8A ~ Lackawanna DL&W #819 ~ DCC & Sound ~ 28580', 2 identical units at $342.16 each \u2014 a fixed-price multi-qty listing of identical units banks at the per-unit price. Brand Rapido and model E8A match guide strings (Rapido E8A HO has 8 guide comps). Condition and test statement not stated in the title \u2014 device browser must confirm condition  [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/257407651156?nordt=true"
-  },
-  {
-   "model": "E8A",
-   "brand": "Rapido",
-   "scale": "HO",
-   "road": "Union Pacific",
-   "control": "DCC+Sound",
-   "condition": "New",
-   "price": 312.72,
-   "date": "2026-01-23",
-   "ebayId": "286006428235",
-   "note": "Rapido E8A Union Pacific #942, 'New 2024', DCC Sound. Page fetch 404'd \u2014 unverified here. Multi-qty listing (3 sold) of identical units at the per-unit price. Device browser must confirm condition (New per title) and the page price before banking. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/286006428235?nordt=true"
   },
   {
    "model": "E8A",
@@ -49662,45 +48921,6 @@
    "ebayId": "256645166800",
    "note": "Factory Rapido 28540 E8A + E8B pair (DC/DCC/Sound), Union Pacific #938 + #938B \u2014 bank the PAIR at the pair price in the E8A + E8B tier. Condition New on the page (banks without a test statement). Multi-qty 2 pairs sold; API transaction price $474.99 for the Sep 30 sale \u2014 the page now shows the live listing at $499.99 with 13 sold, so the device-browser re-check should confirm the $474.99 sale pric",
    "url": "https://www.ebay.com/itm/256645166800?nordt=true"
-  },
-  {
-   "model": "FL9",
-   "brand": "Rapido",
-   "scale": "N",
-   "road": "Conrail",
-   "control": "DCC+Sound",
-   "condition": "Used",
-   "price": 237.49,
-   "date": "2026-11-27",
-   "ebayId": "117536589195",
-   "note": "BANK-CANDIDATE, page unverified: 'Rapido N Scale 15540 EMD FL9 Diesel Engine Conrail #5007 DCC/SOUND', $237.49. Brand Rapido and model FL9 match guide strings (Rapido FL9 N has 1 guide comp); catalog 15540 is Rapido's FL9 number. No test statement visible in title and condition not stated \u2014 device browser must confirm condition and a tested/working statement (or New status) in the full listing bef [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/117536589195?nordt=true"
-  },
-  {
-   "model": "AC4400CW",
-   "brand": "Roundhouse",
-   "scale": "HO",
-   "road": "Quebec Cartier Mining",
-   "control": "DC",
-   "condition": "Used",
-   "price": 109.19,
-   "date": "2026-07-31",
-   "ebayId": "298449331337",
-   "note": "Title: Roundhouse AC4400CW Quebec Cartier Mining #26. No test statement visible in title; page unverified (fetch 404) \u2014 device browser must confirm test statement and condition before banking. Price is API price. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/298449331337?nordt=true"
-  },
-  {
-   "model": "AC4400CW",
-   "brand": "Roundhouse",
-   "scale": "HO",
-   "road": "Canadian Pacific",
-   "control": "DC",
-   "condition": "Used",
-   "price": 90.99,
-   "date": "2026-06-10",
-   "ebayId": "336489131820",
-   "note": "Canadian Pacific #8128, 'EX' condition. No test statement in the title; sold page 404'd on fetch so no test statement could be verified \u2014 device browser re-check must confirm a tested/working statement before this banks. Price is the API price (page unverified). Screenshot still pending. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/336489131820?nordt=true"
   },
   {
    "model": "4-6-2",
@@ -49753,45 +48973,6 @@
    "ebayId": "940086781201",
    "note": "BANK-CANDIDATE. ScaleTrains ES44C4 HO, BNSF #4232 H3, ESU LokPilot DCC installed. Test statement (seller note): 'Listed as USED - but has zero run time on my layout, apart from a quick test.' UK sale (GBP 211.83) but USD price provable from the page: 'Approximately US $275.65' \u2014 filed at the page USD price (page price wins; API $277.61 is above the page price, so not a hidden best offer). Device b",
    "url": "https://www.ebay.com/itm/940086781201?nordt=true"
-  },
-  {
-   "model": "U25B",
-   "brand": "Stewart",
-   "scale": "HO",
-   "road": "Undecorated",
-   "control": "DC",
-   "condition": "New",
-   "price": 75.0,
-   "date": "2026-05-29",
-   "ebayId": "306968318462",
-   "note": "Stewart 7000 Undecorated GE U25B, Athearn drive, Powered, NIB (New \u2014 banks without a test statement). Sold page 404'd on fetch so the price is the API price, unverified, and the condition is per the title ('NIB'). '2 sold' \u2014 identical units at the per-unit price. Screenshot still pending; device browser re-check should confirm the New condition and price. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/306968318462?nordt=true"
-  },
-  {
-   "model": "VO-1000",
-   "brand": "Stewart",
-   "scale": "HO",
-   "road": "Reading",
-   "control": "DC",
-   "condition": "Used",
-   "price": 54.99,
-   "date": "2025-03-15",
-   "ebayId": "187020654444",
-   "note": "Page fetch failed (404) \u2014 unverified here. Per vetting method, kept BANK-CANDIDATE; device browser must re-check sold page for test statement and price. Title: 'STEAART HOBBIES BALDWIN VO-1000 Reading ## Ho Scale Kit - #4747' \u2014 an unassembled kit banks only if the seller states it ran/run. Price shown is the API price. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/187020654444?nordt=true"
-  },
-  {
-   "model": "VO-1000",
-   "brand": "Stewart Hobbies",
-   "scale": "HO",
-   "road": "Undecorated",
-   "control": "DC",
-   "condition": "New",
-   "price": 85.0,
-   "date": "2023-12-15",
-   "ebayId": "166450118894",
-   "note": "BANK-CANDIDATE, page unverified (404 on fetch \u2014 device browser re-check still needed, incl. screenshot). Title: 'Stewart Hobbies Baldwin HO Scale Undecorated VO-1000 Locomotive #4702 BRAND NEW'. New item banks without a test statement. Model VO-1000 matches the guide string (Stewart Hobbies VO-1000 HO exists). Multi-qty (2 sold) identical New units at the listed per-unit price per API. Road Undeco [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/166450118894?nordt=true"
   },
   {
    "model": "DF50",
@@ -49885,32 +49066,6 @@
    "url": "https://www.ebay.com/itm/227625080093?nordt=true"
   },
   {
-   "model": "2-8-4 Berkshire",
-   "brand": "United Scale Models",
-   "scale": "HO",
-   "road": "Santa Fe",
-   "control": "DC",
-   "condition": "Used",
-   "price": 135.0,
-   "date": "2026-11-30",
-   "ebayId": "960149934462",
-   "note": "Santa Fe Berkshire, brass. Brand 'United Scale Models' and '2-8-4 ... Berkshire' per title; reference DB lists United Scale Models '2-8-4 Berkshire' HO. Road number not in title \u2014 needs photo/page confirmation. No test statement in the title \u2014 page check still needed (fetch failed 429) to confirm tested/working + page price. Price is the API price until the page is read. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/960149934462?nordt=true"
-  },
-  {
-   "model": "E8A",
-   "brand": "WalthersProto",
-   "scale": "HO",
-   "road": "Pennsylvania",
-   "control": "DC",
-   "condition": "Used",
-   "price": 173.72,
-   "date": "2026-05-02",
-   "ebayId": "257108561617",
-   "note": "BANK-CANDIDATE, page unverified: 'Walthers Proto ~ HO Scale ~ EMD E8A ~ DC ~ Pennsylvania PRR #5795A ~ 920-49905', 2 identical units at $173.72 each \u2014 a fixed-price multi-qty listing of identical units banks at the per-unit price. Brand filed as WalthersProto per the guide string for E8A HO; model E8A matches. API road 'EMD' is wrong \u2014 road is Pennsylvania (PRR) per the title. Condition and test s [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/257108561617?nordt=true"
-  },
-  {
    "model": "E8A",
    "brand": "WalthersProto",
    "scale": "HO",
@@ -49950,32 +49105,6 @@
    "url": "https://www.ebay.com/itm/298277130745?nordt=true"
   },
   {
-   "model": "Electroliner",
-   "brand": "Con-Cor",
-   "scale": "HO",
-   "road": "",
-   "control": "DCC",
-   "condition": "Used",
-   "price": 890.99,
-   "date": "2026-09-12",
-   "ebayId": "168608357113",
-   "note": "Don ruled Dec 3 (audit page S3): BANK under string 'Electroliner'. Confirm what the listing covers (#801/#802) from the sold page. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/168608357113?nordt=true"
-  },
-  {
-   "model": "Galloping Goose",
-   "brand": "Con-Cor",
-   "scale": "HO",
-   "road": "Rio Grande",
-   "control": "DCC+Sound",
-   "condition": "Used",
-   "price": 425.0,
-   "date": "2026-07-18",
-   "ebayId": "257449122608",
-   "note": "Don ruled Dec 3, 2026: banks under 'Galloping Goose'. Title: Con-Cor Galloping Goose Freight Rio Grande DCC w/Sound HO scale [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/257449122608?nordt=true"
-  },
-  {
    "model": "Galloping Goose",
    "brand": "Con-Cor",
    "scale": "HO",
@@ -49987,32 +49116,6 @@
    "ebayId": "168719001523",
    "note": "Don ruled Dec 3, 2026: banks under 'Galloping Goose'. Title: HO SCALE Galloping Goose Undecorated DCC Ready [PLEASE READ DESC]",
    "url": "https://www.ebay.com/itm/168719001523?nordt=true"
-  },
-  {
-   "model": "Galloping Goose",
-   "brand": "Con-Cor",
-   "scale": "HO",
-   "road": "Santa Fe",
-   "control": "DCC-ready",
-   "condition": "Used",
-   "price": 189.99,
-   "date": "2026-08-15",
-   "ebayId": "336726787303",
-   "note": "Don ruled Dec 3: Galloping Goose banks under 'Galloping Goose'. Page fetch 404'd \u2014 device-browser re-check still needed. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/336726787303?nordt=true"
-  },
-  {
-   "model": "Galloping Goose",
-   "brand": "Con-Cor",
-   "scale": "HO",
-   "road": "Rio Grande",
-   "control": "DC",
-   "condition": "Used",
-   "price": 167.2,
-   "date": "2026-04-02",
-   "ebayId": "406821214243",
-   "note": "Don ruled Dec 3: Galloping Goose banks under 'Galloping Goose'. Page fetch failed (404) \u2014 device-browser re-check still needed. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/406821214243?nordt=true"
   },
   {
    "model": "C11",
@@ -50091,110 +49194,6 @@
    "ebayId": "920170854025",
    "note": "Don ruled Dec 3, 2026: banks under 'EF81'. Title: TOMIX JNR Electric Locomotive EF81 N Scale 2103.  Operation Confirmed. In USA.",
    "url": "https://www.ebay.com/itm/920170854025?nordt=true"
-  },
-  {
-   "model": "EF81",
-   "brand": "Kato",
-   "scale": "N",
-   "road": "",
-   "control": "DC",
-   "condition": "New",
-   "price": 99.0,
-   "date": "2026-11-28",
-   "ebayId": "313920567203",
-   "note": "Don ruled Dec 3, 2026: banks under 'EF81'. Title: N Scale Kato 3066-2 EF81 Twilight Express Color Japanese Electric Locomotive New [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/313920567203?nordt=true"
-  },
-  {
-   "model": "C11",
-   "brand": "Kato",
-   "scale": "N",
-   "road": "JNR",
-   "control": "DC",
-   "condition": "New",
-   "price": 121.11,
-   "date": "2026-11-30",
-   "ebayId": "137950361406",
-   "note": "Don ruled Dec 3, 2026: banks under 'C11'. Title: kato 2021-1, JNR Steam Locomotive c11-171, n scale, NIB, ships from the USA [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/137950361406?nordt=true"
-  },
-  {
-   "model": "D51",
-   "brand": "Kato",
-   "scale": "N",
-   "road": "JNR",
-   "control": "DC",
-   "condition": "New",
-   "price": 135.51,
-   "date": "2026-11-24",
-   "ebayId": "137829265539",
-   "note": "Don ruled Dec 3, 2026: banks under 'D51'. Title: kato 2016-d JNR Steam Locomotive D51, NIB, n scale, ships from USA [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/137829265539?nordt=true"
-  },
-  {
-   "model": "C57",
-   "brand": "Kato",
-   "scale": "N",
-   "road": "JNR",
-   "control": "DC",
-   "condition": "Used",
-   "price": 93.57,
-   "date": "2026-11-28",
-   "ebayId": "137798743816",
-   "note": "Don ruled Dec 3, 2026: banks under 'C57'. Title: Kato 2013-1 JNR Steam Locomotive c57, n scale, ships from the USA [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/137798743816?nordt=true"
-  },
-  {
-   "model": "D51",
-   "brand": "Kato",
-   "scale": "N",
-   "road": "JNR",
-   "control": "DC",
-   "condition": "New",
-   "price": 135.51,
-   "date": "2026-11-26",
-   "ebayId": "137961947543",
-   "note": "Don ruled Dec 3, 2026: banks under 'D51'. Title: kato 2016-d JNR Steam Locomotive D51, NIB, n scale, ships from USA [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/137961947543?nordt=true"
-  },
-  {
-   "model": "9800",
-   "brand": "Micro Ace",
-   "scale": "N",
-   "road": "JNR",
-   "control": "DC",
-   "condition": "Used",
-   "price": 208.98,
-   "date": "2026-11-28",
-   "ebayId": "137950736374",
-   "note": "Don ruled Dec 3, 2026: banks under '9800'. Title: Microace a0651 JNR Steam Locomotive 9800, n scale,  ships from the USA [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/137950736374?nordt=true"
-  },
-  {
-   "model": "Zephyr Power Car",
-   "brand": "Con-Cor",
-   "scale": "HO",
-   "road": "Burlington",
-   "control": "DCC-ready",
-   "condition": "Used",
-   "price": 375.0,
-   "date": "2026-08-10",
-   "ebayId": "336724297187",
-   "note": "Don ruled Dec 3: Zephyr Power Car banks as its own model. Sold page 404'd on fetch \u2014 device-browser re-check still needed. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/336724297187?nordt=true"
-  },
-  {
-   "model": "Zephyr Power Car",
-   "brand": "Con-Cor",
-   "scale": "HO",
-   "road": "Burlington",
-   "control": "DCC-ready",
-   "condition": "Used",
-   "price": 390.0,
-   "date": "2026-08-03",
-   "ebayId": "336699520637",
-   "note": "Don ruled Dec 3: Zephyr Power Car banks as its own model. Page unverified (404 on fetch) \u2014 device-browser re-check still needed. [Banked Dec 7, 2026 on Don's Week 1 closeout; sold-page check + screenshot still pending.]",
-   "url": "https://www.ebay.com/itm/336699520637?nordt=true"
   }
  ]
 }
