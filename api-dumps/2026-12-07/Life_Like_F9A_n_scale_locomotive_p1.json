@@ -1,0 +1,52 @@
+{
+ "ok": true,
+ "query": "Life-Like F9A n scale locomotive",
+ "page": 1,
+ "ms": 1735,
+ "no_results": false,
+ "count": 2,
+ "items": [
+  {
+   "item_id": "257597199313",
+   "title": "N scale Lifelike BN F9A diesel powered loco",
+   "last_sold": "2026-10-27T19:34:00Z",
+   "price": 77.99,
+   "units_sold": 1,
+   "total_sales": 77.99,
+   "format": "FIXED_PRICE",
+   "bids": 0,
+   "ended_at": "2026-10-27T19:58:38Z",
+   "shipping_cost": null,
+   "free_shipping_pct": 100.0,
+   "url": "https://www.ebay.com/itm/257597199313?nordt=true",
+   "image": "https://i.ebayimg.com/00/s/MTIwNFgxNjAw/z/NnUAAeSwUypqREqh/$_57.JPG?set_id=880000500F",
+   "us_sale": true,
+   "units_sold_lifetime": 1,
+   "best_offer": false
+  },
+  {
+   "item_id": "375370991135",
+   "title": "Trix N Scale Chessie System Powered F9A Diesel Engine 7071",
+   "last_sold": "2024-04-17T19:14:00Z",
+   "price": 26.99,
+   "units_sold": null,
+   "total_sales": null,
+   "format": "FIXED_PRICE",
+   "bids": 0,
+   "ended_at": null,
+   "shipping_cost": 5.99,
+   "free_shipping_pct": 0.0,
+   "url": "https://www.ebay.com/itm/375370991135?nordt=true",
+   "image": "https://i.ebayimg.com/00/s/MTA2NlgxNjAw/z/JbMAAOSwZL5mGqQk/$_57.JPG?set_id=880000500F",
+   "us_sale": true,
+   "units_sold_lifetime": 0,
+   "best_offer": false
+  }
+ ],
+ "cached": false,
+ "cached_age_s": 0,
+ "next_page": false,
+ "days": 1095,
+ "size": 240,
+ "source": "ebay"
+}

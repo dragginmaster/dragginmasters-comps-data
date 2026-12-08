@@ -1,0 +1,34 @@
+{
+ "ok": true,
+ "query": "Life-Like GP15 n scale locomotive",
+ "page": 1,
+ "ms": 2209,
+ "no_results": false,
+ "count": 1,
+ "items": [
+  {
+   "item_id": "227616330220",
+   "title": "ATLAS N Scale UNION PACIFIC GP-15 PAIR Diesel Locomotive DC DO NOT RUN",
+   "last_sold": "2026-11-17T20:04:00Z",
+   "price": 99.99,
+   "units_sold": 1,
+   "total_sales": 99.99,
+   "format": "AUCTION",
+   "bids": null,
+   "ended_at": "2026-11-17T20:28:51Z",
+   "shipping_cost": 10.0,
+   "free_shipping_pct": 0.0,
+   "url": "https://www.ebay.com/itm/227616330220?nordt=true",
+   "image": "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/eIwAAeSwDYBq-mVF/$_57.PNG?set_id=880000500F",
+   "us_sale": true,
+   "units_sold_lifetime": 1,
+   "best_offer": false
+  }
+ ],
+ "cached": false,
+ "cached_age_s": 0,
+ "next_page": false,
+ "days": 1095,
+ "size": 240,
+ "source": "ebay"
+}
