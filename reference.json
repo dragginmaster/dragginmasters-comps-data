@@ -15883,30 +15883,6 @@
   {
    "brand": "Atlas",
    "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "168852957988"
-   ],
-   "flags": [],
-   "model": "SD40",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [
-    "6335"
-   ],
-   "roads": [
-    "Burlington Northern"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Atlas",
-   "catalog_numbers": [],
    "comps": 1,
    "controls": [
     "DCC+Sound"
@@ -20980,26 +20956,6 @@
     "Seaboard System"
    ],
    "scale": "N"
-  },
-  {
-   "brand": "Atlas/Kato",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "198734950757"
-   ],
-   "flags": [],
-   "model": "GP20",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
-   "scale": "HO"
   },
   {
    "brand": "Atlas/Kato",
@@ -28795,12 +28751,17 @@
   },
   {
    "brand": "Bowser",
-   "catalog_numbers": [],
+   "catalog_numbers": [
+    "551-50001",
+    "551-50122",
+    "551-50201",
+    "551-50210"
+   ],
    "comps": 0,
    "controls": [
     "DC"
    ],
-   "evidence": "existence",
+   "evidence": "catalog",
    "examples": [
     "820442928486"
    ],
@@ -30980,12 +30941,22 @@
   },
   {
    "brand": "Broadway Limited",
-   "catalog_numbers": [],
+   "catalog_numbers": [
+    "3055",
+    "3058",
+    "3064",
+    "3065",
+    "3066",
+    "3257",
+    "8817"
+   ],
    "comps": 0,
    "controls": [
-    "DC"
+    "DC",
+    "DCC+Sound",
+    "DCC-ready"
    ],
-   "evidence": "existence",
+   "evidence": "catalog",
    "examples": [
     "305315897191"
    ],
@@ -30995,7 +30966,13 @@
    "price_median": null,
    "price_min": null,
    "road_numbers": [],
-   "roads": [],
+   "roads": [
+    "Chicago, Burlington & Quincy",
+    "New York Central",
+    "Pennsylvania Railroad",
+    "Santa Fe",
+    "Union Pacific"
+   ],
    "scale": "N"
   },
   {
@@ -40073,30 +40050,6 @@
    ],
    "evidence": "existence",
    "examples": [
-    "920241321871"
-   ],
-   "flags": [],
-   "model": "2-10-4",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [
-    "104"
-   ],
-   "roads": [
-    "Northern Pacific"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Kato",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
     "135507302433"
    ],
    "flags": [],
@@ -43418,7 +43371,8 @@
    ],
    "evidence": "guide",
    "examples": [
-    "257760704693"
+    "257760704693",
+    "920241321871"
    ],
    "flags": [],
    "model": "NW2",
@@ -44223,7 +44177,8 @@
     "267812953218",
     "267791986112",
     "147636301213",
-    "287612759431"
+    "287612759431",
+    "168852957988"
    ],
    "flags": [],
    "model": "SD40",
@@ -51270,7 +51225,9 @@
   },
   {
    "brand": "Lionel",
-   "catalog_numbers": [],
+   "catalog_numbers": [
+    "2353"
+   ],
    "comps": 0,
    "controls": [
     "DC"
@@ -51280,7 +51237,8 @@
     "960249782333",
     "840203301877",
     "307309135467",
-    "840014772006"
+    "840014772006",
+    "117532423976"
    ],
    "flags": [],
    "model": "F3A",
@@ -51367,26 +51325,6 @@
    "roads": [
     "Frisco"
    ],
-   "scale": "O"
-  },
-  {
-   "brand": "Lionel",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "117532423976"
-   ],
-   "flags": [],
-   "model": "F7A",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
    "scale": "O"
   },
   {
@@ -57980,6 +57918,35 @@
   },
   {
    "brand": "MTH",
+   "catalog_numbers": [
+    "30-20718-1",
+    "30-21203",
+    "30-21204"
+   ],
+   "comps": 0,
+   "controls": [
+    "DCC+Sound"
+   ],
+   "evidence": "catalog",
+   "examples": [
+    "227654973549"
+   ],
+   "flags": [],
+   "model": "RS-3",
+   "price_max": null,
+   "price_median": null,
+   "price_min": null,
+   "road_numbers": [
+    "552",
+    "555"
+   ],
+   "roads": [
+    "Nickel Plate Road"
+   ],
+   "scale": "O"
+  },
+  {
+   "brand": "MTH",
    "catalog_numbers": [],
    "comps": 0,
    "controls": [
@@ -59326,30 +59293,6 @@
     "Nickel Plate Road"
    ],
    "scale": "HO"
-  },
-  {
-   "brand": "Nickel Plate",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "227654973549"
-   ],
-   "flags": [],
-   "model": "RS-3",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [
-    "543"
-   ],
-   "roads": [
-    "Nickel Plate Road"
-   ],
-   "scale": "O"
   },
   {
    "brand": "Nickel Plate",
@@ -68604,12 +68547,16 @@
   },
   {
    "brand": "Stewart",
-   "catalog_numbers": [],
+   "catalog_numbers": [
+    "1140",
+    "2050",
+    "486"
+   ],
    "comps": 0,
    "controls": [
     "DC"
    ],
-   "evidence": "existence",
+   "evidence": "catalog",
    "examples": [
     "117537055739"
    ],
@@ -68619,7 +68566,10 @@
    "price_median": null,
    "price_min": null,
    "road_numbers": [],
-   "roads": [],
+   "roads": [
+    "Chicago & North Western",
+    "Reading"
+   ],
    "scale": "HO"
   },
   {
@@ -70330,9 +70280,10 @@
    "catalog_numbers": [],
    "comps": 0,
    "controls": [
-    "DC"
+    "DC",
+    "DCC+Sound"
    ],
-   "evidence": "existence",
+   "evidence": "catalog",
    "examples": [
     "820267375580"
    ],
@@ -70342,7 +70293,16 @@
    "price_median": null,
    "price_min": null,
    "road_numbers": [],
-   "roads": [],
+   "roads": [
+    "Atlantic Coast Line",
+    "Baltimore & Ohio",
+    "Chicago, Burlington & Quincy",
+    "Great Northern",
+    "New York Central",
+    "Nickel Plate Road",
+    "Pennsylvania Railroad",
+    "Santa Fe"
+   ],
    "scale": "O"
   },
   {
@@ -72699,7 +72659,9 @@
   },
   {
    "brand": "Tyco",
-   "catalog_numbers": [],
+   "catalog_numbers": [
+    "255-17"
+   ],
    "comps": 0,
    "controls": [
     "DC"
@@ -72707,7 +72669,8 @@
    "evidence": "existence",
    "examples": [
     "307166258107",
-    "327452153509"
+    "327452153509",
+    "307054136035"
    ],
    "flags": [],
    "model": "E7A",
@@ -72720,30 +72683,6 @@
    "roads": [
     "Burlington Northern",
     "New Haven"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Tyco",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "307054136035"
-   ],
-   "flags": [],
-   "model": "E8",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [
-    "432"
-   ],
-   "roads": [
-    "Burlington Northern"
    ],
    "scale": "HO"
   },
@@ -72952,7 +72891,8 @@
     "T228-C",
     "T228A",
     "T228D",
-    "T228F"
+    "T228F",
+    "TY228-30"
    ],
    "comps": 0,
    "controls": [
@@ -72963,7 +72903,8 @@
     "860084010645",
     "377410018904",
     "168618168946",
-    "237101481542"
+    "237101481542",
+    "198734950757"
    ],
    "flags": [],
    "model": "GP20",
