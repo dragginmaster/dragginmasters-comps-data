@@ -55953,7 +55953,7 @@
    "url": "https://www.ebay.com/itm/406887240340"
   },
   {
-   "model": "11225 EMD F7B",
+   "model": "EMD F7B",
    "brand": "Bachmann",
    "scale": "HO",
    "road": "Santa Fe",
@@ -55962,7 +55962,7 @@
    "price": 49.99,
    "date": "Dec 12, 20",
    "ebayId": "820274580944",
-   "note": "Road #314B",
+   "note": "Road #314B; Catalog #11225",
    "url": "https://www.ebay.com/itm/820274580944"
   },
   {
@@ -55979,7 +55979,7 @@
    "url": "https://www.ebay.com/itm/900062504657"
   },
   {
-   "model": "176-8958 ES44AC",
+   "model": "ES44AC",
    "brand": "Kato",
    "scale": "N",
    "road": "BNSF",
@@ -55988,11 +55988,11 @@
    "price": 111.99,
    "date": "2026-12-12",
    "ebayId": "287703921241",
-   "note": "Road #5858",
+   "note": "Road #5858; Catalog #176-8958",
    "url": "https://www.ebay.com/itm/287703921241"
   },
   {
-   "model": "40005900 Master GP39-2",
+   "model": "Master GP39-2",
    "brand": "Atlas",
    "scale": "N",
    "road": "CSX",
@@ -56001,11 +56001,11 @@
    "price": 103.66,
    "date": "2026-12-12",
    "ebayId": "257700890734",
-   "note": "Road #4314",
+   "note": "Road #4314; Catalog #40005900",
    "url": "https://www.ebay.com/itm/257700890734"
   },
   {
-   "model": "40005901 Master GP39-2",
+   "model": "Master GP39-2",
    "brand": "Atlas",
    "scale": "N",
    "road": "BNSF",
@@ -56014,7 +56014,7 @@
    "price": 103.66,
    "date": "2026-12-12",
    "ebayId": "257700906865",
-   "note": "Road #2772",
+   "note": "Road #2772; Catalog #40005901",
    "url": "https://www.ebay.com/itm/257700906865"
   },
   {
@@ -56031,7 +56031,7 @@
    "url": "https://www.ebay.com/itm/147694922539"
   },
   {
-   "model": "40005882 Alco RS11",
+   "model": "Alco RS11",
    "brand": "Atlas",
    "scale": "N",
    "road": "Burlington Northern",
@@ -56040,7 +56040,7 @@
    "price": 199.95,
    "date": "Dec 12, 20",
    "ebayId": "128245019741",
-   "note": "Road #4180",
+   "note": "Road #4180; Catalog #40005882",
    "url": "https://www.ebay.com/itm/128245019741"
   },
   {
@@ -56057,7 +56057,7 @@
    "url": "https://www.ebay.com/itm/940162607661"
   },
   {
-   "model": "40005881 Alco RS-11",
+   "model": "Alco RS-11",
    "brand": "Atlas",
    "scale": "N",
    "road": "Penn Central",
@@ -56066,7 +56066,7 @@
    "price": 108.79,
    "date": "2026-12-12",
    "ebayId": "287701189550",
-   "note": "Road #7604",
+   "note": "Road #7604; Catalog #40005881",
    "url": "https://www.ebay.com/itm/287701189550"
   },
   {
@@ -56083,7 +56083,7 @@
    "url": "https://www.ebay.com/itm/880192453550"
   },
   {
-   "model": "8006 Light Pacific 4-6-2",
+   "model": "Light Pacific 4-6-2",
    "brand": "Broadway Limited",
    "scale": "N",
    "road": "Frisco",
@@ -56092,11 +56092,11 @@
    "price": 255.95,
    "date": "2026-12-12",
    "ebayId": "198523870150",
-   "note": "Road #1057",
+   "note": "Road #1057; Catalog #8006",
    "url": "https://www.ebay.com/itm/198523870150"
   },
   {
-   "model": "25563 Alco RS-3",
+   "model": "Alco RS-3",
    "brand": "Bowser",
    "scale": "HO",
    "road": "Pennsylvania",
@@ -56105,11 +56105,11 @@
    "price": 245.0,
    "date": "2026-12-12",
    "ebayId": "147660094778",
-   "note": "Road #8598",
+   "note": "Road #8598; Catalog #25563",
    "url": "https://www.ebay.com/itm/147660094778"
   },
   {
-   "model": "176-2134 EMD F7B",
+   "model": "EMD F7B",
    "brand": "Kato",
    "scale": "N",
    "road": "Great Northern",
@@ -56118,7 +56118,7 @@
    "price": 64.25,
    "date": "Dec 12, 20",
    "ebayId": "257885838271",
-   "note": "",
+   "note": "Catalog #176-2134",
    "url": "https://www.ebay.com/itm/257885838271"
   },
   {
@@ -56161,7 +56161,7 @@
    "url": "https://www.ebay.com/itm/257717668796"
   },
   {
-   "model": "50556 USRA 0-6-0",
+   "model": "USRA 0-6-0",
    "brand": "Bachmann",
    "scale": "N",
    "road": "North Pole & Southern",
@@ -56170,11 +56170,11 @@
    "price": 105.69,
    "date": "Dec 12, 20",
    "ebayId": "198658659584",
-   "note": "Road #25",
+   "note": "Road #25; Catalog #50556",
    "url": "https://www.ebay.com/itm/198658659584"
   },
   {
-   "model": "41-635-02 EMD GP40",
+   "model": "EMD GP40",
    "brand": "Bachmann",
    "scale": "HO",
    "road": "Santa Fe",
@@ -56183,7 +56183,7 @@
    "price": 25.0,
    "date": "Dec 12, 20",
    "ebayId": "407043844514",
-   "note": "Road #6067",
+   "note": "Road #6067; Catalog #41-635-02",
    "url": "https://www.ebay.com/itm/407043844514"
   },
   {
@@ -56200,7 +56200,7 @@
    "url": "https://www.ebay.com/itm/820437431474"
   },
   {
-   "model": "910-9233 EMD SW1",
+   "model": "EMD SW1",
    "brand": "Walthers",
    "scale": "HO",
    "road": "Great Northern",
@@ -56209,11 +56209,11 @@
    "price": 138.0,
    "date": "Dec 12, 20",
    "ebayId": "206542095724",
-   "note": "Road #75",
+   "note": "Road #75; Catalog #910-9233",
    "url": "https://www.ebay.com/itm/206542095724"
   },
   {
-   "model": "23578 ALCO C636",
+   "model": "ALCO C636",
    "brand": "Bowser",
    "scale": "HO",
    "road": "Illinois Central",
@@ -56222,11 +56222,11 @@
    "price": 285.17,
    "date": "Dec 12, 20",
    "ebayId": "920136856290",
-   "note": "Road #1105",
+   "note": "Road #1105; Catalog #23578",
    "url": "https://www.ebay.com/itm/920136856290"
   },
   {
-   "model": "10004178 Dash 8-40C",
+   "model": "Dash 8-40C",
    "brand": "Atlas",
    "scale": "HO",
    "road": "Canadian National",
@@ -56235,11 +56235,11 @@
    "price": 169.99,
    "date": "2026-12-12",
    "ebayId": "801023432108",
-   "note": "Road #2014",
+   "note": "Road #2014; Catalog #10004178",
    "url": "https://www.ebay.com/itm/801023432108"
   },
   {
-   "model": "96501 0-4-0 CP Shifter",
+   "model": "0-4-0 CP Shifter",
    "brand": "Model Power",
    "scale": "HO",
    "road": "Pennsylvania",
@@ -56248,11 +56248,11 @@
    "price": 50.85,
    "date": "2026-12-12",
    "ebayId": "255644960695",
-   "note": "Road #13",
+   "note": "Road #13; Catalog #96501",
    "url": "https://www.ebay.com/itm/255644960695"
   },
   {
-   "model": "1942 EMD E8",
+   "model": "EMD E8",
    "brand": "Rivarossi",
    "scale": "HO",
    "road": "New Jersey Transit",
@@ -56261,7 +56261,7 @@
    "price": 59.99,
    "date": "Dec 12, 20",
    "ebayId": "820285489879",
-   "note": "Road #4245",
+   "note": "Road #4245; Catalog #1942",
    "url": "https://www.ebay.com/itm/820285489879"
   },
   {
@@ -56278,7 +56278,7 @@
    "url": "https://www.ebay.com/itm/138001669313"
   },
   {
-   "model": "176-4375 EMD NW2",
+   "model": "EMD NW2",
    "brand": "Kato",
    "scale": "N",
    "road": "Santa Fe",
@@ -56287,11 +56287,11 @@
    "price": 98.79,
    "date": "2026-12-12",
    "ebayId": "146240113419",
-   "note": "Road #2412",
+   "note": "Road #2412; Catalog #176-4375",
    "url": "https://www.ebay.com/itm/146240113419"
   },
   {
-   "model": "HR2949S 3 Truck Heisler",
+   "model": "3 Truck Heisler",
    "brand": "Rivarossi",
    "scale": "HO",
    "road": "Cass Scenic",
@@ -56300,11 +56300,11 @@
    "price": 375.0,
    "date": "Dec 12, 20",
    "ebayId": "900164466950",
-   "note": "Road #6",
+   "note": "Road #6; Catalog #HR2949S",
    "url": "https://www.ebay.com/itm/900164466950"
   },
   {
-   "model": "10002669 ALP-45DP",
+   "model": "ALP-45DP",
    "brand": "Atlas",
    "scale": "HO",
    "road": "NJ Transit",
@@ -56313,11 +56313,11 @@
    "price": 250.0,
    "date": "Dec 12, 20",
    "ebayId": "307314806471",
-   "note": "Road #4500",
+   "note": "Road #4500; Catalog #10002669",
    "url": "https://www.ebay.com/itm/307314806471"
   },
   {
-   "model": "60559 ALCo C-415",
+   "model": "ALCO C-415",
    "brand": "English's Model Railroad",
    "scale": "HO",
    "road": "Rock Island",
@@ -56326,7 +56326,7 @@
    "price": 165.5,
    "date": "Dec 12, 20",
    "ebayId": "287781940861",
-   "note": "Road #419",
+   "note": "Road #419; Catalog #60559",
    "url": "https://www.ebay.com/itm/287781940861"
   },
   {
@@ -56343,7 +56343,7 @@
    "url": "https://www.ebay.com/itm/206763455797"
   },
   {
-   "model": "69102-02 EMD F3A",
+   "model": "EMD F3A",
    "brand": "InterMountain",
    "scale": "N",
    "road": "Southern Pacific",
@@ -56352,11 +56352,11 @@
    "price": 110.0,
    "date": "Dec 12, 20",
    "ebayId": "168831148566",
-   "note": "Road #6137",
+   "note": "Road #6137; Catalog #69102-02",
    "url": "https://www.ebay.com/itm/168831148566"
   },
   {
-   "model": "5089-09 Heavy Mikado 2-8-2",
+   "model": "Heavy Mikado 2-8-2",
    "brand": "AHM",
    "scale": "HO",
    "road": "Great Northern",
@@ -56365,7 +56365,7 @@
    "price": 99.95,
    "date": "Dec 12, 20",
    "ebayId": "227519858453",
-   "note": "Road #3380",
+   "note": "Road #3380; Catalog #5089-09",
    "url": "https://www.ebay.com/itm/227519858453"
   },
   {
@@ -56642,7 +56642,7 @@
    "url": "https://www.ebay.com/itm/227656916645"
   },
   {
-   "model": "4-8-4 (638)",
+   "model": "4-8-4",
    "brand": "Tyco",
    "scale": "HO",
    "road": "Chattanooga",
@@ -56651,7 +56651,7 @@
    "price": 32.0,
    "date": "Fri, Dec 1",
    "ebayId": "366860338854",
-   "note": "",
+   "note": "Catalog #638",
    "url": "https://www.ebay.com/itm/366860338854"
   },
   {
@@ -57682,7 +57682,7 @@
    "url": "https://www.ebay.com/itm/801015791463"
   },
   {
-   "model": "11616 EMD SD45",
+   "model": "EMD SD45",
    "brand": "Bachmann Spectrum",
    "scale": "HO",
    "road": "Great Northern",
@@ -57691,11 +57691,11 @@
    "price": 65.0,
    "date": "Dec 5",
    "ebayId": "128018075564",
-   "note": "Road #408",
+   "note": "Road #408; Catalog #11616",
    "url": "https://www.ebay.com/itm/128018075564"
   },
   {
-   "model": "9920 MP-15DC",
+   "model": "MP-15DC",
    "brand": "Atlas Master",
    "scale": "HO",
    "road": "Southern Pacific",
@@ -57704,7 +57704,7 @@
    "price": 84.0,
    "date": "Dec 05, 20",
    "ebayId": "860173903921",
-   "note": "Road #2690",
+   "note": "Road #2690; Catalog #9920",
    "url": "https://www.ebay.com/itm/860173903921"
   },
   {
@@ -57721,7 +57721,7 @@
    "url": "https://www.ebay.com/itm/287701189599"
   },
   {
-   "model": "25259 Executive ALCo RS-3",
+   "model": "Executive Alco RS-3",
    "brand": "Bowser",
    "scale": "HO",
    "road": "Canadian National",
@@ -57730,7 +57730,7 @@
    "price": 255.96,
    "date": "Dec 5",
    "ebayId": "366335906732",
-   "note": "Road #3023",
+   "note": "Road #3023; Catalog #25259",
    "url": "https://www.ebay.com/itm/366335906732"
   },
   {
@@ -57747,7 +57747,7 @@
    "url": "https://www.ebay.com/itm/860185061257"
   },
   {
-   "model": "423-521 EMD F7A",
+   "model": "EMD F7A",
    "brand": "Mantua",
    "scale": "HO",
    "road": "Reading",
@@ -57756,11 +57756,11 @@
    "price": 32.99,
    "date": "Dec 05, 20",
    "ebayId": "860185051703",
-   "note": "Road #902",
+   "note": "Road #902; Catalog #423-521",
    "url": "https://www.ebay.com/itm/860185051703"
   },
   {
-   "model": "10004565 GP38-2",
+   "model": "GP38-2",
    "brand": "Atlas",
    "scale": "HO",
    "road": "Conrail",
@@ -57769,11 +57769,11 @@
    "price": 145.44,
    "date": "2026-12-05",
    "ebayId": "287701007212",
-   "note": "Road #8237",
+   "note": "Road #8237; Catalog #10004565",
    "url": "https://www.ebay.com/itm/287701007212"
   },
   {
-   "model": "224-03 F9",
+   "model": "F9",
    "brand": "Mantua",
    "scale": "HO",
    "road": "New York Central",
@@ -57782,7 +57782,7 @@
    "price": 34.99,
    "date": "Dec 5",
    "ebayId": "820114966329",
-   "note": "Road #90X",
+   "note": "Road #90X; Catalog #224-03",
    "url": "https://www.ebay.com/itm/820114966329"
   },
   {
@@ -57799,7 +57799,7 @@
    "url": "https://www.ebay.com/itm/287701007240"
   },
   {
-   "model": "25196 Executive Alco RS-3",
+   "model": "Executive Alco RS-3",
    "brand": "Bowser",
    "scale": "HO",
    "road": "Chesapeake & Ohio",
@@ -57808,7 +57808,7 @@
    "price": 239.97,
    "date": "Dec 4",
    "ebayId": "287710363076",
-   "note": "Road #5601",
+   "note": "Road #5601; Catalog #25196",
    "url": "https://www.ebay.com/itm/287710363076"
   },
   {
@@ -57955,7 +57955,7 @@
    "url": "https://www.ebay.com/itm/257698733408"
   },
   {
-   "model": "Master Silver 7671 GE Dash 8-40C",
+   "model": "Master Silver GE Dash 8-40C",
    "brand": "Atlas",
    "scale": "HO",
    "road": "Norfolk Southern",
@@ -57964,11 +57964,11 @@
    "price": 130.0,
    "date": "Dec 4",
    "ebayId": "267786080002",
-   "note": "Road #8700",
+   "note": "Road #8700; Catalog #7671",
    "url": "https://www.ebay.com/itm/267786080002"
   },
   {
-   "model": "RS-3 25565",
+   "model": "RS-3",
    "brand": "Bowser",
    "scale": "HO",
    "road": "Reading",
@@ -57977,11 +57977,11 @@
    "price": 175.96,
    "date": "2026-12-04",
    "ebayId": "257810870279",
-   "note": "Road #449",
+   "note": "Road #449; Catalog #25565",
    "url": "https://www.ebay.com/itm/257810870279"
   },
   {
-   "model": "Master GP39-2 PH.1 Silver 40005900",
+   "model": "Master GP39-2 PH.1 Silver",
    "brand": "Atlas",
    "scale": "N",
    "road": "CSX",
@@ -57990,11 +57990,11 @@
    "price": 115.99,
    "date": "2026-12-04",
    "ebayId": "287701189551",
-   "note": "Road #4314",
+   "note": "Road #4314; Catalog #40005900",
    "url": "https://www.ebay.com/itm/287701189551"
   },
   {
-   "model": "Alco RS-11 Classic Silver 40005870",
+   "model": "Alco RS-11 Classic Silver",
    "brand": "Atlas",
    "scale": "N",
    "road": "Genessee Valley",
@@ -58003,11 +58003,11 @@
    "price": 97.84,
    "date": "2026-12-04",
    "ebayId": "257807658877",
-   "note": "Road #3600",
+   "note": "Road #3600; Catalog #40005870",
    "url": "https://www.ebay.com/itm/257807658877"
   },
   {
-   "model": "Alco RS-11 Classic Silver 40005871",
+   "model": "Alco RS-11 Classic Silver",
    "brand": "Atlas",
    "scale": "N",
    "road": "Genessee Valley",
@@ -58016,7 +58016,7 @@
    "price": 108.79,
    "date": "2026-12-04",
    "ebayId": "287701189541",
-   "note": "Road #3604",
+   "note": "Road #3604; Catalog #40005871",
    "url": "https://www.ebay.com/itm/287701189541"
   },
   {
@@ -58033,7 +58033,7 @@
    "url": "https://www.ebay.com/itm/267853597000"
   },
   {
-   "model": "Silver GE B23-7 8123",
+   "model": "Silver GE B23-7",
    "brand": "Atlas",
    "scale": "HO",
    "road": "Union Pacific",
@@ -58042,7 +58042,7 @@
    "price": 61.0,
    "date": "Dec 4",
    "ebayId": "366842586690",
-   "note": "Road #166",
+   "note": "Road #166; Catalog #8123",
    "url": "https://www.ebay.com/itm/366842586690"
   },
   {
@@ -58059,7 +58059,7 @@
    "url": "https://www.ebay.com/itm/267862303238"
   },
   {
-   "model": "Spectrum SD45 11616",
+   "model": "Spectrum SD45",
    "brand": "Bachmann",
    "scale": "HO",
    "road": "Great Northern",
@@ -58068,11 +58068,11 @@
    "price": 50.0,
    "date": "Dec 3",
    "ebayId": "920184792364",
-   "note": "Road #408",
+   "note": "Road #408; Catalog #11616",
    "url": "https://www.ebay.com/itm/920184792364"
   },
   {
-   "model": "Silver Dash 8-32BHW 10004309",
+   "model": "Silver Dash 8-32BHW",
    "brand": "Atlas",
    "scale": "HO",
    "road": "Amtrak",
@@ -58081,11 +58081,11 @@
    "price": 149.99,
    "date": "2026-12-03",
    "ebayId": "157132105761",
-   "note": "Road #511",
+   "note": "Road #511; Catalog #10004309",
    "url": "https://www.ebay.com/itm/157132105761"
   },
   {
-   "model": "Alco RS3 Phase 3 25195",
+   "model": "Alco RS3 Phase 3",
    "brand": "Bowser",
    "scale": "HO",
    "road": "Chesapeake & Ohio",
@@ -58094,11 +58094,11 @@
    "price": 239.0,
    "date": "Dec 3",
    "ebayId": "137505462435",
-   "note": "Road #5600",
+   "note": "Road #5600; Catalog #25195",
    "url": "https://www.ebay.com/itm/137505462435"
   },
   {
-   "model": "Genesis GP9 Phase II",
+   "model": "GP9 Phase II",
    "brand": "Athearn Genesis",
    "scale": "HO",
    "road": "Northern Pacific",
@@ -58111,7 +58111,7 @@
    "url": "https://www.ebay.com/itm/147697793514"
   },
   {
-   "model": "C424 Silver 40006113",
+   "model": "C424 Silver",
    "brand": "Atlas",
    "scale": "N",
    "road": "Reading",
@@ -58120,11 +58120,11 @@
    "price": 125.07,
    "date": "2026-12-03",
    "ebayId": "257765505861",
-   "note": "Road #5210",
+   "note": "Road #5210; Catalog #40006113",
    "url": "https://www.ebay.com/itm/257765505861"
   },
   {
-   "model": "Big-Boy 003605",
+   "model": "Big-Boy",
    "brand": "Con-Cor",
    "scale": "N",
    "road": "Union Pacific",
@@ -58133,11 +58133,11 @@
    "price": 292.0,
    "date": "Dec 3",
    "ebayId": "198824762669",
-   "note": "Road #4014",
+   "note": "Road #4014; Catalog #003605",
    "url": "https://www.ebay.com/itm/198824762669"
   },
   {
-   "model": "Alco RS-3 25562",
+   "model": "Alco RS-3",
    "brand": "Bowser",
    "scale": "HO",
    "road": "Pennsylvania Railroad",
@@ -58146,7 +58146,7 @@
    "price": 175.49,
    "date": "Dec 7",
    "ebayId": "147660104919",
-   "note": "Road #8600",
+   "note": "Road #8600; Catalog #25562",
    "url": "https://www.ebay.com/itm/147660104919"
   },
   {
@@ -58163,7 +58163,7 @@
    "url": "https://www.ebay.com/itm/920187948669"
   },
   {
-   "model": "4-8-4 Northern 01-3883",
+   "model": "4-8-4 Northern",
    "brand": "Con-Cor",
    "scale": "N",
    "road": "Pennsylvania",
@@ -58172,7 +58172,7 @@
    "price": 152.5,
    "date": "Dec 3",
    "ebayId": "920187881543",
-   "note": "",
+   "note": "Catalog #01-3883",
    "url": "https://www.ebay.com/itm/920187881543"
   },
   {
@@ -58410,7 +58410,7 @@
    "url": "https://www.ebay.com/itm/237216095241"
   },
   {
-   "model": "ALCO RS-2 37-21021",
+   "model": "ALCO RS-2",
    "brand": "Kato",
    "scale": "HO",
    "road": "Chicago Great Western",
@@ -58419,11 +58419,11 @@
    "price": 229.95,
    "date": "Mon Nov 30",
    "ebayId": "128203731350",
-   "note": "Road #53",
+   "note": "Road #53; Catalog #37-21021",
    "url": "https://www.ebay.com/itm/128203731350"
   },
   {
-   "model": "GE B23-7 Master Silver 40005425",
+   "model": "GE B23-7 Master Silver",
    "brand": "Atlas",
    "scale": "N",
    "road": "Conrail",
@@ -58432,7 +58432,7 @@
    "price": 111.96,
    "date": "2026-11-30",
    "ebayId": "257117856874",
-   "note": "Road #1925",
+   "note": "Road #1925; Catalog #40005425",
    "url": "https://www.ebay.com/itm/257117856874"
   },
   {
@@ -58475,7 +58475,7 @@
    "url": "https://www.ebay.com/itm/257717691148"
   },
   {
-   "model": "SD45 11624",
+   "model": "SD45",
    "brand": "Bachmann Spectrum",
    "scale": "HO",
    "road": "Northern Pacific",
@@ -58484,7 +58484,7 @@
    "price": 65.0,
    "date": "Sun Nov 29",
    "ebayId": "920169767112",
-   "note": "Road #3601",
+   "note": "Road #3601; Catalog #11624",
    "url": "https://www.ebay.com/itm/920169767112"
   },
   {
@@ -58501,7 +58501,7 @@
    "url": "https://www.ebay.com/itm/237216089241"
   },
   {
-   "model": "Alco RS3 America 250 25678 Loksound",
+   "model": "Alco RS3 America 250 Loksound",
    "brand": "Bowser",
    "scale": "HO",
    "road": "United States of America",
@@ -58510,11 +58510,11 @@
    "price": 349.95,
    "date": "Wed Dec 2",
    "ebayId": "880035495251",
-   "note": "Road #250",
+   "note": "Road #250; Catalog #25678",
    "url": "https://www.ebay.com/itm/880035495251"
   },
   {
-   "model": "ALCO C-636 23601 LokSound",
+   "model": "ALCO C-636 LokSound",
    "brand": "Bowser",
    "scale": "HO",
    "road": "Burlington Northern",
@@ -58523,7 +58523,7 @@
    "price": 169.99,
    "date": "Sun Nov 29",
    "ebayId": "900132576325",
-   "note": "Road #4361",
+   "note": "Road #4361; Catalog #23601",
    "url": "https://www.ebay.com/itm/900132576325"
   },
   {
@@ -58540,7 +58540,7 @@
    "url": "https://www.ebay.com/itm/307296032368"
   },
   {
-   "model": "Alco RS-3 25206 LokSound",
+   "model": "Alco RS-3 LokSound",
    "brand": "Bowser",
    "scale": "HO",
    "road": "Lake Superior & Ishpeming",
@@ -58549,7 +58549,7 @@
    "price": 203.98,
    "date": "Sun Nov 29",
    "ebayId": "287685219443",
-   "note": "Road #1610",
+   "note": "Road #1610; Catalog #25206",
    "url": "https://www.ebay.com/itm/287685219443"
   },
   {
@@ -58566,7 +58566,7 @@
    "url": "https://www.ebay.com/itm/318719218698"
   },
   {
-   "model": "SD60M Master Silver 40005204",
+   "model": "SD60M Master Silver",
    "brand": "Atlas",
    "scale": "N",
    "road": "BNSF",
@@ -58575,7 +58575,7 @@
    "price": 104.31,
    "date": "2026-11-29",
    "ebayId": "257117854700",
-   "note": "Road #1433",
+   "note": "Road #1433; Catalog #40005204",
    "url": "https://www.ebay.com/itm/257117854700"
   },
   {
@@ -58605,7 +58605,7 @@
    "url": "https://www.ebay.com/itm/206738204137"
   },
   {
-   "model": "23893 ALCO C430",
+   "model": "ALCO C430",
    "brand": "Bowser",
    "scale": "HO",
    "road": "Seaboard Coast Line",
@@ -58614,7 +58614,7 @@
    "price": 274.99,
    "date": "Dec 1",
    "ebayId": "920149504373",
-   "note": "Road #1276",
+   "note": "Road #1276; Catalog #23893",
    "url": "https://www.ebay.com/itm/920149504373"
   },
   {
@@ -58644,7 +58644,7 @@
    "url": "https://www.ebay.com/itm/860168341583"
   },
   {
-   "model": "5411 2-8-2 Mikado",
+   "model": "2-8-2 Mikado",
    "brand": "Rivarossi",
    "scale": "HO",
    "road": "Great Northern",
@@ -58653,11 +58653,11 @@
    "price": 210.0,
    "date": "Dec 1",
    "ebayId": "407314380823",
-   "note": "Road #3385",
+   "note": "Road #3385; Catalog #5411",
    "url": "https://www.ebay.com/itm/407314380823"
   },
   {
-   "model": "23589 ALCO C636",
+   "model": "ALCO C636",
    "brand": "Bowser",
    "scale": "HO",
    "road": "SP&S",
@@ -58666,11 +58666,11 @@
    "price": 299.99,
    "date": "Dec 1",
    "ebayId": "920156337298",
-   "note": "Road #335",
+   "note": "Road #335; Catalog #23589",
    "url": "https://www.ebay.com/itm/920156337298"
   },
   {
-   "model": "2080 0-6-0",
+   "model": "0-6-0",
    "brand": "Minitrix",
    "scale": "N",
    "road": "Union Pacific",
@@ -58679,11 +58679,11 @@
    "price": 87.99,
    "date": "2026-12-01",
    "ebayId": "128212992684",
-   "note": "Road #76",
+   "note": "Road #76; Catalog #2080",
    "url": "https://www.ebay.com/itm/128212992684"
   },
   {
-   "model": "10004699 Silver B23-7",
+   "model": "Silver B23-7",
    "brand": "Atlas",
    "scale": "HO",
    "road": "Norfolk Southern",
@@ -58692,11 +58692,11 @@
    "price": 163.13,
    "date": "Nov 30",
    "ebayId": "900099666799",
-   "note": "Road #3970",
+   "note": "Road #3970; Catalog #10004699",
    "url": "https://www.ebay.com/itm/900099666799"
   },
   {
-   "model": "8718 ALCO S-2",
+   "model": "ALCO S-2",
    "brand": "Atlas",
    "scale": "HO",
    "road": "Great Northern",
@@ -58705,11 +58705,11 @@
    "price": 63.96,
    "date": "Nov 30",
    "ebayId": "336803542233",
-   "note": "Road #2",
+   "note": "Road #2; Catalog #8718",
    "url": "https://www.ebay.com/itm/336803542233"
   },
   {
-   "model": "HR2886TF U25C Phase III",
+   "model": "U25C Phase III",
    "brand": "Rivarossi",
    "scale": "HO",
    "road": "Northern Pacific",
@@ -58718,11 +58718,11 @@
    "price": 129.0,
    "date": "Nov 30",
    "ebayId": "147690009847",
-   "note": "Road #2529",
+   "note": "Road #2529; Catalog #HR2886TF",
    "url": "https://www.ebay.com/itm/147690009847"
   },
   {
-   "model": "25332 SD40-2",
+   "model": "SD40-2",
    "brand": "Bowser",
    "scale": "HO",
    "road": "CP Rail",
@@ -58731,7 +58731,7 @@
    "price": 238.0,
    "date": "Nov 30",
    "ebayId": "960242489008",
-   "note": "Road #6025",
+   "note": "Road #6025; Catalog #25332",
    "url": "https://www.ebay.com/itm/960242489008"
   },
   {
@@ -58761,7 +58761,7 @@
    "url": "https://www.ebay.com/itm/800986299533"
   },
   {
-   "model": "25551 Alco RS-3",
+   "model": "Alco RS-3",
    "brand": "Bowser",
    "scale": "HO",
    "road": "New York Central",
@@ -58770,11 +58770,11 @@
    "price": 244.49,
    "date": "Dec 2",
    "ebayId": "147660808358",
-   "note": "Road #8228",
+   "note": "Road #8228; Catalog #25551",
    "url": "https://www.ebay.com/itm/147660808358"
   },
   {
-   "model": "9977 MP15DC",
+   "model": "MP15DC",
    "brand": "Atlas Silver",
    "scale": "HO",
    "road": "Texas City Terminal",
@@ -58783,7 +58783,7 @@
    "price": 238.0,
    "date": "Nov 30",
    "ebayId": "206521293094",
-   "note": "Road #35",
+   "note": "Road #35; Catalog #9977",
    "url": "https://www.ebay.com/itm/206521293094"
   },
   {
@@ -59723,7 +59723,7 @@
    "url": "https://www.ebay.com/itm/147537407153"
   },
   {
-   "model": "Alco RS-11 40005",
+   "model": "Alco RS-11",
    "brand": "Atlas",
    "scale": "N",
    "road": "Duluth Winnipeg Pacific",
@@ -59732,7 +59732,7 @@
    "price": 108.79,
    "date": "2026-11-10",
    "ebayId": "287701189544",
-   "note": "Road #3605",
+   "note": "Road #3605; Catalog #40005",
    "url": "https://www.ebay.com/itm/287701189544"
   },
   {
@@ -59749,7 +59749,7 @@
    "url": "https://www.ebay.com/itm/840110656205"
   },
   {
-   "model": "GP40 10 004 003",
+   "model": "GP40",
    "brand": "Atlas",
    "scale": "HO",
    "road": "CSX Transportation",
@@ -59758,11 +59758,11 @@
    "price": 99.0,
    "date": "Mon, Nov 9",
    "ebayId": "800897691956",
-   "note": "Road #6641",
+   "note": "Road #6641; Catalog #10004003",
    "url": "https://www.ebay.com/itm/800897691956"
   },
   {
-   "model": "B30-7 10 002 074",
+   "model": "B30-7",
    "brand": "Atlas",
    "scale": "HO",
    "road": "Chessie System C&O",
@@ -59771,7 +59771,7 @@
    "price": 95.0,
    "date": "Mon, Nov 9",
    "ebayId": "237164059320",
-   "note": "Road #8267",
+   "note": "Road #8267; Catalog #10002074",
    "url": "https://www.ebay.com/itm/237164059320"
   },
   {
@@ -59788,7 +59788,7 @@
    "url": "https://www.ebay.com/itm/960138536564"
   },
   {
-   "model": "GE U36B 10003792",
+   "model": "GE U36B",
    "brand": "Atlas",
    "scale": "HO",
    "road": "Seaboard Coast Line",
@@ -59797,7 +59797,7 @@
    "price": 139.99,
    "date": "Sun, Nov 8",
    "ebayId": "227596954154",
-   "note": "Road #1834",
+   "note": "Road #1834; Catalog #10003792",
    "url": "https://www.ebay.com/itm/227596954154"
   },
   {
@@ -59814,7 +59814,7 @@
    "url": "https://www.ebay.com/itm/257700894334"
   },
   {
-   "model": "C424 40006103",
+   "model": "C424",
    "brand": "Atlas",
    "scale": "N",
    "road": "Delaware & Hudson",
@@ -59823,11 +59823,11 @@
    "price": 125.07,
    "date": "2026-11-08",
    "ebayId": "257765500842",
-   "note": "Road #463",
+   "note": "Road #463; Catalog #40006103",
    "url": "https://www.ebay.com/itm/257765500842"
   },
   {
-   "model": "GP-38 40005608",
+   "model": "GP-38",
    "brand": "Atlas",
    "scale": "N",
    "road": "Indiana Harbor Belt",
@@ -59836,7 +59836,7 @@
    "price": 120.0,
    "date": "Sun, Nov 8",
    "ebayId": "306142679763",
-   "note": "Road #5629",
+   "note": "Road #5629; Catalog #40005608",
    "url": "https://www.ebay.com/itm/306142679763"
   },
   {
@@ -61166,7 +61166,7 @@
    "url": "https://www.ebay.com/itm/257109294533"
   },
   {
-   "model": "GP40-2W 10004398",
+   "model": "GP40-2W",
    "brand": "Atlas",
    "scale": "HO",
    "road": "Kansas City Southern",
@@ -61175,11 +61175,11 @@
    "price": 170.96,
    "date": "2025-12-25",
    "ebayId": "257117736774",
-   "note": "Road #2917",
+   "note": "Road #2917; Catalog #10004398",
    "url": "https://www.ebay.com/itm/257117736774"
   },
   {
-   "model": "106-2402 E8/9 A+B",
+   "model": "E8/9 A+B",
    "brand": "Kato",
    "scale": "N",
    "road": "Santa Fe",
@@ -61188,7 +61188,7 @@
    "price": 250.0,
    "date": "Dec 12, 20",
    "ebayId": "860168477172",
-   "note": "Road #84L/84A",
+   "note": "Road #84L/84A; Catalog #106-2402",
    "url": "https://www.ebay.com/itm/860168477172"
   },
   {
@@ -61205,7 +61205,7 @@
    "url": "https://www.ebay.com/itm/267846576060"
   },
   {
-   "model": "Executive Line ALCO C636 23636",
+   "model": "Executive Line ALCO C636",
    "brand": "Bowser",
    "scale": "HO",
    "road": "NYSW",
@@ -61214,7 +61214,7 @@
    "price": 293.99,
    "date": "2026-12-03",
    "ebayId": "137936572762",
-   "note": "Road #3660",
+   "note": "Road #3660; Catalog #23636",
    "url": "https://www.ebay.com/itm/137936572762"
   },
   {
@@ -61257,7 +61257,7 @@
    "url": "https://www.ebay.com/itm/820289266090"
   },
   {
-   "model": "ALP-45DP 10004433",
+   "model": "ALP-45DP",
    "brand": "Atlas",
    "scale": "HO",
    "road": "NJT",
@@ -61266,11 +61266,11 @@
    "price": 149.99,
    "date": "2026-11-08",
    "ebayId": "156661735714",
-   "note": "Road #4540",
+   "note": "Road #4540; Catalog #10004433",
    "url": "https://www.ebay.com/itm/156661735714"
   },
   {
-   "model": "F3 A/B Phase III 8330",
+   "model": "F3 A/B Phase III",
    "brand": "Stewart",
    "scale": "HO",
    "road": "Frisco",
@@ -61279,11 +61279,11 @@
    "price": 149.95,
    "date": "Wed, Nov 4",
    "ebayId": "257482440984",
-   "note": "",
+   "note": "Catalog #8330",
    "url": "https://www.ebay.com/itm/257482440984"
   },
   {
-   "model": "EMD NW2 176-4392",
+   "model": "EMD NW2",
    "brand": "Kato",
    "scale": "N",
    "road": "Frisco",
@@ -61292,7 +61292,7 @@
    "price": 199.95,
    "date": "2026-10-30",
    "ebayId": "376258802073",
-   "note": "Road #253",
+   "note": "Road #253; Catalog #176-4392",
    "url": "https://www.ebay.com/itm/376258802073"
   },
   {
