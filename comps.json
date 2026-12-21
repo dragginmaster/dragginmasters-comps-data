@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-21",
  "source": "eBay sold listings, harvested by hand",
- "count": 4914,
+ "count": 4921,
  "comps": [
   {
    "model": "U25B",
@@ -64349,6 +64349,97 @@
    "ebayId": "407435191451",
    "note": "Saddle tank switcher, Road #116. Seller: tested, working.",
    "url": "https://www.ebay.com/itm/407435191451"
+  },
+  {
+   "model": "F9A + F9B",
+   "brand": "Athearn Genesis",
+   "scale": "HO",
+   "road": "Burlington Northern",
+   "control": "DCC+Sound",
+   "condition": "Used",
+   "price": 324.99,
+   "date": "2026-12-10",
+   "ebayId": "206759788228",
+   "note": "Road #826 (A) / #827 (B). Factory A+B pair, box labels G22128A/B both 'With SOUND'; powered/dummy not explicitly stated (dummy B fine per A+B rule). Tested and runs per seller. Sold at $324.99 ask, no best-offer-accepted wording on page.",
+   "url": "https://www.ebay.com/itm/206759788228"
+  },
+  {
+   "model": "ES44AC",
+   "brand": "Athearn Genesis",
+   "scale": "HO",
+   "road": "Burlington Northern",
+   "control": "DCC+Sound",
+   "condition": "Used",
+   "price": 217.49,
+   "date": "2026-12-17",
+   "ebayId": "168933514629",
+   "note": "Road #7936. Fantasy paint scheme per seller ticket; 'RUNS SMOOTH AND SOUNDS GOOD'. Markdown sale, was $289.99.",
+   "url": "https://www.ebay.com/itm/168933514629"
+  },
+  {
+   "model": "GP40-2",
+   "brand": "Athearn (blue box)",
+   "scale": "HO",
+   "road": "Burlington Northern",
+   "control": "DC",
+   "condition": "Used",
+   "price": 79.99,
+   "date": "2026-12-10",
+   "ebayId": "204743616841",
+   "note": "Road #2267. Blue box label '4700 GP-40-2 PWR Burlington Northern NEW #2267' decides model; cab subletter reads GP38-2 (conflict noted). 'Runs sweet' per seller.",
+   "url": "https://www.ebay.com/itm/204743616841"
+  },
+  {
+   "model": "RS-3",
+   "brand": "Atlas",
+   "scale": "N",
+   "road": "Burlington Northern",
+   "control": "DC",
+   "condition": "Used",
+   "price": 60,
+   "date": "2026-12-11",
+   "ebayId": "820253637225",
+   "note": "Road #4082. Atlas 42002, MIB/appears new, untested \u2014 filed Used per Don's appears-new rule. Control not shown on page; stock Atlas 42002 analog DC (guide precedent for 4202-series).",
+   "url": "https://www.ebay.com/itm/820253637225"
+  },
+  {
+   "model": "RS-11",
+   "brand": "Atlas",
+   "scale": "HO",
+   "road": "Burlington Northern",
+   "control": "DC",
+   "condition": "New",
+   "price": 40,
+   "date": "2026-12-12",
+   "ebayId": "117549118723",
+   "note": "Road #4185 (loco photo; title #7094 is Atlas catalog number). Yellow Atlas box, no line name stated \u2014 plain Atlas. Ran forward/backward per seller. Auction, 4 bids.",
+   "url": "https://www.ebay.com/itm/117549118723"
+  },
+  {
+   "model": "GP30",
+   "brand": "Lionel",
+   "scale": "HO",
+   "road": "Burlington Northern",
+   "control": "DC",
+   "condition": "Used",
+   "price": 22.5,
+   "date": "2026-12-16",
+   "ebayId": "168916473383",
+   "note": "Road #181. 'RUNS WELL' per title. Auction, 11 bids.",
+   "url": "https://www.ebay.com/itm/168916473383"
+  },
+  {
+   "model": "F40",
+   "brand": "Life-Like",
+   "scale": "HO",
+   "road": "Burlington Northern",
+   "control": "DC",
+   "condition": "Used",
+   "price": 6.5,
+   "date": "2026-12-15",
+   "ebayId": "336934026574",
+   "note": "Road #9987. Tested per title.",
+   "url": "https://www.ebay.com/itm/336934026574"
   }
  ]
 }
