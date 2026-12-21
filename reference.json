@@ -973,30 +973,6 @@
    ],
    "evidence": "guide",
    "examples": [
-    "227519858453"
-   ],
-   "flags": [],
-   "model": "5089-09 Heavy Mikado 2-8-2",
-   "price_max": 99.95,
-   "price_median": 99.95,
-   "price_min": 99.95,
-   "road_numbers": [
-    "3380"
-   ],
-   "roads": [
-    "Great Northern"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "AHM",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
     "840189404125"
    ],
    "flags": [],
@@ -1845,6 +1821,30 @@
    "price_min": null,
    "road_numbers": [],
    "roads": [],
+   "scale": "HO"
+  },
+  {
+   "brand": "AHM",
+   "catalog_numbers": [],
+   "comps": 1,
+   "controls": [
+    "DC"
+   ],
+   "evidence": "guide",
+   "examples": [
+    "227519858453"
+   ],
+   "flags": [],
+   "model": "Heavy Mikado 2-8-2",
+   "price_max": 99.95,
+   "price_median": 99.95,
+   "price_min": 99.95,
+   "road_numbers": [
+    "3380"
+   ],
+   "roads": [
+    "Great Northern"
+   ],
    "scale": "HO"
   },
   {
@@ -8629,30 +8629,6 @@
   {
    "brand": "Athearn Genesis",
    "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC+Sound"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "147697793514"
-   ],
-   "flags": [],
-   "model": "Genesis GP9 Phase II",
-   "price_max": 199.0,
-   "price_median": 199.0,
-   "price_min": 199.0,
-   "road_numbers": [
-    "333"
-   ],
-   "roads": [
-    "Northern Pacific"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Athearn Genesis",
-   "catalog_numbers": [],
    "comps": 2,
    "controls": [
     "DCC+Sound"
@@ -9135,7 +9111,7 @@
   {
    "brand": "Athearn Genesis",
    "catalog_numbers": [],
-   "comps": 2,
+   "comps": 3,
    "controls": [
     "DCC+Sound",
     "DCC-ready"
@@ -9143,16 +9119,18 @@
    "evidence": "guide",
    "examples": [
     "137962476747",
-    "147694751466"
+    "147694751466",
+    "147697793514"
    ],
    "flags": [],
    "model": "GP9 Phase II",
    "price_max": 199.0,
-   "price_median": 174.0,
+   "price_median": 199.0,
    "price_min": 149.0,
    "road_numbers": [
     "304",
-    "332"
+    "332",
+    "333"
    ],
    "roads": [
     "Northern Pacific"
@@ -11155,102 +11133,6 @@
   {
    "brand": "Atlas",
    "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC+Sound"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "307314806471"
-   ],
-   "flags": [],
-   "model": "10002669 ALP-45DP",
-   "price_max": 250.0,
-   "price_median": 250.0,
-   "price_min": 250.0,
-   "road_numbers": [
-    "4500"
-   ],
-   "roads": [
-    "NJ Transit"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Atlas",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC-ready"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "801023432108"
-   ],
-   "flags": [],
-   "model": "10004178 Dash 8-40C",
-   "price_max": 169.99,
-   "price_median": 169.99,
-   "price_min": 169.99,
-   "road_numbers": [
-    "2014"
-   ],
-   "roads": [
-    "Canadian National"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Atlas",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "287701007212"
-   ],
-   "flags": [],
-   "model": "10004565 GP38-2",
-   "price_max": 145.44,
-   "price_median": 145.44,
-   "price_min": 145.44,
-   "road_numbers": [
-    "8237"
-   ],
-   "roads": [
-    "Conrail"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Atlas",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC-ready"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "900099666799"
-   ],
-   "flags": [],
-   "model": "10004699 Silver B23-7",
-   "price_max": 163.13,
-   "price_median": 163.13,
-   "price_min": 163.13,
-   "road_numbers": [
-    "3970"
-   ],
-   "roads": [
-    "Norfolk Southern"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Atlas",
-   "catalog_numbers": [],
    "comps": 0,
    "controls": [
     "DC"
@@ -11503,124 +11385,6 @@
    "road_numbers": [],
    "roads": [],
    "scale": "N"
-  },
-  {
-   "brand": "Atlas",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "287701189550"
-   ],
-   "flags": [],
-   "model": "40005881 Alco RS-11",
-   "price_max": 108.79,
-   "price_median": 108.79,
-   "price_min": 108.79,
-   "road_numbers": [
-    "7604"
-   ],
-   "roads": [
-    "Penn Central"
-   ],
-   "scale": "N"
-  },
-  {
-   "brand": "Atlas",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC+Sound"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "128245019741"
-   ],
-   "flags": [],
-   "model": "40005882 Alco RS11",
-   "price_max": 199.95,
-   "price_median": 199.95,
-   "price_min": 199.95,
-   "road_numbers": [
-    "4180"
-   ],
-   "roads": [
-    "Burlington Northern"
-   ],
-   "scale": "N"
-  },
-  {
-   "brand": "Atlas",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "257700890734"
-   ],
-   "flags": [],
-   "model": "40005900 Master GP39-2",
-   "price_max": 103.66,
-   "price_median": 103.66,
-   "price_min": 103.66,
-   "road_numbers": [
-    "4314"
-   ],
-   "roads": [
-    "CSX"
-   ],
-   "scale": "N"
-  },
-  {
-   "brand": "Atlas",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "257700906865"
-   ],
-   "flags": [],
-   "model": "40005901 Master GP39-2",
-   "price_max": 103.66,
-   "price_median": 103.66,
-   "price_min": 103.66,
-   "road_numbers": [
-    "2772"
-   ],
-   "roads": [
-    "BNSF"
-   ],
-   "scale": "N"
-  },
-  {
-   "brand": "Atlas",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "336803542233"
-   ],
-   "flags": [],
-   "model": "8718 ALCO S-2",
-   "price_max": 63.96,
-   "price_median": 63.96,
-   "price_min": 63.96,
-   "road_numbers": [],
-   "roads": [
-    "Great Northern"
-   ],
-   "scale": "HO"
   },
   {
    "brand": "Atlas",
@@ -11946,7 +11710,7 @@
   {
    "brand": "Atlas",
    "catalog_numbers": [],
-   "comps": 5,
+   "comps": 7,
    "controls": [
     "DC",
     "DCC-ready"
@@ -11965,14 +11729,17 @@
    "price_median": 108.79,
    "price_min": 97.84,
    "road_numbers": [
+    "3605",
     "4180",
     "4183",
     "7591",
-    "7600"
+    "7600",
+    "7604"
    ],
    "roads": [
     "Burlington Northern",
     "Conrail",
+    "Duluth Winnipeg Pacific",
     "Penn Central"
    ],
    "scale": "N"
@@ -11980,68 +11747,22 @@
   {
    "brand": "Atlas",
    "catalog_numbers": [],
-   "comps": 1,
+   "comps": 2,
    "controls": [
     "DC"
    ],
    "evidence": "guide",
    "examples": [
-    "287701189544"
-   ],
-   "flags": [],
-   "model": "Alco RS-11 40005",
-   "price_max": 108.79,
-   "price_median": 108.79,
-   "price_min": 108.79,
-   "road_numbers": [
-    "3605"
-   ],
-   "roads": [
-    "Duluth Winnipeg Pacific"
-   ],
-   "scale": "N"
-  },
-  {
-   "brand": "Atlas",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "257807658877"
-   ],
-   "flags": [],
-   "model": "Alco RS-11 Classic Silver 40005870",
-   "price_max": 97.84,
-   "price_median": 97.84,
-   "price_min": 97.84,
-   "road_numbers": [
-    "3600"
-   ],
-   "roads": [
-    "Genessee Valley"
-   ],
-   "scale": "N"
-  },
-  {
-   "brand": "Atlas",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
+    "257807658877",
     "287701189541"
    ],
    "flags": [],
-   "model": "Alco RS-11 Classic Silver 40005871",
+   "model": "Alco RS-11 Classic Silver",
    "price_max": 108.79,
-   "price_median": 108.79,
-   "price_min": 108.79,
+   "price_median": 103.315,
+   "price_min": 97.84,
    "road_numbers": [
+    "3600",
     "3604"
    ],
    "roads": [
@@ -12072,6 +11793,30 @@
     "New Haven"
    ],
    "scale": "HO"
+  },
+  {
+   "brand": "Atlas",
+   "catalog_numbers": [],
+   "comps": 1,
+   "controls": [
+    "DCC+Sound"
+   ],
+   "evidence": "guide",
+   "examples": [
+    "128245019741"
+   ],
+   "flags": [],
+   "model": "Alco RS11",
+   "price_max": 199.95,
+   "price_median": 199.95,
+   "price_min": 199.95,
+   "road_numbers": [
+    "4180"
+   ],
+   "roads": [
+    "Burlington Northern"
+   ],
+   "scale": "N"
   },
   {
    "brand": "Atlas",
@@ -12183,25 +11928,55 @@
    "catalog_numbers": [],
    "comps": 1,
    "controls": [
+    "DC"
+   ],
+   "evidence": "guide",
+   "examples": [
+    "336803542233"
+   ],
+   "flags": [],
+   "model": "ALCO S-2",
+   "price_max": 63.96,
+   "price_median": 63.96,
+   "price_min": 63.96,
+   "road_numbers": [
+    "8718"
+   ],
+   "roads": [
+    "Great Northern"
+   ],
+   "scale": "HO"
+  },
+  {
+   "brand": "Atlas",
+   "catalog_numbers": [],
+   "comps": 3,
+   "controls": [
+    "DCC+Sound",
     "DCC-ready"
    ],
    "evidence": "guide",
    "examples": [
-    "156661710734"
+    "156661710734",
+    "307314806471",
+    "156661735714"
    ],
    "flags": [],
    "model": "ALP-45DP",
-   "price_max": 159.99,
+   "price_max": 250.0,
    "price_median": 159.99,
-   "price_min": 159.99,
+   "price_min": 149.99,
    "road_numbers": [
     "1357",
+    "4500",
+    "4540",
     "77"
    ],
    "roads": [
     "EXO",
     "MARC",
-    "NJ Transit"
+    "NJ Transit",
+    "NJT"
    ],
    "scale": "HO"
   },
@@ -12233,30 +12008,6 @@
     "New Jersey Transit"
    ],
    "scale": "N"
-  },
-  {
-   "brand": "Atlas",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC-ready"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "156661735714"
-   ],
-   "flags": [],
-   "model": "ALP-45DP 10004433",
-   "price_max": 149.99,
-   "price_median": 149.99,
-   "price_min": 149.99,
-   "road_numbers": [
-    "4540"
-   ],
-   "roads": [
-    "NJT"
-   ],
-   "scale": "HO"
   },
   {
    "brand": "Atlas",
@@ -12441,25 +12192,28 @@
   {
    "brand": "Atlas",
    "catalog_numbers": [],
-   "comps": 1,
+   "comps": 2,
    "controls": [
     "DCC+Sound",
     "DCC-ready"
    ],
    "evidence": "guide",
    "examples": [
-    "336892347195"
+    "336892347195",
+    "237164059320"
    ],
    "flags": [],
    "model": "B30-7",
    "price_max": 115.0,
-   "price_median": 115.0,
-   "price_min": 115.0,
+   "price_median": 105.0,
+   "price_min": 95.0,
    "road_numbers": [
-    "5491"
+    "5491",
+    "8267"
    ],
    "roads": [
     "Burlington Northern",
+    "Chessie System C&O",
     "Undecorated"
    ],
    "scale": "HO"
@@ -12502,30 +12256,6 @@
     "Frisco"
    ],
    "scale": "N"
-  },
-  {
-   "brand": "Atlas",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC-ready"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "237164059320"
-   ],
-   "flags": [],
-   "model": "B30-7 10 002 074",
-   "price_max": 95.0,
-   "price_median": 95.0,
-   "price_min": 95.0,
-   "road_numbers": [
-    "8267"
-   ],
-   "roads": [
-    "Chessie System C&O"
-   ],
-   "scale": "HO"
   },
   {
    "brand": "Atlas",
@@ -12825,7 +12555,7 @@
   {
    "brand": "Atlas",
    "catalog_numbers": [],
-   "comps": 4,
+   "comps": 5,
    "controls": [
     "DC",
     "DCC+Sound",
@@ -12836,21 +12566,24 @@
     "236952144463",
     "158155198477",
     "287701189643",
-    "257765502058"
+    "257765502058",
+    "257765500842"
    ],
    "flags": [],
    "model": "C424",
    "price_max": 289.99,
-   "price_median": 172.385,
+   "price_median": 136.02,
    "price_min": 125.07,
    "road_numbers": [
     "2408",
     "2486",
     "314",
+    "463",
     "5208"
    ],
    "roads": [
     "Conrail",
+    "Delaware & Hudson",
     "Erie Lackawanna",
     "Green Bay & Western",
     "Reading"
@@ -12866,34 +12599,10 @@
    ],
    "evidence": "guide",
    "examples": [
-    "257765500842"
-   ],
-   "flags": [],
-   "model": "C424 40006103",
-   "price_max": 125.07,
-   "price_median": 125.07,
-   "price_min": 125.07,
-   "road_numbers": [
-    "463"
-   ],
-   "roads": [
-    "Delaware & Hudson"
-   ],
-   "scale": "N"
-  },
-  {
-   "brand": "Atlas",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
     "257765505861"
    ],
    "flags": [],
-   "model": "C424 Silver 40006113",
+   "model": "C424 Silver",
    "price_max": 125.07,
    "price_median": 125.07,
    "price_min": 125.07,
@@ -13420,20 +13129,23 @@
   {
    "brand": "Atlas",
    "catalog_numbers": [],
-   "comps": 0,
+   "comps": 1,
    "controls": [
-    "DCC+Sound"
+    "DCC+Sound",
+    "DCC-ready"
    ],
-   "evidence": "existence",
+   "evidence": "guide",
    "examples": [
-    "318635045358"
+    "801023432108"
    ],
    "flags": [],
    "model": "Dash 8-40C",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
+   "price_max": 169.99,
+   "price_median": 169.99,
+   "price_min": 169.99,
+   "road_numbers": [
+    "2014"
+   ],
    "roads": [
     "Canadian National"
    ],
@@ -14325,7 +14037,7 @@
     "257117856874"
    ],
    "flags": [],
-   "model": "GE B23-7 Master Silver 40005425",
+   "model": "GE B23-7 Master Silver",
    "price_max": 111.96,
    "price_median": 111.96,
    "price_min": 111.96,
@@ -14453,7 +14165,7 @@
     "227596954154"
    ],
    "flags": [],
-   "model": "GE U36B 10003792",
+   "model": "GE U36B",
    "price_max": 139.99,
    "price_median": 139.99,
    "price_min": 139.99,
@@ -14492,50 +14204,29 @@
   {
    "brand": "Atlas",
    "catalog_numbers": [],
-   "comps": 2,
+   "comps": 3,
    "controls": [
     "DCC-ready"
    ],
    "evidence": "guide",
    "examples": [
     "135571694300",
-    "146406411360"
+    "146406411360",
+    "306142679763"
    ],
    "flags": [],
    "model": "GP-38",
    "price_max": 149.95,
    "price_median": 149.95,
-   "price_min": 149.95,
-   "road_numbers": [
-    "2809",
-    "2820"
-   ],
-   "roads": [
-    "Southern"
-   ],
-   "scale": "N"
-  },
-  {
-   "brand": "Atlas",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC-ready"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "306142679763"
-   ],
-   "flags": [],
-   "model": "GP-38 40005608",
-   "price_max": 120.0,
-   "price_median": 120.0,
    "price_min": 120.0,
    "road_numbers": [
+    "2809",
+    "2820",
     "5629"
    ],
    "roads": [
-    "Indiana Harbor Belt"
+    "Indiana Harbor Belt",
+    "Southern"
    ],
    "scale": "N"
   },
@@ -15053,7 +14744,7 @@
   {
    "brand": "Atlas",
    "catalog_numbers": [],
-   "comps": 6,
+   "comps": 7,
    "controls": [
     "DC",
     "DCC+Sound",
@@ -15070,7 +14761,7 @@
    "flags": [],
    "model": "GP38-2",
    "price_max": 220.0,
-   "price_median": 82.47,
+   "price_median": 94.95,
    "price_min": 65.0,
    "road_numbers": [
     "2302",
@@ -15079,7 +14770,8 @@
     "4310",
     "469",
     "733",
-    "8205"
+    "8205",
+    "8237"
    ],
    "roads": [
     "CP Rail",
@@ -15230,7 +14922,7 @@
    "catalog_numbers": [
     "7037"
    ],
-   "comps": 21,
+   "comps": 22,
    "controls": [
     "DC",
     "DCC",
@@ -15248,7 +14940,7 @@
    "flags": [],
    "model": "GP40",
    "price_max": 177.0,
-   "price_median": 62.0,
+   "price_median": 67.0,
    "price_min": 35.0,
    "road_numbers": [
     "126",
@@ -15447,30 +15139,6 @@
     "Western Pacific"
    ],
    "scale": "N"
-  },
-  {
-   "brand": "Atlas",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "800897691956"
-   ],
-   "flags": [],
-   "model": "GP40 10 004 003",
-   "price_max": 99.0,
-   "price_median": 99.0,
-   "price_min": 99.0,
-   "road_numbers": [
-    "6641"
-   ],
-   "roads": [
-    "CSX Transportation"
-   ],
-   "scale": "HO"
   },
   {
    "brand": "Atlas",
@@ -15681,20 +15349,21 @@
   {
    "brand": "Atlas",
    "catalog_numbers": [],
-   "comps": 1,
+   "comps": 2,
    "controls": [
     "DC",
     "DCC+Sound"
    ],
    "evidence": "guide",
    "examples": [
-    "257109294533"
+    "257109294533",
+    "257117736774"
    ],
    "flags": [],
    "model": "GP40-2W",
    "price_max": 228.65,
-   "price_median": 228.65,
-   "price_min": 228.65,
+   "price_median": 199.805,
+   "price_min": 170.96,
    "road_numbers": [
     "2916",
     "2917"
@@ -15730,30 +15399,6 @@
     "Undecorated"
    ],
    "scale": "N"
-  },
-  {
-   "brand": "Atlas",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "257117736774"
-   ],
-   "flags": [],
-   "model": "GP40-2W 10004398",
-   "price_max": 170.96,
-   "price_median": 170.96,
-   "price_min": 170.96,
-   "road_numbers": [
-    "2917"
-   ],
-   "roads": [
-    "Kansas City Southern"
-   ],
-   "scale": "HO"
   },
   {
    "brand": "Atlas",
@@ -16435,23 +16080,29 @@
   {
    "brand": "Atlas",
    "catalog_numbers": [],
-   "comps": 1,
+   "comps": 3,
    "controls": [
     "DC"
    ],
    "evidence": "guide",
    "examples": [
-    "287701189554"
+    "287701189554",
+    "257700890734",
+    "257700906865"
    ],
    "flags": [],
    "model": "Master GP39-2",
    "price_max": 115.99,
-   "price_median": 115.99,
-   "price_min": 115.99,
+   "price_median": 103.66,
+   "price_min": 103.66,
    "road_numbers": [
-    "350"
+    "2772",
+    "350",
+    "4314"
    ],
    "roads": [
+    "BNSF",
+    "CSX",
     "Guilford Boston & Maine"
    ],
    "scale": "N"
@@ -16468,7 +16119,7 @@
     "287701189551"
    ],
    "flags": [],
-   "model": "Master GP39-2 PH.1 Silver 40005900",
+   "model": "Master GP39-2 PH.1 Silver",
    "price_max": 115.99,
    "price_median": 115.99,
    "price_min": 115.99,
@@ -16492,7 +16143,7 @@
     "267786080002"
    ],
    "flags": [],
-   "model": "Master Silver 7671 GE Dash 8-40C",
+   "model": "Master Silver GE Dash 8-40C",
    "price_max": 130.0,
    "price_median": 130.0,
    "price_min": 130.0,
@@ -18458,7 +18109,7 @@
     "257117854700"
    ],
    "flags": [],
-   "model": "SD60M Master Silver 40005204",
+   "model": "SD60M Master Silver",
    "price_max": 104.31,
    "price_median": 104.31,
    "price_min": 104.31,
@@ -18677,10 +18328,34 @@
    ],
    "evidence": "guide",
    "examples": [
+    "900099666799"
+   ],
+   "flags": [],
+   "model": "Silver B23-7",
+   "price_max": 163.13,
+   "price_median": 163.13,
+   "price_min": 163.13,
+   "road_numbers": [
+    "3970"
+   ],
+   "roads": [
+    "Norfolk Southern"
+   ],
+   "scale": "HO"
+  },
+  {
+   "brand": "Atlas",
+   "catalog_numbers": [],
+   "comps": 1,
+   "controls": [
+    "DCC-ready"
+   ],
+   "evidence": "guide",
+   "examples": [
     "157132105761"
    ],
    "flags": [],
-   "model": "Silver Dash 8-32BHW 10004309",
+   "model": "Silver Dash 8-32BHW",
    "price_max": 149.99,
    "price_median": 149.99,
    "price_min": 149.99,
@@ -18704,7 +18379,7 @@
     "366842586690"
    ],
    "flags": [],
-   "model": "Silver GE B23-7 8123",
+   "model": "Silver GE B23-7",
    "price_max": 61.0,
    "price_median": 61.0,
    "price_min": 61.0,
@@ -20382,30 +20057,6 @@
   {
    "brand": "Atlas Master",
    "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC-ready"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "860173903921"
-   ],
-   "flags": [],
-   "model": "9920 MP-15DC",
-   "price_max": 84.0,
-   "price_median": 84.0,
-   "price_min": 84.0,
-   "road_numbers": [
-    "2690"
-   ],
-   "roads": [
-    "Southern Pacific"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Atlas Master",
-   "catalog_numbers": [],
    "comps": 0,
    "controls": [
     "DCC+Sound"
@@ -21602,6 +21253,30 @@
    "catalog_numbers": [],
    "comps": 1,
    "controls": [
+    "DCC-ready"
+   ],
+   "evidence": "guide",
+   "examples": [
+    "860173903921"
+   ],
+   "flags": [],
+   "model": "MP-15DC",
+   "price_max": 84.0,
+   "price_median": 84.0,
+   "price_min": 84.0,
+   "road_numbers": [
+    "2690"
+   ],
+   "roads": [
+    "Southern Pacific"
+   ],
+   "scale": "HO"
+  },
+  {
+   "brand": "Atlas Master",
+   "catalog_numbers": [],
+   "comps": 1,
+   "controls": [
     "DC",
     "DCC-ready"
    ],
@@ -22538,30 +22213,6 @@
   {
    "brand": "Atlas Silver",
    "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC-ready"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "206521293094"
-   ],
-   "flags": [],
-   "model": "9977 MP15DC",
-   "price_max": 238.0,
-   "price_median": 238.0,
-   "price_min": 238.0,
-   "road_numbers": [
-    "35"
-   ],
-   "roads": [
-    "Texas City Terminal"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Atlas Silver",
-   "catalog_numbers": [],
    "comps": 0,
    "controls": [
     "DC"
@@ -23167,22 +22818,25 @@
   {
    "brand": "Atlas Silver",
    "catalog_numbers": [],
-   "comps": 0,
+   "comps": 1,
    "controls": [
     "DCC-ready"
    ],
-   "evidence": "existence",
+   "evidence": "guide",
    "examples": [
-    "147534212654",
     "206521293094"
    ],
    "flags": [],
    "model": "MP15DC",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
+   "price_max": 238.0,
+   "price_median": 238.0,
+   "price_min": 238.0,
+   "road_numbers": [
+    "35"
+   ],
+   "roads": [
+    "Texas City Terminal"
+   ],
    "scale": "HO"
   },
   {
@@ -24443,30 +24097,6 @@
     "Union Pacific"
    ],
    "scale": "N"
-  },
-  {
-   "brand": "Bachmann",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "820274580944"
-   ],
-   "flags": [],
-   "model": "11225 EMD F7B",
-   "price_max": 49.99,
-   "price_median": 49.99,
-   "price_min": 49.99,
-   "road_numbers": [
-    "314B"
-   ],
-   "roads": [
-    "Santa Fe"
-   ],
-   "scale": "HO"
   },
   {
    "brand": "Bachmann",
@@ -25758,54 +25388,6 @@
    "catalog_numbers": [],
    "comps": 1,
    "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "407043844514"
-   ],
-   "flags": [],
-   "model": "41-635-02 EMD GP40",
-   "price_max": 25.0,
-   "price_median": 25.0,
-   "price_min": 25.0,
-   "road_numbers": [
-    "6067"
-   ],
-   "roads": [
-    "Santa Fe"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Bachmann",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "198658659584"
-   ],
-   "flags": [],
-   "model": "50556 USRA 0-6-0",
-   "price_max": 105.69,
-   "price_median": 105.69,
-   "price_min": 105.69,
-   "road_numbers": [
-    "25"
-   ],
-   "roads": [
-    "North Pole & Southern"
-   ],
-   "scale": "N"
-  },
-  {
-   "brand": "Bachmann",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
     "DCC+Sound"
    ],
    "evidence": "guide",
@@ -26520,21 +26102,43 @@
   {
    "brand": "Bachmann",
    "catalog_numbers": [],
-   "comps": 0,
+   "comps": 1,
    "controls": [
     "DC"
    ],
-   "evidence": "existence",
+   "evidence": "guide",
    "examples": [
-    "366774235984",
-    "407043844514",
-    "136898351004"
+    "820274580944"
+   ],
+   "flags": [],
+   "model": "EMD F7B",
+   "price_max": 49.99,
+   "price_median": 49.99,
+   "price_min": 49.99,
+   "road_numbers": [
+    "314B"
+   ],
+   "roads": [
+    "Santa Fe"
+   ],
+   "scale": "HO"
+  },
+  {
+   "brand": "Bachmann",
+   "catalog_numbers": [],
+   "comps": 1,
+   "controls": [
+    "DC"
+   ],
+   "evidence": "guide",
+   "examples": [
+    "407043844514"
    ],
    "flags": [],
    "model": "EMD GP40",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
+   "price_max": 25.0,
+   "price_median": 25.0,
+   "price_min": 25.0,
    "road_numbers": [
     "0550",
     "5004",
@@ -29044,7 +28648,7 @@
     "920184792364"
    ],
    "flags": [],
-   "model": "Spectrum SD45 11616",
+   "model": "Spectrum SD45",
    "price_max": 50.0,
    "price_median": 50.0,
    "price_min": 50.0,
@@ -29405,7 +29009,7 @@
   {
    "brand": "Bachmann",
    "catalog_numbers": [],
-   "comps": 3,
+   "comps": 4,
    "controls": [
     "DC"
    ],
@@ -29413,12 +29017,13 @@
    "examples": [
     "267846576060",
     "237185361790",
-    "257875459524"
+    "257875459524",
+    "198658659584"
    ],
    "flags": [],
    "model": "USRA 0-6-0",
-   "price_max": 90,
-   "price_median": 83.0,
+   "price_max": 105.69,
+   "price_median": 86.5,
    "price_min": 59.99,
    "road_numbers": [
     "25",
@@ -30090,30 +29695,6 @@
     "SOO Line"
    ],
    "scale": "N"
-  },
-  {
-   "brand": "Bachmann Spectrum",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "128018075564"
-   ],
-   "flags": [],
-   "model": "11616 EMD SD45",
-   "price_max": 65.0,
-   "price_median": 65.0,
-   "price_min": 65.0,
-   "road_numbers": [
-    "408"
-   ],
-   "roads": [
-    "Great Northern"
-   ],
-   "scale": "HO"
   },
   {
    "brand": "Bachmann Spectrum",
@@ -31103,6 +30684,30 @@
   {
    "brand": "Bachmann Spectrum",
    "catalog_numbers": [],
+   "comps": 1,
+   "controls": [
+    "DC"
+   ],
+   "evidence": "guide",
+   "examples": [
+    "128018075564"
+   ],
+   "flags": [],
+   "model": "EMD SD45",
+   "price_max": 65.0,
+   "price_median": 65.0,
+   "price_min": 65.0,
+   "road_numbers": [
+    "408"
+   ],
+   "roads": [
+    "Great Northern"
+   ],
+   "scale": "HO"
+  },
+  {
+   "brand": "Bachmann Spectrum",
+   "catalog_numbers": [],
    "comps": 0,
    "controls": [
     "DC",
@@ -31735,23 +31340,26 @@
   {
    "brand": "Bachmann Spectrum",
    "catalog_numbers": [],
-   "comps": 1,
+   "comps": 2,
    "controls": [
     "DC"
    ],
    "evidence": "guide",
    "examples": [
-    "307239431594"
+    "307239431594",
+    "920169767112"
    ],
    "flags": [],
    "model": "SD45",
-   "price_max": 60.0,
-   "price_median": 60.0,
+   "price_max": 65.0,
+   "price_median": 62.5,
    "price_min": 60.0,
    "road_numbers": [
+    "3601",
     "7603"
    ],
    "roads": [
+    "Northern Pacific",
     "Reading"
    ],
    "scale": "HO"
@@ -31788,30 +31396,6 @@
     "Union Pacific"
    ],
    "scale": "N"
-  },
-  {
-   "brand": "Bachmann Spectrum",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "920169767112"
-   ],
-   "flags": [],
-   "model": "SD45 11624",
-   "price_max": 65.0,
-   "price_median": 65.0,
-   "price_min": 65.0,
-   "road_numbers": [
-    "3601"
-   ],
-   "roads": [
-    "Northern Pacific"
-   ],
-   "scale": "HO"
   },
   {
    "brand": "Bachmann Spectrum",
@@ -32091,198 +31675,6 @@
   {
    "brand": "Bowser",
    "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC+Sound"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "920136856290"
-   ],
-   "flags": [],
-   "model": "23578 ALCO C636",
-   "price_max": 285.17,
-   "price_median": 285.17,
-   "price_min": 285.17,
-   "road_numbers": [
-    "1105"
-   ],
-   "roads": [
-    "Illinois Central"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Bowser",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC+Sound"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "920156337298"
-   ],
-   "flags": [],
-   "model": "23589 ALCO C636",
-   "price_max": 299.99,
-   "price_median": 299.99,
-   "price_min": 299.99,
-   "road_numbers": [
-    "335"
-   ],
-   "roads": [
-    "SP&S"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Bowser",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC+Sound"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "920149504373"
-   ],
-   "flags": [],
-   "model": "23893 ALCO C430",
-   "price_max": 274.99,
-   "price_median": 274.99,
-   "price_min": 274.99,
-   "road_numbers": [
-    "1276"
-   ],
-   "roads": [
-    "Seaboard Coast Line"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Bowser",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC+Sound"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "287710363076"
-   ],
-   "flags": [],
-   "model": "25196 Executive Alco RS-3",
-   "price_max": 239.97,
-   "price_median": 239.97,
-   "price_min": 239.97,
-   "road_numbers": [
-    "5601"
-   ],
-   "roads": [
-    "Chesapeake & Ohio"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Bowser",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC+Sound"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "366335906732"
-   ],
-   "flags": [],
-   "model": "25259 Executive ALCo RS-3",
-   "price_max": 255.96,
-   "price_median": 255.96,
-   "price_min": 255.96,
-   "road_numbers": [
-    "3023"
-   ],
-   "roads": [
-    "Canadian National"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Bowser",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC+Sound"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "960242489008"
-   ],
-   "flags": [],
-   "model": "25332 SD40-2",
-   "price_max": 238.0,
-   "price_median": 238.0,
-   "price_min": 238.0,
-   "road_numbers": [
-    "6025"
-   ],
-   "roads": [
-    "CP Rail"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Bowser",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC+Sound"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "147660808358"
-   ],
-   "flags": [],
-   "model": "25551 Alco RS-3",
-   "price_max": 244.49,
-   "price_median": 244.49,
-   "price_min": 244.49,
-   "road_numbers": [
-    "8228"
-   ],
-   "roads": [
-    "New York Central"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Bowser",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC+Sound"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "147660094778"
-   ],
-   "flags": [],
-   "model": "25563 Alco RS-3",
-   "price_max": 245.0,
-   "price_median": 245.0,
-   "price_min": 245.0,
-   "road_numbers": [
-    "8598"
-   ],
-   "roads": [
-    "Pennsylvania"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Bowser",
-   "catalog_numbers": [],
    "comps": 0,
    "controls": [
     "DC"
@@ -32556,7 +31948,7 @@
     "900132576325"
    ],
    "flags": [],
-   "model": "ALCO C-636 23601 LokSound",
+   "model": "ALCO C-636 LokSound",
    "price_max": 169.99,
    "price_median": 169.99,
    "price_min": 169.99,
@@ -32571,7 +31963,7 @@
   {
    "brand": "Bowser",
    "catalog_numbers": [],
-   "comps": 3,
+   "comps": 4,
    "controls": [
     "DCC+Sound"
    ],
@@ -32579,15 +31971,17 @@
    "examples": [
     "920138897446",
     "137941550705",
-    "137930222850"
+    "137930222850",
+    "920149504373"
    ],
    "flags": [],
    "model": "ALCO C430",
    "price_max": 299.99,
-   "price_median": 299.99,
-   "price_min": 289.99,
+   "price_median": 294.99,
+   "price_min": 274.99,
    "road_numbers": [
     "1275",
+    "1276",
     "2051",
     "2660"
    ],
@@ -32658,6 +32052,33 @@
   {
    "brand": "Bowser",
    "catalog_numbers": [],
+   "comps": 2,
+   "controls": [
+    "DCC+Sound"
+   ],
+   "evidence": "guide",
+   "examples": [
+    "920136856290",
+    "920156337298"
+   ],
+   "flags": [],
+   "model": "ALCO C636",
+   "price_max": 299.99,
+   "price_median": 292.58000000000004,
+   "price_min": 285.17,
+   "road_numbers": [
+    "1105",
+    "335"
+   ],
+   "roads": [
+    "Illinois Central",
+    "SP&S"
+   ],
+   "scale": "HO"
+  },
+  {
+   "brand": "Bowser",
+   "catalog_numbers": [],
    "comps": 1,
    "controls": [
     "DCC-ready"
@@ -32704,24 +32125,33 @@
   {
    "brand": "Bowser",
    "catalog_numbers": [],
-   "comps": 1,
+   "comps": 4,
    "controls": [
+    "DC",
     "DCC+Sound"
    ],
    "evidence": "guide",
    "examples": [
-    "147660804062"
+    "147660804062",
+    "147660094778",
+    "147660104919",
+    "147660808358"
    ],
    "flags": [],
    "model": "Alco RS-3",
    "price_max": 252.79,
-   "price_median": 252.79,
-   "price_min": 252.79,
+   "price_median": 244.745,
+   "price_min": 175.49,
    "road_numbers": [
-    "8332"
+    "8228",
+    "8332",
+    "8598",
+    "8600"
    ],
    "roads": [
-    "New York Central"
+    "New York Central",
+    "Pennsylvania",
+    "Pennsylvania Railroad"
    ],
    "scale": "HO"
   },
@@ -32737,7 +32167,7 @@
     "287685219443"
    ],
    "flags": [],
-   "model": "Alco RS-3 25206 LokSound",
+   "model": "Alco RS-3 LokSound",
    "price_max": 203.98,
    "price_median": 203.98,
    "price_min": 203.98,
@@ -32746,30 +32176,6 @@
    ],
    "roads": [
     "Lake Superior & Ishpeming"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Bowser",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "147660104919"
-   ],
-   "flags": [],
-   "model": "Alco RS-3 25562",
-   "price_max": 175.49,
-   "price_median": 175.49,
-   "price_min": 175.49,
-   "road_numbers": [
-    "8600"
-   ],
-   "roads": [
-    "Pennsylvania Railroad"
    ],
    "scale": "HO"
   },
@@ -32901,7 +32307,7 @@
     "880035495251"
    ],
    "flags": [],
-   "model": "Alco RS3 America 250 25678 Loksound",
+   "model": "Alco RS3 America 250 Loksound",
    "price_max": 349.95,
    "price_median": 349.95,
    "price_min": 349.95,
@@ -32925,7 +32331,7 @@
     "137505462435"
    ],
    "flags": [],
-   "model": "Alco RS3 Phase 3 25195",
+   "model": "Alco RS3 Phase 3",
    "price_max": 239.0,
    "price_median": 239.0,
    "price_min": 239.0,
@@ -33399,6 +32805,33 @@
   {
    "brand": "Bowser",
    "catalog_numbers": [],
+   "comps": 2,
+   "controls": [
+    "DCC+Sound"
+   ],
+   "evidence": "guide",
+   "examples": [
+    "366335906732",
+    "287710363076"
+   ],
+   "flags": [],
+   "model": "Executive Alco RS-3",
+   "price_max": 255.96,
+   "price_median": 247.965,
+   "price_min": 239.97,
+   "road_numbers": [
+    "3023",
+    "5601"
+   ],
+   "roads": [
+    "Canadian National",
+    "Chesapeake & Ohio"
+   ],
+   "scale": "HO"
+  },
+  {
+   "brand": "Bowser",
+   "catalog_numbers": [],
    "comps": 1,
    "controls": [
     "DCC+Sound"
@@ -33408,7 +32841,7 @@
     "137936572762"
    ],
    "flags": [],
-   "model": "Executive Line ALCO C636 23636",
+   "model": "Executive Line ALCO C636",
    "price_max": 293.99,
    "price_median": 293.99,
    "price_min": 293.99,
@@ -33764,7 +33197,7 @@
   {
    "brand": "Bowser",
    "catalog_numbers": [],
-   "comps": 6,
+   "comps": 7,
    "controls": [
     "DC",
     "DCC+Sound",
@@ -33782,7 +33215,7 @@
    "model": "RS-3",
    "price_max": 249.99,
    "price_median": 199.99,
-   "price_min": 179.99,
+   "price_min": 175.96,
    "road_numbers": [
     "165",
     "449",
@@ -33803,30 +33236,6 @@
     "Providence & Worcester",
     "Reading",
     "SP&S Spokane Portland & Seattle"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Bowser",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "257810870279"
-   ],
-   "flags": [],
-   "model": "RS-3 25565",
-   "price_max": 175.96,
-   "price_median": 175.96,
-   "price_min": 175.96,
-   "road_numbers": [
-    "449"
-   ],
-   "roads": [
-    "Reading"
    ],
    "scale": "HO"
   },
@@ -33930,7 +33339,7 @@
   {
    "brand": "Bowser",
    "catalog_numbers": [],
-   "comps": 1,
+   "comps": 2,
    "controls": [
     "DC",
     "DCC+Sound",
@@ -33938,12 +33347,13 @@
    ],
    "evidence": "guide",
    "examples": [
-    "960242497091"
+    "960242497091",
+    "960242489008"
    ],
    "flags": [],
    "model": "SD40-2",
-   "price_max": 140.0,
-   "price_median": 140.0,
+   "price_max": 238.0,
+   "price_median": 189.0,
    "price_min": 140.0,
    "road_numbers": [
     "2617",
@@ -35081,30 +34491,6 @@
     "Santa Fe"
    ],
    "scale": "HO"
-  },
-  {
-   "brand": "Broadway Limited",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC+Sound"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "198523870150"
-   ],
-   "flags": [],
-   "model": "8006 Light Pacific 4-6-2",
-   "price_max": 255.95,
-   "price_median": 255.95,
-   "price_min": 255.95,
-   "road_numbers": [
-    "1057"
-   ],
-   "roads": [
-    "Frisco"
-   ],
-   "scale": "N"
   },
   {
    "brand": "Broadway Limited",
@@ -36943,20 +36329,20 @@
   {
    "brand": "Broadway Limited",
    "catalog_numbers": [],
-   "comps": 0,
+   "comps": 1,
    "controls": [
-    "DC"
+    "DC",
+    "DCC+Sound"
    ],
-   "evidence": "existence",
+   "evidence": "guide",
    "examples": [
-    "206470958479",
     "198523870150"
    ],
    "flags": [],
    "model": "Light Pacific 4-6-2",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
+   "price_max": 255.95,
+   "price_median": 255.95,
+   "price_min": 255.95,
    "road_numbers": [
     "1057"
    ],
@@ -39011,33 +38397,6 @@
   {
    "brand": "Con-Cor",
    "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "820385363580",
-    "336876035929",
-    "920187881543"
-   ],
-   "flags": [],
-   "model": "4-8-4 Northern",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [
-    "4438",
-    "4449"
-   ],
-   "roads": [
-    "Southern Pacific"
-   ],
-   "scale": "N"
-  },
-  {
-   "brand": "Con-Cor",
-   "catalog_numbers": [],
    "comps": 1,
    "controls": [
     "DC"
@@ -39047,13 +38406,18 @@
     "920187881543"
    ],
    "flags": [],
-   "model": "4-8-4 Northern 01-3883",
+   "model": "4-8-4 Northern",
    "price_max": 152.5,
    "price_median": 152.5,
    "price_min": 152.5,
-   "road_numbers": [],
+   "road_numbers": [
+    "01",
+    "4438",
+    "4449"
+   ],
    "roads": [
-    "Pennsylvania"
+    "Pennsylvania",
+    "Southern Pacific"
    ],
    "scale": "N"
   },
@@ -39167,7 +38531,7 @@
     "198824762669"
    ],
    "flags": [],
-   "model": "Big-Boy 003605",
+   "model": "Big-Boy",
    "price_max": 292.0,
    "price_median": 292.0,
    "price_min": 292.0,
@@ -41311,7 +40675,7 @@
     "287781940861"
    ],
    "flags": [],
-   "model": "60559 ALCo C-415",
+   "model": "ALCO C-415",
    "price_max": 165.5,
    "price_median": 165.5,
    "price_min": 165.5,
@@ -43585,30 +42949,6 @@
    "catalog_numbers": [],
    "comps": 1,
    "controls": [
-    "DCC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "168831148566"
-   ],
-   "flags": [],
-   "model": "69102-02 EMD F3A",
-   "price_max": 110.0,
-   "price_median": 110.0,
-   "price_min": 110.0,
-   "road_numbers": [
-    "6137"
-   ],
-   "roads": [
-    "Southern Pacific"
-   ],
-   "scale": "N"
-  },
-  {
-   "brand": "InterMountain",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
     "DCC+Sound"
    ],
    "evidence": "guide",
@@ -43717,6 +43057,30 @@
    "road_numbers": [],
    "roads": [],
    "scale": "HO"
+  },
+  {
+   "brand": "InterMountain",
+   "catalog_numbers": [],
+   "comps": 1,
+   "controls": [
+    "DCC"
+   ],
+   "evidence": "guide",
+   "examples": [
+    "168831148566"
+   ],
+   "flags": [],
+   "model": "EMD F3A",
+   "price_max": 110.0,
+   "price_median": 110.0,
+   "price_min": 110.0,
+   "road_numbers": [
+    "6137"
+   ],
+   "roads": [
+    "Southern Pacific"
+   ],
+   "scale": "N"
   },
   {
    "brand": "InterMountain",
@@ -45729,100 +45093,6 @@
   {
    "brand": "Kato",
    "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "860168477172"
-   ],
-   "flags": [],
-   "model": "106-2402 E8/9 A+B",
-   "price_max": 250.0,
-   "price_median": 250.0,
-   "price_min": 250.0,
-   "road_numbers": [
-    "84L"
-   ],
-   "roads": [
-    "Santa Fe"
-   ],
-   "scale": "N"
-  },
-  {
-   "brand": "Kato",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "257885838271"
-   ],
-   "flags": [],
-   "model": "176-2134 EMD F7B",
-   "price_max": 64.25,
-   "price_median": 64.25,
-   "price_min": 64.25,
-   "road_numbers": [],
-   "roads": [
-    "Great Northern"
-   ],
-   "scale": "N"
-  },
-  {
-   "brand": "Kato",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC-ready"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "146240113419"
-   ],
-   "flags": [],
-   "model": "176-4375 EMD NW2",
-   "price_max": 98.79,
-   "price_median": 98.79,
-   "price_min": 98.79,
-   "road_numbers": [
-    "2412"
-   ],
-   "roads": [
-    "Santa Fe"
-   ],
-   "scale": "N"
-  },
-  {
-   "brand": "Kato",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "287703921241"
-   ],
-   "flags": [],
-   "model": "176-8958 ES44AC",
-   "price_max": 111.99,
-   "price_median": 111.99,
-   "price_min": 111.99,
-   "road_numbers": [
-    "5858"
-   ],
-   "roads": [
-    "BNSF"
-   ],
-   "scale": "N"
-  },
-  {
-   "brand": "Kato",
-   "catalog_numbers": [],
    "comps": 0,
    "controls": [
     "DC"
@@ -46434,7 +45704,7 @@
     "128203731350"
    ],
    "flags": [],
-   "model": "ALCO RS-2 37-21021",
+   "model": "ALCO RS-2",
    "price_max": 229.95,
    "price_median": 229.95,
    "price_min": 229.95,
@@ -47202,24 +46472,27 @@
   {
    "brand": "Kato",
    "catalog_numbers": [
-    "106-2401"
+    "106-2401",
+    "106-2402"
    ],
-   "comps": 1,
+   "comps": 2,
    "controls": [
     "DC"
    ],
    "evidence": "guide",
    "examples": [
-    "327393332870"
+    "327393332870",
+    "860168477172"
    ],
    "flags": [],
    "model": "E8/9 A+B",
    "price_max": 255.0,
-   "price_median": 255.0,
-   "price_min": 255.0,
+   "price_median": 252.5,
+   "price_min": 250.0,
    "road_numbers": [
     "82A",
-    "82L"
+    "82L",
+    "84L"
    ],
    "roads": [
     "Santa Fe"
@@ -47616,6 +46889,32 @@
   },
   {
    "brand": "Kato",
+   "catalog_numbers": [
+    "176-2134"
+   ],
+   "comps": 1,
+   "controls": [
+    "DC"
+   ],
+   "evidence": "guide",
+   "examples": [
+    "257885838271"
+   ],
+   "flags": [],
+   "model": "EMD F7B",
+   "price_max": 64.25,
+   "price_median": 64.25,
+   "price_min": 64.25,
+   "road_numbers": [
+    "176"
+   ],
+   "roads": [
+    "Great Northern"
+   ],
+   "scale": "N"
+  },
+  {
+   "brand": "Kato",
    "catalog_numbers": [],
    "comps": 1,
    "controls": [
@@ -47732,23 +47031,30 @@
   },
   {
    "brand": "Kato",
-   "catalog_numbers": [],
-   "comps": 1,
+   "catalog_numbers": [
+    "176-4375",
+    "176-4392"
+   ],
+   "comps": 3,
    "controls": [
-    "DC"
+    "DC",
+    "DCC-ready"
    ],
    "evidence": "guide",
    "examples": [
-    "396529455373"
+    "396529455373",
+    "146240113419",
+    "376258802073"
    ],
    "flags": [],
    "model": "EMD NW2",
    "price_max": 209.0,
-   "price_median": 209.0,
-   "price_min": 209.0,
+   "price_median": 199.95,
+   "price_min": 98.79,
    "road_numbers": [
     "1039",
     "2408",
+    "2412",
     "253",
     "534"
    ],
@@ -47757,30 +47063,6 @@
     "Frisco",
     "Santa Fe",
     "Union Pacific"
-   ],
-   "scale": "N"
-  },
-  {
-   "brand": "Kato",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "376258802073"
-   ],
-   "flags": [],
-   "model": "EMD NW2 176-4392",
-   "price_max": 199.95,
-   "price_median": 199.95,
-   "price_min": 199.95,
-   "road_numbers": [
-    "253"
-   ],
-   "roads": [
-    "Frisco"
    ],
    "scale": "N"
   },
@@ -47944,7 +47226,7 @@
     "176-8969",
     "176-8972"
    ],
-   "comps": 24,
+   "comps": 25,
    "controls": [
     "DC",
     "DCC",
@@ -47962,7 +47244,7 @@
    "flags": [],
    "model": "ES44AC",
    "price_max": 249.95,
-   "price_median": 94.245,
+   "price_median": 94.94,
    "price_min": 61.0,
    "road_numbers": [
     "2005",
@@ -59102,30 +58384,6 @@
   {
    "brand": "Mantua",
    "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "820114966329"
-   ],
-   "flags": [],
-   "model": "224-03 F9",
-   "price_max": 34.99,
-   "price_median": 34.99,
-   "price_min": 34.99,
-   "road_numbers": [
-    "90X"
-   ],
-   "roads": [
-    "New York Central"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Mantua",
-   "catalog_numbers": [],
    "comps": 0,
    "controls": [
     "DC"
@@ -59407,30 +58665,6 @@
    ],
    "evidence": "guide",
    "examples": [
-    "860185051703"
-   ],
-   "flags": [],
-   "model": "423-521 EMD F7A",
-   "price_max": 32.99,
-   "price_median": 32.99,
-   "price_min": 32.99,
-   "road_numbers": [
-    "902"
-   ],
-   "roads": [
-    "Reading"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Mantua",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
     "188816672720"
    ],
    "flags": [],
@@ -59537,6 +58771,30 @@
     "EMD",
     "New Haven",
     "Union Pacific"
+   ],
+   "scale": "HO"
+  },
+  {
+   "brand": "Mantua",
+   "catalog_numbers": [],
+   "comps": 1,
+   "controls": [
+    "DC"
+   ],
+   "evidence": "guide",
+   "examples": [
+    "860185051703"
+   ],
+   "flags": [],
+   "model": "EMD F7A",
+   "price_max": 32.99,
+   "price_median": 32.99,
+   "price_min": 32.99,
+   "road_numbers": [
+    "902"
+   ],
+   "roads": [
+    "Reading"
    ],
    "scale": "HO"
   },
@@ -59654,22 +58912,24 @@
   {
    "brand": "Mantua",
    "catalog_numbers": [],
-   "comps": 1,
+   "comps": 2,
    "controls": [
     "DC"
    ],
    "evidence": "guide",
    "examples": [
-    "940129962188"
+    "940129962188",
+    "820114966329"
    ],
    "flags": [],
    "model": "F9",
-   "price_max": 27.5,
-   "price_median": 27.5,
+   "price_max": 34.99,
+   "price_median": 31.245,
    "price_min": 27.5,
    "road_numbers": [
     "1650",
     "4015",
+    "90X",
     "9769"
    ],
    "roads": [
@@ -61495,7 +60755,7 @@
   {
    "brand": "Minitrix",
    "catalog_numbers": [],
-   "comps": 3,
+   "comps": 4,
    "controls": [
     "DC"
    ],
@@ -61503,12 +60763,13 @@
    "examples": [
     "117297825313",
     "168685644397",
-    "117424135428"
+    "117424135428",
+    "128212992684"
    ],
    "flags": [],
    "model": "0-6-0",
-   "price_max": 85.0,
-   "price_median": 59.0,
+   "price_max": 87.99,
+   "price_median": 72.0,
    "price_min": 53.1,
    "road_numbers": [
     "0",
@@ -61666,30 +60927,6 @@
    "road_numbers": [],
    "roads": [
     "BR"
-   ],
-   "scale": "N"
-  },
-  {
-   "brand": "Minitrix",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "128212992684"
-   ],
-   "flags": [],
-   "model": "2080 0-6-0",
-   "price_max": 87.99,
-   "price_median": 87.99,
-   "price_min": 87.99,
-   "road_numbers": [
-    "76"
-   ],
-   "roads": [
-    "Union Pacific"
    ],
    "scale": "N"
   },
@@ -62474,6 +61711,30 @@
   {
    "brand": "Model Power",
    "catalog_numbers": [],
+   "comps": 1,
+   "controls": [
+    "DC"
+   ],
+   "evidence": "guide",
+   "examples": [
+    "255644960695"
+   ],
+   "flags": [],
+   "model": "0-4-0 CP Shifter",
+   "price_max": 50.85,
+   "price_median": 50.85,
+   "price_min": 50.85,
+   "road_numbers": [
+    "13"
+   ],
+   "roads": [
+    "Pennsylvania"
+   ],
+   "scale": "HO"
+  },
+  {
+   "brand": "Model Power",
+   "catalog_numbers": [],
    "comps": 2,
    "controls": [
     "DC"
@@ -63041,30 +62302,6 @@
     "Union Pacific"
    ],
    "scale": "N"
-  },
-  {
-   "brand": "Model Power",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "255644960695"
-   ],
-   "flags": [],
-   "model": "96501 0-4-0 CP Shifter",
-   "price_max": 50.85,
-   "price_median": 50.85,
-   "price_min": 50.85,
-   "road_numbers": [
-    "13"
-   ],
-   "roads": [
-    "Pennsylvania"
-   ],
-   "scale": "HO"
   },
   {
    "brand": "Model Power",
@@ -72760,30 +71997,6 @@
    "catalog_numbers": [],
    "comps": 1,
    "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "820285489879"
-   ],
-   "flags": [],
-   "model": "1942 EMD E8",
-   "price_max": 59.99,
-   "price_median": 59.99,
-   "price_min": 59.99,
-   "road_numbers": [
-    "4245"
-   ],
-   "roads": [
-    "New Jersey Transit"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Rivarossi",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
     "DC",
     "DCC-ready"
    ],
@@ -72946,19 +72159,20 @@
   {
    "brand": "Rivarossi",
    "catalog_numbers": [],
-   "comps": 1,
+   "comps": 2,
    "controls": [
     "DC"
    ],
    "evidence": "guide",
    "examples": [
-    "137105863717"
+    "137105863717",
+    "407314380823"
    ],
    "flags": [],
    "model": "2-8-2 Mikado",
    "price_max": 225.0,
-   "price_median": 225.0,
-   "price_min": 225.0,
+   "price_median": 217.5,
+   "price_min": 210.0,
    "road_numbers": [
     "3380",
     "3385"
@@ -73141,6 +72355,28 @@
     "Great Northern"
    ],
    "scale": "N"
+  },
+  {
+   "brand": "Rivarossi",
+   "catalog_numbers": [],
+   "comps": 1,
+   "controls": [
+    "DCC+Sound"
+   ],
+   "evidence": "guide",
+   "examples": [
+    "900164466950"
+   ],
+   "flags": [],
+   "model": "3 Truck Heisler",
+   "price_max": 375.0,
+   "price_median": 375.0,
+   "price_min": 375.0,
+   "road_numbers": [],
+   "roads": [
+    "Cass Scenic"
+   ],
+   "scale": "HO"
   },
   {
    "brand": "Rivarossi",
@@ -73678,30 +72914,6 @@
   {
    "brand": "Rivarossi",
    "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "407314380823"
-   ],
-   "flags": [],
-   "model": "5411 2-8-2 Mikado",
-   "price_max": 210.0,
-   "price_median": 210.0,
-   "price_min": 210.0,
-   "road_numbers": [
-    "3385"
-   ],
-   "roads": [
-    "Great Northern"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Rivarossi",
-   "catalog_numbers": [],
    "comps": 0,
    "controls": [
     "DC"
@@ -73984,6 +73196,30 @@
   {
    "brand": "Rivarossi",
    "catalog_numbers": [],
+   "comps": 1,
+   "controls": [
+    "DC"
+   ],
+   "evidence": "guide",
+   "examples": [
+    "820285489879"
+   ],
+   "flags": [],
+   "model": "EMD E8",
+   "price_max": 59.99,
+   "price_median": 59.99,
+   "price_min": 59.99,
+   "road_numbers": [
+    "4245"
+   ],
+   "roads": [
+    "New Jersey Transit"
+   ],
+   "scale": "HO"
+  },
+  {
+   "brand": "Rivarossi",
+   "catalog_numbers": [],
    "comps": 0,
    "controls": [
     "DC"
@@ -74193,52 +73429,6 @@
    "road_numbers": [],
    "roads": [
     "Cass Scenic Railroad"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Rivarossi",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC-ready"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "147690009847"
-   ],
-   "flags": [],
-   "model": "HR2886TF U25C Phase III",
-   "price_max": 129.0,
-   "price_median": 129.0,
-   "price_min": 129.0,
-   "road_numbers": [
-    "2529"
-   ],
-   "roads": [
-    "Northern Pacific"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Rivarossi",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC+Sound"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "900164466950"
-   ],
-   "flags": [],
-   "model": "HR2949S 3 Truck Heisler",
-   "price_max": 375.0,
-   "price_median": 375.0,
-   "price_min": 375.0,
-   "road_numbers": [],
-   "roads": [
-    "Cass Scenic"
    ],
    "scale": "HO"
   },
@@ -74471,6 +73661,30 @@
    "roads": [
     "Burlington Route",
     "Louisville & Nashville",
+    "Northern Pacific"
+   ],
+   "scale": "HO"
+  },
+  {
+   "brand": "Rivarossi",
+   "catalog_numbers": [],
+   "comps": 1,
+   "controls": [
+    "DCC-ready"
+   ],
+   "evidence": "guide",
+   "examples": [
+    "147690009847"
+   ],
+   "flags": [],
+   "model": "U25C Phase III",
+   "price_max": 129.0,
+   "price_median": 129.0,
+   "price_min": 129.0,
+   "road_numbers": [
+    "2529"
+   ],
+   "roads": [
     "Northern Pacific"
    ],
    "scale": "HO"
@@ -76586,11 +75800,13 @@
     "257482440984"
    ],
    "flags": [],
-   "model": "F3 A/B Phase III 8330",
+   "model": "F3 A/B Phase III",
    "price_max": 149.95,
    "price_median": 149.95,
    "price_min": 149.95,
-   "road_numbers": [],
+   "road_numbers": [
+    "8330"
+   ],
    "roads": [
     "Frisco"
    ],
@@ -81264,30 +80480,6 @@
   {
    "brand": "Tyco",
    "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "366860338854"
-   ],
-   "flags": [],
-   "model": "4-8-4",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [
-    "638"
-   ],
-   "roads": [
-    "Chattanooga"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Tyco",
-   "catalog_numbers": [],
    "comps": 1,
    "controls": [
     "DC"
@@ -81297,11 +80489,13 @@
     "366860338854"
    ],
    "flags": [],
-   "model": "4-8-4 (638)",
+   "model": "4-8-4",
    "price_max": 32.0,
    "price_median": 32.0,
    "price_min": 32.0,
-   "road_numbers": [],
+   "road_numbers": [
+    "638"
+   ],
    "roads": [
     "Chattanooga"
    ],
@@ -83103,30 +82297,6 @@
   {
    "brand": "Walthers",
    "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC-ready"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "206542095724"
-   ],
-   "flags": [],
-   "model": "910-9233 EMD SW1",
-   "price_max": 138.0,
-   "price_median": 138.0,
-   "price_min": 138.0,
-   "road_numbers": [
-    "75"
-   ],
-   "roads": [
-    "Great Northern"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Walthers",
-   "catalog_numbers": [],
    "comps": 0,
    "controls": [
     "DC",
@@ -83584,6 +82754,32 @@
    "road_numbers": [],
    "roads": [
     "CSX Transportation"
+   ],
+   "scale": "HO"
+  },
+  {
+   "brand": "Walthers",
+   "catalog_numbers": [
+    "910-9233"
+   ],
+   "comps": 1,
+   "controls": [
+    "DCC-ready"
+   ],
+   "evidence": "guide",
+   "examples": [
+    "206542095724"
+   ],
+   "flags": [],
+   "model": "EMD SW1",
+   "price_max": 138.0,
+   "price_median": 138.0,
+   "price_min": 138.0,
+   "road_numbers": [
+    "75"
+   ],
+   "roads": [
+    "Great Northern"
    ],
    "scale": "HO"
   },
