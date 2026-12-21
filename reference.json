@@ -22638,22 +22638,20 @@
   {
    "brand": "Atlas Silver",
    "catalog_numbers": [],
-   "comps": 0,
+   "comps": 1,
    "controls": [
-    "DC"
+    "DC",
+    "DCC-ready"
    ],
-   "evidence": "existence",
+   "evidence": "guide",
    "examples": [
-    "205787433754",
-    "237216089241",
-    "267843965525",
-    "316103892100"
+    "237216089241"
    ],
    "flags": [],
    "model": "GP40-2",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
+   "price_max": 145.0,
+   "price_median": 145.0,
+   "price_min": 145.0,
    "road_numbers": [
     "3058",
     "3118",
@@ -22662,6 +22660,7 @@
    "roads": [
     "Burlington Northern",
     "Chessie System",
+    "Chessie System B&O",
     "Rio Grande"
    ],
    "scale": "HO"
@@ -22690,30 +22689,6 @@
     "CSX"
    ],
    "scale": "N"
-  },
-  {
-   "brand": "Atlas Silver",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC-ready"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "237216089241"
-   ],
-   "flags": [],
-   "model": "GP40-2 CSHS-02",
-   "price_max": 145.0,
-   "price_median": 145.0,
-   "price_min": 145.0,
-   "road_numbers": [
-    "4127"
-   ],
-   "roads": [
-    "Chessie System B&O"
-   ],
-   "scale": "HO"
   },
   {
    "brand": "Atlas Silver",
@@ -33707,30 +33682,6 @@
   {
    "brand": "Broadway Limited",
    "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC+Sound"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "900164056127"
-   ],
-   "flags": [],
-   "model": "045 4-8-4",
-   "price_max": 393.99,
-   "price_median": 393.99,
-   "price_min": 393.99,
-   "road_numbers": [
-    "3751"
-   ],
-   "roads": [
-    "Santa Fe"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Broadway Limited",
-   "catalog_numbers": [],
    "comps": 0,
    "controls": [
     "DCC+Sound"
@@ -34306,7 +34257,7 @@
   {
    "brand": "Broadway Limited",
    "catalog_numbers": [],
-   "comps": 6,
+   "comps": 7,
    "controls": [
     "DCC+Sound"
    ],
@@ -35565,8 +35516,9 @@
    "catalog_numbers": [
     "3551"
    ],
-   "comps": 10,
+   "comps": 11,
    "controls": [
+    "DCC",
     "DCC+Sound",
     "DCC-ready"
    ],
@@ -35581,23 +35533,61 @@
    "flags": [],
    "model": "ES44AC",
    "price_max": 260.0,
-   "price_median": 175.2,
+   "price_median": 170,
    "price_min": 114.44,
    "road_numbers": [
+    "1063",
+    "1090",
+    "1776",
+    "2486",
+    "378",
+    "3977",
+    "4012",
+    "4516",
+    "4706",
+    "5020",
     "537",
+    "5500",
+    "565",
+    "5741",
+    "5743",
+    "6295",
     "6438",
+    "6985",
+    "7220",
+    "7231",
+    "7305",
+    "785",
     "8096",
     "8101",
+    "8114",
+    "8803",
+    "911",
+    "9315",
     "9350",
     "993"
    ],
    "roads": [
+    "Amtrak",
     "BNSF",
+    "Baltimore & Ohio",
     "CSX",
     "Canadian Pacific",
     "Central of Georgia",
+    "Chicago & North Western",
+    "Chicago, Burlington & Quincy",
+    "Denver & Rio Grande Western",
+    "Great Northern",
     "Kansas City Southern",
+    "Milwaukee Road",
+    "Missouri-Kansas-Texas",
+    "New Haven",
+    "New York Central",
     "Norfolk Southern",
+    "Pennsylvania Railroad",
+    "Rio Grande",
+    "Sacramento Northern",
+    "Santa Fe",
     "Southern",
     "Southern Pacific",
     "Union Pacific"
@@ -36742,70 +36732,6 @@
     "Northern Pacific"
    ],
    "scale": "HO"
-  },
-  {
-   "brand": "Broadway Limited",
-   "catalog_numbers": [],
-   "comps": 1,
-   "controls": [
-    "DCC",
-    "DCC+Sound"
-   ],
-   "evidence": "guide",
-   "examples": [
-    "189019130371"
-   ],
-   "flags": [],
-   "model": "Paragon4",
-   "price_max": 150.0,
-   "price_median": 150.0,
-   "price_min": 150.0,
-   "road_numbers": [
-    "1063",
-    "1090",
-    "1776",
-    "2486",
-    "378",
-    "3977",
-    "4012",
-    "4516",
-    "4706",
-    "5020",
-    "5500",
-    "565",
-    "5741",
-    "5743",
-    "6295",
-    "6985",
-    "7220",
-    "7231",
-    "7305",
-    "8114",
-    "8803",
-    "911",
-    "9315"
-   ],
-   "roads": [
-    "Amtrak",
-    "Baltimore & Ohio",
-    "CSX",
-    "Chicago & North Western",
-    "Chicago, Burlington & Quincy",
-    "Denver & Rio Grande Western",
-    "Great Northern",
-    "Milwaukee Road",
-    "Missouri-Kansas-Texas",
-    "New Haven",
-    "New York Central",
-    "Norfolk Southern",
-    "Pennsylvania Railroad",
-    "Rio Grande",
-    "Sacramento Northern",
-    "Santa Fe",
-    "Southern Pacific",
-    "Union Pacific"
-   ],
-   "scale": "N"
   },
   {
    "brand": "Broadway Limited",
