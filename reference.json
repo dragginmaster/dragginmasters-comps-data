@@ -1505,27 +1505,6 @@
    ],
    "evidence": "existence",
    "examples": [
-    "336851380787",
-    "336851387059"
-   ],
-   "flags": [],
-   "model": "F7A",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
-   "scale": "HO"
-  },
-  {
-   "brand": "AHM",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
     "820334953892"
    ],
    "flags": [],
@@ -1946,27 +1925,6 @@
    "roads": [
     "Santa Fe"
    ],
-   "scale": "HO"
-  },
-  {
-   "brand": "AHM",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "336851388344",
-    "336851391179"
-   ],
-   "flags": [],
-   "model": "Sharknose",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
    "scale": "HO"
   },
   {
@@ -2556,30 +2514,6 @@
     "Wabash",
     "Western & Atlantic",
     "Western Pacific"
-   ],
-   "scale": "N"
-  },
-  {
-   "brand": "Arnold",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "117536650322"
-   ],
-   "flags": [],
-   "model": "2-8-2",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [
-    "2"
-   ],
-   "roads": [
-    "DB"
    ],
    "scale": "N"
   },
@@ -3445,28 +3379,6 @@
     "Pennsylvania Railroad",
     "Southern Pacific",
     "Union Pacific"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Athearn",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "354238913889"
-   ],
-   "flags": [],
-   "model": "EA",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [
-    "Athearn"
    ],
    "scale": "HO"
   },
@@ -8026,26 +7938,6 @@
     "Southern Pacific",
     "Texas & Pacific"
    ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Athearn Genesis",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "940120554095"
-   ],
-   "flags": [],
-   "model": "F7B",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
    "scale": "HO"
   },
   {
@@ -14651,26 +14543,6 @@
   {
    "brand": "Atlas",
    "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DCC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "960221985206"
-   ],
-   "flags": [],
-   "model": "MP15",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
-   "scale": "N"
-  },
-  {
-   "brand": "Atlas",
-   "catalog_numbers": [],
    "comps": 3,
    "controls": [
     "DCC+Sound",
@@ -14865,26 +14737,6 @@
     "Amtrak"
    ],
    "scale": "N"
-  },
-  {
-   "brand": "Atlas",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "407384515204"
-   ],
-   "flags": [],
-   "model": "PA",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
-   "scale": "HO"
   },
   {
    "brand": "Atlas",
@@ -18801,26 +18653,6 @@
     "CSX"
    ],
    "scale": "N"
-  },
-  {
-   "brand": "Atlas Master",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "147715855308"
-   ],
-   "flags": [],
-   "model": "GP40-2",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
-   "scale": ""
   },
   {
    "brand": "Atlas Master",
@@ -28327,50 +28159,6 @@
   {
    "brand": "Bachmann Spectrum",
    "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DCC-ready"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "820285186209"
-   ],
-   "flags": [],
-   "model": "PA",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [
-    "Union Pacific"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Bachmann Spectrum",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DCC-ready"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "920158096527"
-   ],
-   "flags": [],
-   "model": "PA",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [
-    "Southern Pacific"
-   ],
-   "scale": "N"
-  },
-  {
-   "brand": "Bachmann Spectrum",
-   "catalog_numbers": [],
    "comps": 1,
    "controls": [
     "DCC"
@@ -28563,26 +28351,6 @@
     "Norfolk & Western"
    ],
    "scale": "N"
-  },
-  {
-   "brand": "Bowser",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "327313620593"
-   ],
-   "flags": [],
-   "model": "0-8-0",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
-   "scale": ""
   },
   {
    "brand": "Bowser",
@@ -28911,27 +28679,6 @@
    "roads": [
     "Pennsylvania Railroad"
    ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Bowser",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "327334373876",
-    "327465724768"
-   ],
-   "flags": [],
-   "model": "4-8-4",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
    "scale": "HO"
   },
   {
@@ -29416,26 +29163,6 @@
    "roads": [
     "Santa Fe"
    ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Bowser",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "860150048890"
-   ],
-   "flags": [],
-   "model": "FT",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
    "scale": "HO"
   },
   {
@@ -39646,26 +39373,6 @@
    "catalog_numbers": [],
    "comps": 0,
    "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "276363925884"
-   ],
-   "flags": [],
-   "model": "RS-11",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
-   "scale": "HO"
-  },
-  {
-   "brand": "InterMountain",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
     "DCC"
    ],
    "evidence": "existence",
@@ -43939,36 +43646,6 @@
   {
    "brand": "Kato",
    "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "318783027314",
-    "406496393608",
-    "407368439885",
-    "407379860621",
-    "860073259443",
-    "860073263117"
-   ],
-   "flags": [],
-   "model": "PA",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [
-    "BNSF",
-    "Canadian Pacific",
-    "GE",
-    "Undecorated"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Kato",
-   "catalog_numbers": [],
    "comps": 1,
    "controls": [
     "DC"
@@ -47738,28 +47415,6 @@
    "road_numbers": [],
    "roads": [],
    "scale": "N"
-  },
-  {
-   "brand": "Key Imports",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "307197495525"
-   ],
-   "flags": [],
-   "model": "Prairie 2-6-2",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [
-    "Santa Fe"
-   ],
-   "scale": "HO"
   },
   {
    "brand": "Key Imports",
@@ -58870,30 +58525,6 @@
    ],
    "evidence": "existence",
    "examples": [
-    "377684791694"
-   ],
-   "flags": [],
-   "model": "4-6-4 Hudson",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [
-    "170"
-   ],
-   "roads": [
-    "Nickel Plate Road"
-   ],
-   "scale": "O"
-  },
-  {
-   "brand": "Nickel Plate",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
     "147694705150",
     "237206800451",
     "237177742237"
@@ -59541,28 +59172,6 @@
     "Nickel Plate Road"
    ],
    "scale": "N"
-  },
-  {
-   "brand": "Nickel Plate",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "205294526375"
-   ],
-   "flags": [],
-   "model": "K4",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [
-    "Nickel Plate Road"
-   ],
-   "scale": "HO"
   },
   {
    "brand": "Nickel Plate",
@@ -61319,27 +60928,6 @@
     "Norfolk & Western"
    ],
    "scale": "N"
-  },
-  {
-   "brand": "Precision Scale",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "116979622659",
-    "406838791184"
-   ],
-   "flags": [],
-   "model": "PA",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
-   "scale": "HO"
   },
   {
    "brand": "Proto 1000",
@@ -63806,26 +63394,6 @@
   },
   {
    "brand": "Proto 2000",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "316908346264"
-   ],
-   "flags": [],
-   "model": "S-4",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
-   "scale": "HO"
-  },
-  {
-   "brand": "Proto 2000",
    "catalog_numbers": [
     "21354"
    ],
@@ -65410,26 +64978,6 @@
   {
    "brand": "Rivarossi",
    "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "147712806140"
-   ],
-   "flags": [],
-   "model": "0-4-0 Switcher",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
-   "scale": "N"
-  },
-  {
-   "brand": "Rivarossi",
-   "catalog_numbers": [],
    "comps": 2,
    "controls": [
     "DC"
@@ -65641,26 +65189,6 @@
    "road_numbers": [],
    "roads": [],
    "scale": "HO"
-  },
-  {
-   "brand": "Rivarossi",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "267812510415"
-   ],
-   "flags": [],
-   "model": "2-8-2",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
-   "scale": ""
   },
   {
    "brand": "Rivarossi",
@@ -66534,29 +66062,6 @@
    ],
    "flags": [],
    "model": "Center Cab",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [
-    "Union Pacific"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Rivarossi",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "117558470527",
-    "188634563755"
-   ],
-   "flags": [],
-   "model": "Centipede",
    "price_max": null,
    "price_median": null,
    "price_min": null,
@@ -69084,26 +68589,6 @@
    ],
    "evidence": "existence",
    "examples": [
-    "375381968981"
-   ],
-   "flags": [],
-   "model": "F9A",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
-   "scale": "HO"
-  },
-  {
-   "brand": "Stewart",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
     "900060837356"
    ],
    "flags": [],
@@ -69791,26 +69276,6 @@
     "Santa Fe"
    ],
    "scale": "O"
-  },
-  {
-   "brand": "Sunset Models",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "128187654586"
-   ],
-   "flags": [],
-   "model": "2-10-4",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
-   "scale": "HO"
   },
   {
    "brand": "Sunset Models",
@@ -73889,26 +73354,6 @@
    ],
    "evidence": "existence",
    "examples": [
-    "398159445495"
-   ],
-   "flags": [],
-   "model": "2-6-6-6 Allegheny",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
-   "scale": "HO"
-  },
-  {
-   "brand": "United Scale Models",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
     "257878196323",
     "237206687982",
     "117562310089",
@@ -74220,30 +73665,6 @@
    ],
    "evidence": "existence",
    "examples": [
-    "407421192630"
-   ],
-   "flags": [],
-   "model": "EMD SD40-2",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [
-    "185"
-   ],
-   "roads": [
-    "EMD"
-   ],
-   "scale": "HO"
-  },
-  {
-   "brand": "United Scale Models",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
     "307335381151"
    ],
    "flags": [],
@@ -74380,32 +73801,6 @@
    "road_numbers": [],
    "roads": [],
    "scale": ""
-  },
-  {
-   "brand": "United Scale Models",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "407421179642",
-    "860217603115"
-   ],
-   "flags": [],
-   "model": "SD60M",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [
-    "244",
-    "306"
-   ],
-   "roads": [
-    "EMD"
-   ],
-   "scale": "HO"
   },
   {
    "brand": "United Scale Models",
@@ -76632,26 +76027,6 @@
     "Pennsylvania Railroad"
    ],
    "scale": "HO"
-  },
-  {
-   "brand": "Walthers",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DCC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "154826322693"
-   ],
-   "flags": [],
-   "model": "SW9",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
-   "scale": ""
   },
   {
    "brand": "Walthers",
