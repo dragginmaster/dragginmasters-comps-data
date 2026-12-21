@@ -4953,26 +4953,6 @@
    "catalog_numbers": [],
    "comps": 0,
    "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "206725688311"
-   ],
-   "flags": [],
-   "model": "RS-1",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
-   "scale": "HO"
-  },
-  {
-   "brand": "Athearn",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
     "DCC+Sound"
    ],
    "evidence": "existence",
@@ -34796,27 +34776,6 @@
     "Soo Line",
     "Undecorated"
    ],
-   "scale": "HO"
-  },
-  {
-   "brand": "Con-Cor",
-   "catalog_numbers": [],
-   "comps": 0,
-   "controls": [
-    "DC"
-   ],
-   "evidence": "existence",
-   "examples": [
-    "257779747096",
-    "318204164225"
-   ],
-   "flags": [],
-   "model": "GP39",
-   "price_max": null,
-   "price_median": null,
-   "price_min": null,
-   "road_numbers": [],
-   "roads": [],
    "scale": "HO"
   },
   {
